@@ -1,8 +1,8 @@
 {
   "contagens": {
-    "aulas_flashcards": 261,
+    "aulas_flashcards": 266,
     "aulas_em_voz": 7,
-    "mapas_mentais": 238,
+    "mapas_mentais": 243,
     "concursos_disponiveis": 32,
     "frases": 10,
     "aulas_com_questoes": 4
@@ -896,6 +896,13 @@
       "tema": "SEPARAÇÃO DE MISTURAS",
       "titulo": "SEPARAÇÃO DE MISTURAS",
       "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1swbs3w-separacao-de-misturas.md"
+    },
+    {
+      "id": "fl-18l8pdd",
+      "grupo": "Português · Gramática",
+      "tema": "Acentuação gráfica",
+      "titulo": "Acentuação gráfica",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-18l8pdd-acentuacao-grafica.md"
     },
     {
       "id": "fl-76d95e",
@@ -1834,6 +1841,34 @@
       "tema": "Outras funções (Log, Exponencial, UFCK's)",
       "titulo": "Outras funções (Log, Exponencial, UFCK's)",
       "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-1n8aab4-outras-funcoes-log-exponencial-ufck-s.md"
+    },
+    {
+      "id": "fl-1ocuw21",
+      "grupo": "Vestibular · Matemática",
+      "tema": "PA, PG e MATRIZES",
+      "titulo": "PA, PG e MATRIZES",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-1ocuw21-pa-pg-e-matrizes.md"
+    },
+    {
+      "id": "fl-14sn95e",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Probabilidades",
+      "titulo": "Probabilidades",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-14sn95e-probabilidades.md"
+    },
+    {
+      "id": "fl-mmo9fw",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Pulos do Gato",
+      "titulo": "Pulos do Gato",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-mmo9fw-pulos-do-gato.md"
+    },
+    {
+      "id": "fl-10sbfer",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Trigonometria",
+      "titulo": "Trigonometria",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-10sbfer-trigonometria.md"
     }
   ],
   "aulas_em_voz": [

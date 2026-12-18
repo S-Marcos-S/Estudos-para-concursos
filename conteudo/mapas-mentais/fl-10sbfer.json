@@ -1,0 +1,25 @@
+{
+  "center": "Trigonometria",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula de Trigonometria, você revisa os fatos centrais do tópico um a um, no formato p",
+        "Como encontrar os ângulos em um relógio — 1 - Lembrar que o ponteiro do relógio anda ao pa",
+        "Como será uma função cosseno — O cosseno é uma projeção no eixo x, e assim como na função ",
+        "O que são ângulos congruos — São angulos que após uma volta completa, vão estar no mesmo l",
+        "O que é seno, cosseno e tangente — Seno = cateto oposto/hipotenusa Cosseno = cateto adjace"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Como encontrar os ângulos em um relógio: 1 - Lembrar que o ponteiro do relógio anda ao pas",
+        "Como será uma função cosseno: O cosseno é uma projeção no eixo x, e assim como na função s",
+        "O que são ângulos congruos: São angulos que após uma volta completa, vão estar no mesmo lu",
+        "O que é seno, cosseno e tangente: Seno = cateto oposto/hipotenusa Cosseno = cateto adjacen",
+        "Em um ciclo trigonométrico, o que equivale ao seno e o que equivale ao cosseno: sen = proj"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "center": "PA, PG e Matrizes",
+  "branches": [
+    {
+      "title": "Progressão Aritmética",
+      "points": [
+        "Termo geral: a_n = a_1 + (n-1)·r",
+        "De S_n=3n²−2n: S_1=1, S_2=8 ⇒ a_1=1, r=6",
+        "Comuns a 1,3,5... e 1,4,7...: 1,7,13..., r=6",
+        "20º andar comum: 1 + 19·6 = 115"
+      ]
+    },
+    {
+      "title": "Progressão Geométrica",
+      "points": [
+        "Termos: a_1, a_1·q, a_1·q², a_1·q³...",
+        "Cada termo multiplica o anterior pela razão q",
+        "Três termos, meio b: b/q, b, b·q",
+        "Paralelepípedo com b=2: volume = b³ = 8",
+        "6=a_1·q e 54=a_1·q³: multiplicar cruzado acha q"
+      ]
+    },
+    {
+      "title": "Soma da PG",
+      "points": [
+        "Finita: a_1 primeiro termo, q razão, n elementos",
+        "Infinita: 1 + 1/2 + 1/4 + 1/8 + ...",
+        "Multiplicar por 2: segundo termo vira primeiro",
+        "Usar essa multiplicação para montar relação da soma"
+      ]
+    },
+    {
+      "title": "Estrutura das Matrizes",
+      "points": [
+        "Sempre linha × coluna: 4x2 tem 4 linhas, 2 colunas",
+        "Em a_ij: i indica linha, j indica coluna",
+        "a_ij: dinheiro transferido do banco i para j",
+        "Cada linha reúne transferências de um banco",
+        "Somando linhas, banco 1 tem maior movimentação"
+      ]
+    },
+    {
+      "title": "Operações com Matrizes",
+      "points": [
+        "Transposta: linhas viram colunas; 1ª linha → 1ª coluna",
+        "Exemplo A 3x2 × B 2x3: linha por coluna",
+        "Multiplicar termo a termo: 1º×1º + 2º×2º",
+        "Inversa: A·A^-1 = identidade (“1”), como 2·(1/2)=1",
+        "Montar A·A^-1 e resolver sistemas obtidos"
+      ]
+    }
+  ]
+}
