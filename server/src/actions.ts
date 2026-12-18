@@ -1288,26 +1288,86 @@ const voiceLessonOut = z.object({
 type VoiceLessonOut = z.infer<typeof voiceLessonOut>;
 const voiceListOut = z.object({ lessons: z.array(voiceLessonOut) });
 
-// As aulas em voz são impessoais: nunca cumprimentam nem se dirigem ao
-// aluno pelo nome (pedido dele — o áudio vai junto das aulas, inclusive
-// para o repositório). Por isso o roteiro NÃO usa o tutorSystem (que
-// apresenta o tutor como "tutor pessoal do Marcos" e fazia o modelo abrir
-// com "Olá, Marcos"): sistema próprio, sem nome, abertura direta no tema.
-// A conferência abaixo é a rede de segurança: roteiro com o nome ou com
-// cumprimento de abertura é refeito uma vez e, se ainda vier assim, o
-// nome/cumprimento é removido do texto antes de salvar e narrar.
-function voiceLessonSystem(examName: string | null): string {
-  const focus = examName
-    ? `O conteúdo é para quem se prepara para o concurso: ${examName}. Direcione exemplos, prioridades e pegadinhas para esse concurso e para as matérias que caem nele.`
-    : `O conteúdo é para quem se prepara para concursos públicos brasileiros.`;
-  return `Você escreve roteiros de aulas em voz sobre as matérias clássicas de concurso público brasileiro: Língua Portuguesa, Matemática, Raciocínio Lógico, Informática, Direito Constitucional, Direito Administrativo, Atualidades e Conhecimentos Específicos do cargo. ${focus} Escreva em português brasileiro, de forma didática e impessoal, como uma aula gravada para qualquer candidato: NUNCA cumprimente o ouvinte (nada de "olá", "oi", "bem-vindo" ou equivalente), NUNCA use o nome do aluno nem qualquer vocativo com nome próprio dirigido a quem ouve, em nenhuma parte do roteiro — nem na abertura, nem no meio, nem no fechamento, nem como personagem de exemplo. A abertura é direta no tema. Nunca invente datas de edital, salários, número de vagas ou resultados que não foram confirmados oficialmente.`;
+// As aulas em voz são impessoais e falam SÓ da matéria/tema que estão
+// explicando (pedidos do aluno — o áudio vai junto das aulas, inclusive
+// para o repositório): nunca cumprimentam nem se dirigem ao aluno pelo
+// nome e NUNCA mencionam um concurso específico — nada de nome de
+// concurso, órgão ou cargo, nada de IBGE, Censo Agro, recenseador, banca
+// ou edital, nem exemplos amarrados a um concurso; no máximo, de forma
+// genérica, "provas de concurso" e o que costuma ser cobrado nelas. Por
+// isso o roteiro NÃO usa o tutorSystem (que apresenta o tutor como "tutor
+// pessoal do Marcos" e fazia o modelo abrir com "Olá, Marcos") nem recebe
+// o concurso escolhido no prompt: sistema próprio, sem nome e sem
+// concurso, abertura direta no tema. O concurso escolhido só é lido para
+// a conferência abaixo saber o que NÃO pode aparecer. A conferência é a
+// rede de segurança: roteiro ou título com o nome, com cumprimento de
+// abertura ou com menção a concurso específico é refeito uma vez e, se
+// ainda vier assim, a menção é removida do texto antes de salvar e narrar.
+function voiceLessonSystem(): string {
+  return `Você escreve roteiros de aulas em voz sobre matérias de estudo: Língua Portuguesa, Matemática, Raciocínio Lógico, Informática, Direito Constitucional, Direito Administrativo, Atualidades e os temas específicos de cada aula. A aula fala APENAS da matéria e do tema que está explicando, de forma genérica, válida para qualquer concurso: NUNCA mencione um concurso específico, NUNCA cite nome de concurso, de órgão ou de cargo — nada de IBGE, Censo Agro, Censo Agropecuário, recenseador, agente censitário, banca organizadora ou edital, e nenhum exemplo amarrado a um concurso, a um órgão ou a um cargo (exemplos são situações genéricas do cotidiano, do trabalho ou da natureza). Se o material de origem mencionar algum concurso, órgão ou cargo, ignore essa parte e explique só o conteúdo da matéria. No máximo, fale de forma genérica em "provas de concurso" e no que costuma ser cobrado nelas. Escreva em português brasileiro, de forma didática e impessoal, como uma aula gravada para qualquer pessoa que estuda a matéria: NUNCA cumprimente o ouvinte (nada de "olá", "oi", "bem-vindo" ou equivalente), NUNCA use o nome do aluno nem qualquer vocativo com nome próprio dirigido a quem ouve, em nenhuma parte do roteiro — nem na abertura, nem no meio, nem no fechamento, nem como personagem de exemplo. A abertura é direta no tema.`;
 }
 
 const STUDENT_NAME_RE = /\bMarcos\b/i;
 const GREETING_OPENING_RE = /^\s*(olá|oi|e aí|bem-vindo|bem-vinda|bem vindo|bem vinda|fala|hey)\b/i;
 
-function voiceScriptNeedsRewrite(script: string): boolean {
-  return STUDENT_NAME_RE.test(script) || GREETING_OPENING_RE.test(script.trim());
+// Menções a concurso específico proibidas no roteiro e no título: nomes
+// conhecidos de concurso/órgão/cargo/banca e padrões que amarram o texto
+// a um concurso ("seu concurso", "cargo de...", "edital", "a banca").
+// Termos genéricos da matéria continuam livres ("cargo público", "órgão
+// público", "provas de concurso", o conceito de censo como levantamento).
+const SPECIFIC_EXAM_RE = new RegExp(
+  [
+    String.raw`\b(IBGE|Instituto Brasileiro de Geografia e Estatística|INSS|Instituto Nacional do Seguro Social|ENEM|Exame Nacional do Ensino Médio|Fuvest|Unicamp|Censo Agro(?:pecuário)?|censo\s+20\d\d|recenseador(?:a|es|as)?|agentes?\s+censitários?|FGV|Cebraspe|Cespe|FCC|Vunesp|IBFC|IADES|Quadrix|Consulplan|Fundatec|Idecan|AOCP|Correios|Banco do Brasil|Caixa Econômica(?: Federal)?|Receita Federal|Polícia Federal|Polícia Militar|Polícia Civil|Tribunal de Justiça|Ministério Público|Defensoria Pública|Câmara Municipal|Assembleia Legislativa)\b`,
+    String.raw`\bPrefeitura\s+(?:de|do|da)\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ]`,
+    String.raw`\b(?:seu|sua|teu|tua)\s+(?:concurso|prova|cargo|edital)\b`,
+    String.raw`\bconcurso\s+(?:escolhido|selecionado)\b`,
+    String.raw`\bcargo\s+de\s+[a-záéíóúâêôãõç]`,
+    String.raw`\bpara\s+(?:o|a)\s+cargo\b`,
+    String.raw`\bedital\b`,
+    String.raw`\bbanca\b`,
+  ].join("|"),
+  "i"
+);
+
+// Termos do concurso escolhido que também não podem aparecer (siglas como
+// IBGE/CRF-MG e o nome do órgão/cargo antes do travessão, ex.:
+// "Prefeitura de Ubaí", "Analista de Sistemas"). Só para a conferência —
+// o nome do concurso nunca entra no prompt do roteiro.
+function examNameBannedTerms(examName: string | null): string[] {
+  if (!examName) return [];
+  const terms = new Set<string>();
+  for (const m of examName.matchAll(/\b[A-ZÁÉÍÓÚ]{2,}(?:-[A-Z]{2})?\b/g)) terms.add(m[0]);
+  const head = (examName.split(/\s+[—–-]\s+/)[0] ?? "").trim();
+  if (head.length >= 4 && !/^(concurso|prova)\b/i.test(head)) terms.add(head);
+  return [...terms];
+}
+
+function escapeRegExp(text: string): string {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function mentionsSpecificExam(text: string, examName: string | null = null): boolean {
+  if (SPECIFIC_EXAM_RE.test(text)) return true;
+  return examNameBannedTerms(examName).some(term =>
+    new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(term)}(?![\\p{L}\\p{N}])`, "iu").test(text)
+  );
+}
+
+function voiceScriptNeedsRewrite(script: string, examName: string | null = null): boolean {
+  return STUDENT_NAME_RE.test(script)
+    || GREETING_OPENING_RE.test(script.trim())
+    || mentionsSpecificExam(script, examName);
+}
+
+function voiceTitleNeedsRewrite(title: string, examName: string | null = null): boolean {
+  return STUDENT_NAME_RE.test(title) || mentionsSpecificExam(title, examName);
+}
+
+function voiceRowNeedsRewrite(
+  row: typeof schema.voiceLessons.$inferSelect,
+  examName: string | null = null
+): boolean {
+  return voiceScriptNeedsRewrite(row.script, examName) || voiceTitleNeedsRewrite(row.title, examName);
 }
 
 // Última rede de segurança, aplicada só se o modelo insistir no nome ou no
@@ -1333,6 +1393,74 @@ function stripStudentNameFromScript(script: string): string {
     .replace(/\bMarcos\b/g, "Carlos")
     .replace(/\bmarcos\b/g, "Carlos");
   return out.trim();
+}
+
+// Última rede de segurança para concurso específico, no mesmo padrão da
+// limpeza do nome: se o modelo insistir depois da segunda tentativa, as
+// frases que mencionam concurso/órgão/cargo/banca/edital saem do roteiro
+// antes de salvar e narrar — a aula continua só com a matéria.
+function stripSpecificExamMentions(script: string, examName: string | null = null): string {
+  return script
+    .split(/\n\s*\n/)
+    .map(paragraph =>
+      paragraph
+        .split(/(?<=[.!?])\s+/)
+        .filter(sentence => !mentionsSpecificExam(sentence, examName))
+        .join(" ")
+        .trim()
+    )
+    .filter(Boolean)
+    .join("\n\n")
+    .trim();
+}
+
+function cleanVoiceScript(script: string, examName: string | null = null): string {
+  let out = stripStudentNameFromScript(script);
+  if (mentionsSpecificExam(out, examName)) out = stripSpecificExamMentions(out, examName);
+  return stripStudentNameFromScript(out);
+}
+
+// Título da aula em voz também fala só da matéria: remove o trecho amarrado
+// a concurso ("Porcentagem e frações no Censo Agro" vira "Porcentagem e
+// frações"); se ainda sobrar menção, volta ao tema limpo e, em último
+// caso, a um título genérico da matéria.
+const TITLE_EXAM_PHRASES = [
+  "Censo Agropecuário", "Censo Agro", "IBGE", "INSS", "ENEM",
+  "recenseadores", "recenseadoras", "recenseador", "recenseadora",
+  "agente censitário", "agentes censitários",
+];
+
+function cleanVoiceTitle(
+  title: string,
+  topic: string,
+  subject: string,
+  examName: string | null = null
+): string {
+  const phrases = [...TITLE_EXAM_PHRASES, ...examNameBannedTerms(examName)]
+    .sort((a, b) => b.length - a.length);
+  const clean = (text: string): string => {
+    let out = stripStudentNameFromScript(text);
+    for (const phrase of phrases) {
+      const escaped = escapeRegExp(phrase);
+      out = out
+        .replace(new RegExp(`\\s+(?:no|na|nos|nas|para o|para a|para os|para as|do|da|dos|das|de|em|ao|à)\\s+${escaped}\\b[^,;:]*`, "gi"), "")
+        .replace(new RegExp(`\\b${escaped}\\b`, "gi"), "");
+    }
+    return out
+      .replace(/\s{2,}/g, " ")
+      .replace(/\s+([,;:])/g, "$1")
+      .replace(/^[\s,;:·—–-]+/g, "")
+      .replace(/[\s,;:·—–-]+$/g, "")
+      .trim();
+  };
+  const fromTitle = clean(title);
+  if (fromTitle.length >= 5 && !voiceTitleNeedsRewrite(fromTitle, examName)) return fromTitle;
+  const fromTopic = clean(topic);
+  if (fromTopic.length >= 5 && !voiceTitleNeedsRewrite(fromTopic, examName)) return fromTopic;
+  const cleanSubject = clean(subject);
+  return cleanSubject && !voiceTitleNeedsRewrite(cleanSubject, examName)
+    ? `Aula de ${cleanSubject}`
+    : "Aula de estudos";
 }
 
 const VOICE_SEEDS: { lessonKey: string; subject: string; topic: string }[] = [
@@ -1432,6 +1560,73 @@ async function startVoiceLessonGeneration(ctx: Ctx, row: typeof schema.voiceLess
     .set({ status: "generating", message: "", token, taskId: "", updatedAt: new Date() })
     .where(eq(schema.voiceLessons.id, row.id));
   await spawnVoiceLessonTask(ctx, row.id, token);
+}
+
+// Reinicia uma aula em voz fora das regras (cumprimento/nome ou menção a
+// concurso específico): limpa roteiro/transcrição antigos na hora — a
+// menção some da tela —, volta o título ao tema limpo (só a matéria) e
+// gera roteiro e áudio novos em segundo plano. O áudio antigo, a duração
+// e o selo OUVIDA ficam até o áudio novo substituir o arquivo; o token
+// novo torna qualquer trabalho antigo inofensivo.
+async function restartVoiceLesson(
+  ctx: Ctx,
+  row: typeof schema.voiceLessons.$inferSelect,
+  examName: string | null = null
+): Promise<void> {
+  const db = ctx.db<typeof schema>();
+  const title = cleanVoiceTitle(row.topic, row.topic, row.subject, examName);
+  await db.update(schema.voiceLessons)
+    .set({ script: "", title, status: "generating", message: "", updatedAt: new Date() })
+    .where(eq(schema.voiceLessons.id, row.id));
+  await startVoiceLessonGeneration(ctx, { ...row, script: "", title });
+}
+
+// Regeneração das aulas em voz já existentes que estão fora das regras
+// (cumprimento/nome ou menção a concurso específico no roteiro ou no
+// título): cada uma é reiniciada em segundo plano, substituindo título,
+// roteiro, transcrição e áudio e preservando o selo OUVIDA. Idempotente:
+// aula já dentro das regras não é tocada, e aula já regenerando nelas
+// (roteiro vazio/limpo, trabalho recente) não é reiniciada — gerando com
+// roteiro antigo fora das regras é reiniciada, pois o token novo torna o
+// trabalho antigo inofensivo. As seis pré-geradas são garantidas (se
+// alguma tiver sido apagada, volta já no formato certo) e as que ainda
+// não ficaram prontas são (re)iniciadas.
+async function regenerateVoiceLessons(
+  ctx: Ctx
+): Promise<{ started: number; checked: number; total: number }> {
+  const db = ctx.db<typeof schema>();
+  const sel = await getSelection(ctx);
+  const examName = sel?.examName ?? null;
+  for (const seed of VOICE_SEEDS) {
+    const rows = await db.select().from(schema.voiceLessons).where(eq(schema.voiceLessons.lessonKey, seed.lessonKey));
+    if (!rows[0]) {
+      const now = new Date();
+      await db.insert(schema.voiceLessons).values({
+        id: `voz-${seed.lessonKey}`, lessonKey: seed.lessonKey,
+        subject: seed.subject, topic: seed.topic, title: seed.topic,
+        status: "generating", createdAt: now, updatedAt: now,
+      }).onConflictDoNothing();
+    }
+  }
+  const seedKeys = new Set(VOICE_SEEDS.map(s => s.lessonKey));
+  const rows = await db.select().from(schema.voiceLessons).orderBy(asc(schema.voiceLessons.createdAt));
+  let started = 0;
+  for (const row of rows) {
+    const needsRewrite = voiceRowNeedsRewrite(row, examName);
+    const seedNotReady = seedKeys.has(row.lessonKey) && row.status !== "ready";
+    if (!needsRewrite && !seedNotReady) continue;
+    const recentlyGenerating = row.status === "generating" && !!row.taskId
+      && Date.now() - row.updatedAt.getTime() < 40 * 60 * 1000;
+    if (recentlyGenerating && !needsRewrite) continue;
+    if (needsRewrite) {
+      await restartVoiceLesson(ctx, row, examName);
+    } else {
+      await startVoiceLessonGeneration(ctx, row);
+    }
+    started++;
+  }
+  ctx.invalidateQueries();
+  return { started, checked: rows.length, total: rows.length };
 }
 
 export const Actions = {
@@ -2973,7 +3168,7 @@ export const Actions = {
   }),
 
   voiceLessonForLesson: defineAction({
-    description: "Devolve a aula em voz completa (roteiro didático próprio narrado com a mesma voz neural do espaço Podcasts) da aula escrita indicada por lessonKey. Na primeira abertura, cria a aula em voz e inicia a geração em segundo plano a partir do tema e do conteúdo da aula escrita; nas próximas, devolve a já salva (pronta, gerando ou erro com caminho para tentar de novo), sem regenerar.",
+    description: "Devolve a aula em voz completa (roteiro didático próprio, impessoal e só sobre a matéria/tema — sem cumprimento, sem o nome do aluno e sem mencionar concurso, órgão ou cargo específico — narrado com a mesma voz neural do espaço Podcasts) da aula escrita indicada por lessonKey. Na primeira abertura, cria a aula em voz e inicia a geração em segundo plano a partir do tema e do conteúdo da aula escrita; nas próximas, devolve a já salva (pronta, gerando ou erro com caminho para tentar de novo), regenerando em segundo plano apenas se a salva estiver fora dessas regras.",
     request: z.object({
       lessonKey: z.string().trim().min(1).max(120),
       subject: z.string().trim().min(1).max(80),
@@ -2987,9 +3182,11 @@ export const Actions = {
       let row = rows[0];
       if (!row) {
         const now = new Date();
+        const sel = await getSelection(ctx);
         await db.insert(schema.voiceLessons).values({
           id: `voz-${args.lessonKey}`.slice(0, 80), lessonKey: args.lessonKey,
-          subject: args.subject, topic: args.title, title: args.title,
+          subject: args.subject, topic: args.title,
+          title: cleanVoiceTitle(args.title, args.title, args.subject, sel?.examName ?? null),
           sourceText: args.sourceText, status: "generating",
           createdAt: now, updatedAt: now,
         }).onConflictDoNothing();
@@ -3000,18 +3197,30 @@ export const Actions = {
           const after = await db.select().from(schema.voiceLessons).where(eq(schema.voiceLessons.lessonKey, args.lessonKey));
           row = after[0] ?? row;
         }
-      } else if (row.status === "generating" && row.taskId && Date.now() - row.updatedAt.getTime() > 3 * 60 * 1000) {
-        // Tarefa morta sem salvar: vira erro visível com "tentar de novo".
-        try {
-          const st = await ctx.agent.status(row.taskId);
-          if (st.status === "failed" || st.status === "completed" || st.status === "not_found") {
-            const message = "A geração em segundo plano parou antes de terminar. Toque em tentar de novo.";
-            await db.update(schema.voiceLessons)
-              .set({ status: "error", message, updatedAt: new Date() })
-              .where(eq(schema.voiceLessons.id, row.id));
-            row = { ...row, status: "error", message };
-          }
-        } catch { /* checagem oportunista: a geração pode seguir rodando */ }
+      } else {
+        const sel = await getSelection(ctx);
+        const examName = sel?.examName ?? null;
+        if (voiceRowNeedsRewrite(row, examName) && row.status !== "error") {
+          // Aula salva fora das regras (cumprimento/nome ou menção a
+          // concurso específico no roteiro/título): regenera em segundo
+          // plano em vez de tocar o áudio antigo. Em erro, o caminho é o
+          // "tentar de novo" da tela, que também limpa o roteiro antigo.
+          await restartVoiceLesson(ctx, row, examName);
+          const after = await db.select().from(schema.voiceLessons).where(eq(schema.voiceLessons.lessonKey, args.lessonKey));
+          row = after[0] ?? row;
+        } else if (row.status === "generating" && row.taskId && Date.now() - row.updatedAt.getTime() > 3 * 60 * 1000) {
+          // Tarefa morta sem salvar: vira erro visível com "tentar de novo".
+          try {
+            const st = await ctx.agent.status(row.taskId);
+            if (st.status === "failed" || st.status === "completed" || st.status === "not_found") {
+              const message = "A geração em segundo plano parou antes de terminar. Toque em tentar de novo.";
+              await db.update(schema.voiceLessons)
+                .set({ status: "error", message, updatedAt: new Date() })
+                .where(eq(schema.voiceLessons.id, row.id));
+              row = { ...row, status: "error", message };
+            }
+          } catch { /* checagem oportunista: a geração pode seguir rodando */ }
+        }
       }
       if (!row) throw new Error("Não consegui preparar a aula em voz desta aula.");
       return { lesson: await voiceLessonToOut(ctx, row) };
@@ -3019,7 +3228,7 @@ export const Actions = {
   }),
 
   retryVoiceLesson: defineAction({
-    description: "Tenta de novo gerar uma aula em voz que falhou (ou ficou travada), reaproveitando o roteiro já escrito quando ele existe.",
+    description: "Tenta de novo gerar uma aula em voz que falhou (ou ficou travada), reaproveitando o roteiro já escrito quando ele está dentro das regras (impessoal, sem o nome do aluno e só sobre a matéria, sem mencionar concurso específico); roteiro fora das regras é descartado e escrito de novo.",
     request: z.object({ id: z.string().min(1).max(80) }),
     response: voiceListOut,
     async handler(ctx, args): Promise<{ lessons: VoiceLessonOut[] }> {
@@ -3027,7 +3236,13 @@ export const Actions = {
       const rows = await db.select().from(schema.voiceLessons).where(eq(schema.voiceLessons.id, args.id));
       const row = rows[0];
       if (!row) throw new Error("Aula em voz não encontrada.");
-      if (row.status !== "ready") await startVoiceLessonGeneration(ctx, row);
+      const sel = await getSelection(ctx);
+      const examName = sel?.examName ?? null;
+      if (voiceRowNeedsRewrite(row, examName)) {
+        await restartVoiceLesson(ctx, row, examName);
+      } else if (row.status !== "ready") {
+        await startVoiceLessonGeneration(ctx, row);
+      }
       ctx.invalidateQueries();
       return listVoiceLessonsOut(ctx);
     },
@@ -3060,7 +3275,7 @@ export const Actions = {
   }),
 
   prepareVoiceLesson: defineAction({
-    description: "Passo da geração de uma aula em voz em segundo plano (chamado pela tarefa do agente): escreve o roteiro didático completo da aula quando ele ainda não existe, salva a transcrição e devolve o roteiro formatado para a síntese de voz neural. Idempotente pelo token do trabalho.",
+    description: "Passo da geração de uma aula em voz em segundo plano (chamado pela tarefa do agente): escreve o roteiro didático completo da aula quando ele ainda não existe — impessoal, sem cumprimento, sem o nome do aluno e falando só da matéria/tema, sem mencionar concurso, órgão ou cargo específico (nem no título) —, confere e limpa qualquer menção proibida, salva a transcrição e devolve o roteiro formatado para a síntese de voz neural. Idempotente pelo token do trabalho.",
     request: z.object({ id: z.string().min(1).max(80), token: z.string().min(1).max(80) }),
     response: z.object({ ok: z.boolean(), title: z.string(), ttsScript: z.string() }),
     async handler(ctx, args): Promise<{ ok: boolean; title: string; ttsScript: string }> {
@@ -3070,31 +3285,51 @@ export const Actions = {
       if (!row || row.token !== args.token) return { ok: false, title: "", ttsScript: "" };
       let title = row.title || row.topic;
       let script = row.script;
-      // Roteiro antigo que cumprimenta ou usa o nome do aluno não é
-      // reaproveitado numa nova tentativa: escreve um novo, impessoal.
-      if (!script.trim() || voiceScriptNeedsRewrite(script)) {
-        const sel = await getSelection(ctx);
-        const examText = sel ? ` O aluno está se preparando para o concurso: ${sel.examName}; direcione exemplos e prioridades para esse concurso quando fizer sentido.` : "";
+      // O concurso escolhido é lido SÓ para a conferência saber o que não
+      // pode aparecer no roteiro/título — ele nunca entra no prompt.
+      const sel = await getSelection(ctx);
+      const examName = sel?.examName ?? null;
+      // Roteiro antigo que cumprimenta, usa o nome do aluno ou menciona
+      // concurso específico não é reaproveitado numa nova tentativa:
+      // escreve um novo, impessoal e só sobre a matéria.
+      if (!script.trim() || voiceScriptNeedsRewrite(script, examName) || voiceTitleNeedsRewrite(title, examName)) {
+        const topic = cleanVoiceTitle(row.topic, row.topic, row.subject, examName);
+        // Matéria também limpa para o prompt (ex.: "ENEM · Matemática"
+        // vira "Matemática"): o nome do concurso não entra nem por aqui.
+        const subject = cleanVoiceTitle(row.subject, row.subject, row.subject, examName);
         const sourceText = row.sourceText.trim()
-          ? `\n\nA aula deve ser baseada no conteúdo da aula escrita abaixo, transformando-o em explicação falada completa (pode reorganizar, exemplificar e acrescentar pegadinhas e macetes do tema, sem contradizer o conteúdo):\n${row.sourceText.slice(0, 10000)}`
+          ? `\n\nA aula deve ser baseada no conteúdo da aula escrita abaixo, transformando-o em explicação falada completa (pode reorganizar, exemplificar e acrescentar pegadinhas e macetes do tema, sem contradizer o conteúdo). Se esse conteúdo mencionar algum concurso, órgão ou cargo específico, ignore essa parte e explique só a matéria, com exemplos genéricos:\n${row.sourceText.slice(0, 10000)}`
           : "";
         const voicePrompt =
-          `Escreva o roteiro completo de uma AULA EM VOZ de ${row.subject} sobre o tema: "${row.topic}".${examText}${sourceText}\n\nA aula será narrada por uma única voz, como uma aula gravada impessoal para quem estuda para concurso público brasileiro. Entregue:\n- title: título curto e claro da aula (sem o nome da matéria repetido se já estiver óbvio).\n- script: o texto EXATO que será falado, em português brasileiro natural e didático, como um professor explicando em voz alta. Entre 4.500 e 7.500 caracteres (cerca de 6 a 9 minutos de áudio), em parágrafos separados por linha em branco.\n\nTom impessoal, sem cumprimento e sem nome: NUNCA cumprimente quem ouve (nada de "olá", "oi", "bem-vindo" ou equivalente) e NUNCA use o nome do aluno nem vocativo com nome próprio em nenhuma parte do roteiro — nem na abertura, nem no meio, nem no fechamento, nem como personagem de exemplo (se um exemplo precisar de um personagem, use um nome genérico qualquer, nunca o do aluno). A primeira frase já entra direto no tema, por exemplo começando pelo assunto da aula e por que ele cai em prova.\n\nEstrutura do roteiro: abertura curta e direta dizendo o que a aula cobre e por que o tema cai em prova; explicação passo a passo do conteúdo, do básico ao que a banca cobra, com exemplos concretos falados (situações, frases de exemplo, contas resolvidas em voz alta passo a passo); as pegadinhas mais comuns em prova e como não cair nelas; macetes de memorização quando existirem; e fechamento com revisão rápida dos pontos principais e duas ou três perguntas de fixação faladas, cada uma seguida de uma pausa natural na frase ("pense aí...") e da resposta comentada.\n\nRegras do texto falado: nada de Markdown, títulos, listas, símbolos ou abreviações — escreva tudo por extenso como deve soar (números, porcentagens, artigos de lei e siglas escritos de forma falável, por exemplo "artigo primeiro", "vinte por cento", "Constituição Federal de mil novecentos e oitenta e oito" quando for o caso de falar o ano). Frases claras, sem períodos longos demais. Conteúdo correto e verificável; confira contas, regras gramaticais e artigos de lei duas vezes. Nunca invente datas de edital, salários ou número de vagas. Não mencione que é um roteiro, uma inteligência artificial ou instruções internas.`;
+          `Escreva o roteiro completo de uma AULA EM VOZ de ${subject} sobre o tema: "${topic}".${sourceText}
+
+A aula será narrada por uma única voz, como uma aula gravada impessoal para qualquer pessoa que estuda a matéria. Entregue:
+- title: título curto e claro da aula, só com a matéria/tema (sem o nome da matéria repetido se já estiver óbvio e sem mencionar nenhum concurso, órgão ou cargo).
+- script: o texto EXATO que será falado, em português brasileiro natural e didático, como um professor explicando em voz alta. Entre 4.500 e 7.500 caracteres (cerca de 6 a 9 minutos de áudio), em parágrafos separados por linha em branco.
+
+Só a matéria, nenhum concurso específico: a aula explica apenas o tema, de forma genérica, válida para qualquer concurso. NUNCA mencione um concurso específico e NUNCA cite nome de concurso, de órgão ou de cargo — nada de IBGE, Censo Agro, Censo Agropecuário, recenseador, agente censitário, banca organizadora ou edital, nem no título, nem na abertura, nem nos exemplos, nem no fechamento. Exemplos são situações genéricas do cotidiano, do trabalho ou da natureza, nunca amarrados a um concurso, a um órgão ou a um cargo. No máximo, fale de forma genérica em "provas de concurso" e no que costuma ser cobrado nelas.
+
+Tom impessoal, sem cumprimento e sem nome: NUNCA cumprimente quem ouve (nada de "olá", "oi", "bem-vindo" ou equivalente) e NUNCA use o nome do aluno nem vocativo com nome próprio em nenhuma parte do roteiro — nem na abertura, nem no meio, nem no fechamento, nem como personagem de exemplo (se um exemplo precisar de um personagem, use um nome genérico qualquer, nunca o do aluno). A primeira frase já entra direto no tema, por exemplo começando pelo assunto da aula e por que ele costuma ser cobrado em provas de concurso.
+
+Estrutura do roteiro: abertura curta e direta dizendo o que a aula cobre e por que o tema costuma ser cobrado em provas de concurso, de forma genérica; explicação passo a passo do conteúdo, do básico ao nível cobrado em provas, com exemplos concretos falados (situações genéricas, frases de exemplo, contas resolvidas em voz alta passo a passo); as pegadinhas mais comuns em prova e como não cair nelas; macetes de memorização quando existirem; e fechamento com revisão rápida dos pontos principais e duas ou três perguntas de fixação faladas, cada uma seguida de uma pausa natural na frase ("pense aí...") e da resposta comentada.
+
+Regras do texto falado: nada de Markdown, títulos, listas, símbolos ou abreviações — escreva tudo por extenso como deve soar (números, porcentagens, artigos de lei e siglas escritos de forma falável, por exemplo "artigo primeiro", "vinte por cento", "Constituição Federal de mil novecentos e oitenta e oito" quando for o caso de falar o ano). Frases claras, sem períodos longos demais. Conteúdo correto e verificável; confira contas, regras gramaticais e artigos de lei duas vezes. Não mencione que é um roteiro, uma inteligência artificial ou instruções internas.`;
         let out = await ctx.inference.complete(voicePrompt, {
-          system: voiceLessonSystem(sel?.examName ?? null),
+          system: voiceLessonSystem(),
           schema: z.object({
             title: z.string().min(5).max(140),
             script: z.string().min(2500).max(10000),
           }),
           timeout_secs: 240,
         });
-        if (voiceScriptNeedsRewrite(out.script) || STUDENT_NAME_RE.test(out.title)) {
-          // O modelo cumprimentou ou usou o nome do aluno: refaz uma vez
-          // com o reforço explícito antes de recorrer à limpeza do texto.
+        if (voiceScriptNeedsRewrite(out.script, examName) || voiceTitleNeedsRewrite(out.title, examName)) {
+          // O modelo cumprimentou, usou o nome do aluno ou mencionou um
+          // concurso específico: refaz uma vez com o reforço explícito
+          // antes de recorrer à limpeza do texto.
           out = await ctx.inference.complete(
-            `${voicePrompt}\n\nATENÇÃO: a tentativa anterior foi descartada porque cumprimentava quem ouve ou usava o nome do aluno. Reescreva do zero, sem nenhum cumprimento, sem o nome do aluno e sem vocativo com nome próprio em nenhuma parte, com abertura direta no tema.`,
+            `${voicePrompt}\n\nATENÇÃO: a tentativa anterior foi descartada porque cumprimentava quem ouve, usava o nome do aluno ou mencionava um concurso específico (concurso, órgão, cargo, banca ou edital). Reescreva do zero, sem nenhum cumprimento, sem o nome do aluno e sem vocativo com nome próprio em nenhuma parte, com abertura direta no tema, falando só da matéria: nenhum nome de concurso, órgão ou cargo, nenhum exemplo amarrado a um concurso, e título só com a matéria/tema.`,
             {
-              system: voiceLessonSystem(sel?.examName ?? null),
+              system: voiceLessonSystem(),
               schema: z.object({
                 title: z.string().min(5).max(140),
                 script: z.string().min(2500).max(10000),
@@ -3103,8 +3338,8 @@ export const Actions = {
             }
           );
         }
-        title = stripStudentNameFromScript(out.title.trim());
-        script = stripStudentNameFromScript(out.script.trim());
+        title = cleanVoiceTitle(out.title.trim(), row.topic, row.subject, examName);
+        script = cleanVoiceScript(out.script.trim(), examName);
         await db.update(schema.voiceLessons)
           .set({ title, script, updatedAt: new Date() })
           .where(eq(schema.voiceLessons.id, row.id));
@@ -3187,6 +3422,8 @@ export const Actions = {
     response: z.object({ created: z.number(), started: z.number(), total: z.number() }),
     async handler(ctx): Promise<{ created: number; started: number; total: number }> {
       const db = ctx.db<typeof schema>();
+      const sel = await getSelection(ctx);
+      const examName = sel?.examName ?? null;
       let created = 0;
       let started = 0;
       for (const seed of VOICE_SEEDS) {
@@ -3203,7 +3440,13 @@ export const Actions = {
           const fresh = await db.select().from(schema.voiceLessons).where(eq(schema.voiceLessons.lessonKey, seed.lessonKey));
           row = fresh[0];
         }
-        if (!row || row.status === "ready") continue;
+        if (!row) continue;
+        if (voiceRowNeedsRewrite(row, examName)) {
+          await restartVoiceLesson(ctx, row, examName);
+          started++;
+          continue;
+        }
+        if (row.status === "ready") continue;
         if (row.status === "generating" && row.taskId && Date.now() - row.updatedAt.getTime() < 40 * 60 * 1000) continue;
         await startVoiceLessonGeneration(ctx, row);
         started++;
@@ -3214,49 +3457,23 @@ export const Actions = {
     },
   }),
 
-  regenerateVoiceLessonsWithoutName: defineAction({
-    description: "Regenera em segundo plano as aulas em voz já existentes cujo roteiro cumprimenta ou usa o nome do aluno — incluindo as seis pré-geradas das trilhas principais (Português, Matemática, Raciocínio Lógico, Informática, Direito Constitucional e Direito Administrativo) — substituindo roteiro, transcrição e áudio por versões impessoais, com abertura direta no tema e sem o nome, preservando o selo OUVIDA e o progresso. Idempotente: aula já impessoal, ou já regenerando, não é reiniciada.",
+  regenerateVoiceLessonsSubjectOnly: defineAction({
+    description: "Regenera em segundo plano as aulas em voz já existentes que estão fora das regras — roteiro ou título que cumprimenta, usa o nome do aluno ou menciona um concurso específico (concurso, órgão, cargo, banca ou edital, ex.: título \"Porcentagem e frações no Censo Agro\") — incluindo as seis pré-geradas das trilhas principais (Português, Matemática, Raciocínio Lógico, Informática, Direito Constitucional e Direito Administrativo), substituindo título, roteiro, transcrição e áudio por versões impessoais que falam só da matéria/tema, com abertura direta e sem o nome, preservando o selo OUVIDA e o progresso. Idempotente: aula já dentro das regras, ou já regenerando nelas, não é reiniciada.",
     request: z.object({}),
     response: z.object({ started: z.number(), checked: z.number(), total: z.number() }),
     async handler(ctx): Promise<{ started: number; checked: number; total: number }> {
-      const db = ctx.db<typeof schema>();
-      // Garante as seis pré-geradas (mesmo comportamento do seed): se
-      // alguma tiver sido apagada, ela volta já no formato impessoal.
-      for (const seed of VOICE_SEEDS) {
-        const rows = await db.select().from(schema.voiceLessons).where(eq(schema.voiceLessons.lessonKey, seed.lessonKey));
-        if (!rows[0]) {
-          const now = new Date();
-          await db.insert(schema.voiceLessons).values({
-            id: `voz-${seed.lessonKey}`, lessonKey: seed.lessonKey,
-            subject: seed.subject, topic: seed.topic, title: seed.topic,
-            status: "generating", createdAt: now, updatedAt: now,
-          }).onConflictDoNothing();
-        }
-      }
-      const seedKeys = new Set(VOICE_SEEDS.map(s => s.lessonKey));
-      const rows = await db.select().from(schema.voiceLessons).orderBy(asc(schema.voiceLessons.createdAt));
-      let started = 0;
-      for (const row of rows) {
-        const needsRewrite = voiceScriptNeedsRewrite(row.script) || STUDENT_NAME_RE.test(row.title);
-        const seedNotReady = seedKeys.has(row.lessonKey) && row.status !== "ready";
-        if (!needsRewrite && !seedNotReady) continue;
-        const recentlyGenerating = row.status === "generating" && !!row.taskId
-          && Date.now() - row.updatedAt.getTime() < 40 * 60 * 1000;
-        // Já regenerando no formato impessoal: não reinicia. Gerando com
-        // roteiro antigo (com nome/cumprimento) é reiniciado — o token
-        // novo torna o trabalho antigo inofensivo.
-        if (recentlyGenerating && !needsRewrite) continue;
-        // Limpa roteiro/transcrição antigos (o cumprimento some da tela
-        // na hora) e volta o título ao tema; áudio antigo, duração e o
-        // selo OUVIDA ficam até o áudio novo substituir o arquivo.
-        await db.update(schema.voiceLessons)
-          .set({ script: "", title: row.topic, status: "generating", message: "", updatedAt: new Date() })
-          .where(eq(schema.voiceLessons.id, row.id));
-        await startVoiceLessonGeneration(ctx, { ...row, script: "", title: row.topic });
-        started++;
-      }
-      ctx.invalidateQueries();
-      return { started, checked: rows.length, total: rows.length };
+      return regenerateVoiceLessons(ctx);
+    },
+  }),
+
+  // Nome anterior da mesma regeneração (regra do nome), mantido como alias:
+  // hoje cobre também a regra de falar só da matéria, sem concurso específico.
+  regenerateVoiceLessonsWithoutName: defineAction({
+    description: "Alias de regenerateVoiceLessonsSubjectOnly: regenera em segundo plano as aulas em voz fora das regras (cumprimento, nome do aluno ou menção a concurso específico no roteiro/título), substituindo título, roteiro, transcrição e áudio por versões impessoais só sobre a matéria e preservando o selo OUVIDA. Idempotente.",
+    request: z.object({}),
+    response: z.object({ started: z.number(), checked: z.number(), total: z.number() }),
+    async handler(ctx): Promise<{ started: number; checked: number; total: number }> {
+      return regenerateVoiceLessons(ctx);
     },
   }),
 } satisfies ActionsModule;

@@ -1814,7 +1814,7 @@
       "id": "voz-dc-1",
       "materia": "Direito Constitucional",
       "tema": "Direitos e garantias fundamentais (art. 5º da CF)",
-      "titulo": "Direitos e garantias fundamentais no artigo quinto",
+      "titulo": "Direitos e garantias fundamentais do artigo quinto da Constituição Federal",
       "status": "ready",
       "arquivo": "conteudo/aulas-em-voz/voz-dc-1-direitos-e-garantias-fundamentais-art-5o-da-cf.md"
     },
@@ -1822,8 +1822,8 @@
       "id": "voz-fl-wypcce",
       "materia": "ENEM · Matemática",
       "tema": "1 - Conjuntos e Funções de 1º e 2º grau",
-      "titulo": "Conjuntos e funções de primeiro e segundo grau",
-      "status": "error",
+      "titulo": "Conjuntos Numéricos e Funções de Primeiro e Segundo Grau",
+      "status": "ready",
       "arquivo": "conteudo/aulas-em-voz/voz-fl-wypcce-1-conjuntos-e-funcoes-de-1o-e-2o-grau.md"
     },
     {
@@ -1838,7 +1838,7 @@
       "id": "voz-mt-1",
       "materia": "Matemática",
       "tema": "Porcentagem e frações",
-      "titulo": "Porcentagem e frações no Censo Agro",
+      "titulo": "Porcentagem e frações",
       "status": "ready",
       "arquivo": "conteudo/aulas-em-voz/voz-mt-1-porcentagem-e-fracoes.md"
     },
