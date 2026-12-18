@@ -1,0 +1,50 @@
+{
+  "center": "Separação de Misturas",
+  "branches": [
+    {
+      "title": "Foco da aula",
+      "points": [
+        "Reconhecer qual método usar",
+        "Identificar a propriedade associada",
+        "Ligar cada nome ao seu marcador"
+      ]
+    },
+    {
+      "title": "Dissolução fracionada",
+      "points": [
+        "Separa dois sólidos",
+        "Base: solubilidade",
+        "Não confundir com densidade"
+      ]
+    },
+    {
+      "title": "Flotação",
+      "points": [
+        "Separa dois sólidos",
+        "Base: diferença de densidade",
+        "Não confundir com solubilidade"
+      ]
+    },
+    {
+      "title": "Tamisação",
+      "points": [
+        "Sinônimo de peneiração",
+        "Associar diretamente os dois termos"
+      ]
+    },
+    {
+      "title": "Coagulação",
+      "points": [
+        "Etapa por adição de substâncias",
+        "Adição de Aℓ2(SO4)3 e CaO"
+      ]
+    },
+    {
+      "title": "Floculação",
+      "points": [
+        "Presença de Aℓ(OH)3",
+        "Aℓ(OH)3: substância gelatinosa"
+      ]
+    }
+  ]
+}

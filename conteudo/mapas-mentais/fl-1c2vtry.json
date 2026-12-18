@@ -1,0 +1,71 @@
+{
+  "center": "Eletrodinâmica e Circuitos",
+  "branches": [
+    {
+      "title": "Natureza e intensidade",
+      "points": [
+        "Existência ligada a cargas positivas e negativas",
+        "Eletrônica: deslocamento de elétrons livres",
+        "Sentido real: polo negativo → polo positivo",
+        "Iônica: íons + e − em sentidos opostos",
+        "Intensidade: I = Q/Δt, em ampère (A)"
+      ]
+    },
+    {
+      "title": "Tipos e efeitos",
+      "points": [
+        "Contínua: estabelecida por baterias de automóveis",
+        "Alternada: intensidade e sentido variam periodicamente",
+        "Alternada é usada nas residências",
+        "Efeitos: Joule, luminoso, magnético, químico, fisiológico",
+        "Joule: energia elétrica vira energia térmica"
+      ]
+    },
+    {
+      "title": "Resistência elétrica",
+      "points": [
+        "R = U/i; unidade ohm (Ω)",
+        "Diretamente proporcional ao comprimento do fio",
+        "Inversamente proporcional à área do fio",
+        "Reostatos: resistências variáveis"
+      ]
+    },
+    {
+      "title": "Potência, capacitores, circuito",
+      "points": [
+        "Pot = W/Δt (trabalho por tempo)",
+        "Q = CU: carga, capacitância e ddp",
+        "Circuito: caminhos para passagem da corrente",
+        "Interruptores e chaves: dispositivos de manobra"
+      ]
+    },
+    {
+      "title": "Associação de resistores",
+      "points": [
+        "Série: ddp total soma ddps individuais",
+        "Paralelo: mesma ddp para todos",
+        "Paralelo: falha de um não interrompe demais"
+      ]
+    },
+    {
+      "title": "Geradores elétricos",
+      "points": [
+        "Outras energias → elétrica; aumenta carga potencial",
+        "U = e − ri (e = força eletromotriz)",
+        "U: ddp lançada; ri: ddp remanescente na bateria",
+        "Série e paralelo; série aumenta potência",
+        "Ideal: resistência interna nula, não dissipa energia"
+      ]
+    },
+    {
+      "title": "Kirchhoff e instrumentos",
+      "points": [
+        "Leis: dos nós e das malhas",
+        "Lei dos nós: soma entradas = soma saídas",
+        "Amperímetro: mede intensidade; série, resistência nula ideal",
+        "Voltímetro: mede ddp; resistência interna infinita ideal",
+        "Ponte de Wheatstone: descobre resistência desconhecida"
+      ]
+    }
+  ]
+}

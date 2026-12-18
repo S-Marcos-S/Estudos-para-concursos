@@ -1,0 +1,65 @@
+{
+  "center": "Reações Orgânicas",
+  "branches": [
+    {
+      "title": "Visão Geral",
+      "points": [
+        "Identificar reagente, catalisador e produto",
+        "Organizar os tipos pelos produtos formados",
+        "Associar produto característico e catalisador"
+      ]
+    },
+    {
+      "title": "Oxidação e Ozonólise",
+      "points": [
+        "Branda em hidrocarbonetos forma diálcoois vicinais",
+        "Enérgica em hidrocarbonetos: cetonas e ácidos carboxílicos",
+        "Ozonólise forma aldeídos e cetonas",
+        "Álcool primário oxidado: aldeídos e ácidos carboxílicos",
+        "Álcool secundário oxidado forma cetonas"
+      ]
+    },
+    {
+      "title": "Substituição e Catalisadores",
+      "points": [
+        "Nitração: catalisador ácido sulfúrico",
+        "Ácido sulfúrico é forte agente desidratante",
+        "Sulfonação: catalisador trióxido de enxofre",
+        "Halogenação: catalisador luz"
+      ]
+    },
+    {
+      "title": "Testes de Distinção",
+      "points": [
+        "Bromo distingue alcenos de alcanos",
+        "Baeyer distingue alcenos de cicloalcanos"
+      ]
+    },
+    {
+      "title": "Hidrólise",
+      "points": [
+        "Quebra de ligações por reação com água",
+        "Em ésteres, pode ser ácida ou alcalina",
+        "Alcalina em ésteres forma sal e álcool"
+      ]
+    },
+    {
+      "title": "Saponificação e Transesterificação",
+      "points": [
+        "Saponificação: hidrólise alcalina de triglicerídeos",
+        "Sabão é sal derivado de ácido graxo",
+        "Detergente é sal de ácido sulfônico",
+        "Transesterificação: triglicerídeos + álcool → biodiesel e glicerol",
+        "Biodiesel: mistura de monoésteres derivados de ácidos graxos"
+      ]
+    },
+    {
+      "title": "Eliminação e Adição",
+      "points": [
+        "Eliminação diminui átomos do reagente orgânico",
+        "Desidratação é exemplo de eliminação",
+        "Hidrogenação é exemplo de adição"
+      ]
+    }
+  ]
+}

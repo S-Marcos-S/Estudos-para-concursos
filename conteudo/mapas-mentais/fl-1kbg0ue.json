@@ -1,0 +1,35 @@
+{
+  "center": "Animais: Platelmintos e Corais",
+  "branches": [
+    {
+      "title": "Visão geral",
+      "points": [
+        "Dois exemplos geram dúvidas no vestibular",
+        "Veremos platelmintos e corais nesta aula"
+      ]
+    },
+    {
+      "title": "Platelmintos: características",
+      "points": [
+        "Triblásticos: endoderma, mesoderma e ectoderma",
+        "Simetria bilateral no corpo",
+        "Sistema nervoso em escada"
+      ]
+    },
+    {
+      "title": "Ausência de sistemas",
+      "points": [
+        "Sem sistema circulatório",
+        "Sem sistema respiratório",
+        "Trocas ocorrem por difusão"
+      ]
+    },
+    {
+      "title": "Corais",
+      "points": [
+        "São animais, e não plantas",
+        "Fazem mutualismo com algas"
+      ]
+    }
+  ]
+}

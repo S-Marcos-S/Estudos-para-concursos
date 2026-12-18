@@ -1,0 +1,74 @@
+{
+  "center": "Geopolítica: poder, território, identidade, recursos",
+  "branches": [
+    {
+      "title": "Conceitos fundamentais",
+      "points": [
+        "Território: onde se exerce poder; ex.: Comando Vermelho",
+        "Estado: povo, território e governo reconhecido internacionalmente",
+        "Nação: sentimento de pertencimento; ex.: catalães na Espanha",
+        "Curdos: 32 milhões entre Turquia, Irã, Iraque, Síria",
+        "Sem país, curdos desejam um Estado próprio"
+      ]
+    },
+    {
+      "title": "Neoliberalismo e globalização",
+      "points": [
+        "Estado fora da economia; livre concorrência",
+        "Privatizações e abertura de mercado",
+        "Flexibilização das leis trabalhistas",
+        "Redução das barreiras ao comércio internacional",
+        "Globalização: circulação de pessoas, produtos e trocas comerciais"
+      ]
+    },
+    {
+      "title": "Europa: UE e nacionalismos",
+      "points": [
+        "Após fim da URSS, Iugoslávia fragmentou-se por tensões étnicas",
+        "Leste na UE (2004): corredor energético, mercado consumidor",
+        "Passado socialista e economia fraca atrasaram o Leste",
+        "Turquia fora da UE: maioria muçulmana, questão curda",
+        "Turquia é corredor para Oriente Médio instável"
+      ]
+    },
+    {
+      "title": "Ucrânia, Cáucaso e Chechênia",
+      "points": [
+        "Ucrânia aproximou-se da OTAN e da UE",
+        "Rússia quer gasodutos ucranianos (petróleo/gás) no corredor energético",
+        "Cáucaso: corredor energético com solo tchernozion (terra negra)",
+        "Chechênia: república autônoma russa com PIB regional elevado",
+        "Chechênia muçulmana quer independência da Rússia ortodoxa"
+      ]
+    },
+    {
+      "title": "Oriente Médio e petróleo",
+      "points": [
+        "Sucessão de Maomé: xiitas, familiar; sunitas, não necessariamente",
+        "OPEP elevou preço punindo Israel/EUA após Yom Kippur (1ª crise)",
+        "Saddam sunita (Iraque, 1979): nacionalista, pan-arabista, governo secular",
+        "Saddam invadiu o Kuwait e guerreou com o Irã",
+        "EUA capturaram Saddam em 2003; xiitas o mataram em 2006"
+      ]
+    },
+    {
+      "title": "Primavera Árabe e conflitos",
+      "points": [
+        "Protestos iniciados na Tunísia (2011) contra ditaduras africanas",
+        "Síria: monarquia recusou abertura política em 2011",
+        "Na Síria lutam rebeldes, governo e Hezbollah",
+        "Estado Islâmico: caos no Iraque após saída dos EUA (2011)"
+      ]
+    },
+    {
+      "title": "América do Sul; terremotos",
+      "points": [
+        "1990: direita, crescimento, abertura; 2000: Onda Vermelha social",
+        "Boom das commodities sustentou esquerda; crise de 2008 derrubou preços",
+        "Direita voltou nos anos 2010: Temer e Bolsonaro",
+        "Richter mede magnitude (energia); Mercalli mede intensidade (danos)",
+        "Mesma magnitude: Mercalli menor em país desenvolvido que pobre"
+      ]
+    }
+  ]
+}

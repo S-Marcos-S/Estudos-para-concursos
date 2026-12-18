@@ -1,0 +1,25 @@
+{
+  "center": "2 - Progressão Aritmética e Geométrica",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula de 2 - Progressão Aritmética e Geométrica, você revisa os fatos centrais do tóp",
+        "Progressão geométrica fómula da soma finita dos termos — Caso informe o ultimo termo - Sn ",
+        "Progressão geométrica Definição — Sequencia de números em que a razão (q) entre dois termo",
+        "Soma dos n primeiros ímpares positivos Fórmula — Sn = n2",
+        "Exemplifique uma PA crescente — 2, 4, 6, 8, 10. r = +2."
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Progressão geométrica fómula da soma finita dos termos: Caso informe o ultimo termo - Sn =",
+        "Progressão geométrica Definição: Sequencia de números em que a razão (q) entre dois termos",
+        "Soma dos n primeiros ímpares positivos Fórmula: Sn = n2",
+        "Exemplifique uma PA crescente: 2, 4, 6, 8, 10. r = +2.",
+        "Exemplifique uma PA constante: 3, 3, 3, 3 r = 0."
+      ]
+    }
+  ]
+}

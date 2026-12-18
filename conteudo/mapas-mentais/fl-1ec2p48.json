@@ -1,0 +1,75 @@
+{
+  "center": "Brasil Império (1822–1888)",
+  "branches": [
+    {
+      "title": "Independência e Primeiro Reinado",
+      "points": [
+        "D. Pedro I recusa voltar a Portugal",
+        "1822: Independência proclamada em 7 de setembro",
+        "EUA reconhecem sem cobrar: política Monroe",
+        "Inglaterra: tratados de 1810 prejudicam empresários brasileiros",
+        "Portugal reconhece mediante indenização com empréstimos ingleses"
+      ]
+    },
+    {
+      "title": "Constituição 1824 e Queda",
+      "points": [
+        "Outorgada: Poder Moderador, voto censitário, senadores vitalícios",
+        "Catolicismo oficial; escravidão legítima; cultos só privados",
+        "Confederação do Equador reprimida; morre Frei Caneca",
+        "Guerra da Cisplatina cria Uruguai independente",
+        "1831: autoritarismo e Noite das Garrafadas; abdicação"
+      ]
+    },
+    {
+      "title": "Período Regencial e Federalismo",
+      "points": [
+        "Instabilidade e disputa entre centralização e autonomia provincial",
+        "Moderadores criticam Pedro I, mas defendem monarquia",
+        "Exaltados: voto universal, abolição; restauradores: volta imperial",
+        "Guarda Nacional; 1834: Regência Una e assembleias provinciais",
+        "Araújo Lima reduz federalismo; Maioridade aos 14 anos"
+      ]
+    },
+    {
+      "title": "Revoltas Regenciais",
+      "points": [
+        "Malês: escravos islâmicos contra escravidão, por liberdade religiosa",
+        "Farroupilha (RS): elite pecuarista contra charque uruguaio; república",
+        "Sabinada (Bahia, 1837): pobres contra recrutamento; república proclamada",
+        "Balaiada (1838–41): miséria, injustiças; repressão de Caxias",
+        "Cabanagem (Pará, 1835–40): ricos e pobres reunidos"
+      ]
+    },
+    {
+      "title": "Segundo Reinado: Estabilidade",
+      "points": [
+        "Presidente do Conselho estabiliza disputas liberal-conservadoras",
+        "Praieira pede voto universal, liberdade de expressão",
+        "Tarifa Alves Branco (1844) eleva tarifas inglesas",
+        "Era Mauá (1850–1870): ferrovias, bondes, gás, estaleiros",
+        "Capital do tráfico financia surto, não industrialização plena"
+      ]
+    },
+    {
+      "title": "Escravidão, Leis e Abolição",
+      "points": [
+        "Luís Gama, Nabuco e Inglaterra pressionam abolição",
+        "Bill Aberdeen (1845) e Eusébio (1850) encerram tráfico",
+        "Lei de Terras: compra obrigatória prejudica libertos",
+        "Lei Saraiva: voto exige alfabetização; exclui ex-escravos",
+        "Lei Áurea (1888): Isabel liberta todos, sem indenização"
+      ]
+    },
+    {
+      "title": "Política Externa e Paraguai",
+      "points": [
+        "Questão Christie: Pedro II paga resgate à Inglaterra",
+        "Solano López busca mar; invade Mato Grosso, Argentina",
+        "Tríplice Aliança: Brasil, Argentina e Uruguai vencem",
+        "Inglaterra financia aliados com empréstimos e armas",
+        "Exército sai político: abolicionista e republicano"
+      ]
+    }
+  ]
+}

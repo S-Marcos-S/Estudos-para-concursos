@@ -1,0 +1,49 @@
+{
+  "center": "Introdução à Mecânica",
+  "branches": [
+    {
+      "title": "Definição",
+      "points": [
+        "Estuda os movimentos dos corpos",
+        "Considera suas evoluções temporais"
+      ]
+    },
+    {
+      "title": "Quatro subdivisões",
+      "points": [
+        "Divide o estudo em áreas",
+        "Cinemática e Dinâmica",
+        "Estática e Hidrostática"
+      ]
+    },
+    {
+      "title": "Cinemática",
+      "points": [
+        "Descrição dos movimentos",
+        "Sem considerar as causas"
+      ]
+    },
+    {
+      "title": "Dinâmica",
+      "points": [
+        "Estuda o movimento de um corpo",
+        "Estuda as causas desse movimento"
+      ]
+    },
+    {
+      "title": "Estática",
+      "points": [
+        "Sistemas sob ação de forças",
+        "Forças que se equilibram"
+      ]
+    },
+    {
+      "title": "Hidrostática",
+      "points": [
+        "Estuda fluidos em repouso",
+        "Significa \"estática da água\"",
+        "Estática dos fluidos em geral"
+      ]
+    }
+  ]
+}

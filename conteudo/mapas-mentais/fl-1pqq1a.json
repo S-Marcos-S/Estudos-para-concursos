@@ -1,0 +1,64 @@
+{
+  "center": "Segundo Reinado (1840-1889)",
+  "branches": [
+    {
+      "title": "Início do Reinado",
+      "points": [
+        "D. Pedro II aos 15: grandes poderes, estabilidade política-econômica",
+        "Golpe da Maioridade (1840) liberal encerra Regência revoltosa",
+        "Eleições de 1840 conhecidas como eleições do “cacete”"
+      ]
+    },
+    {
+      "title": "Sistema Político",
+      "points": [
+        "Parlamentarismo às avessas: Parlamento subordinado ao imperador",
+        "Poder centralizado, oligárquico e pouco democrático",
+        "Poder Moderador mantido; conservadores defendem centralização política",
+        "Ministério da Conciliação entre 1853 e 1858"
+      ]
+    },
+    {
+      "title": "Economia Cafeeira",
+      "points": [
+        "Primeira região: Rio de Janeiro, São Paulo, Minas Gerais",
+        "Melhor estabelecida: oeste paulista e norte paranaense",
+        "Elites: fluminenses barões do café, paulistas burguesia cafeeira"
+      ]
+    },
+    {
+      "title": "Revoltas e Conflitos",
+      "points": [
+        "Praieira (1848-1850), Pernambuco: caráter republicano",
+        "Liberais contra conservadores; última revolta do período imperial",
+        "Quebra-Quilos (1872-1877): novo sistema francês de pesos e medidas",
+        "Questão Christie: britânicos fora dos tribunais; relações com Inglaterra cortadas"
+      ]
+    },
+    {
+      "title": "Guerra do Paraguai",
+      "points": [
+        "1864-1870, Tríplice Aliança: Brasil, Argentina e Uruguai",
+        "Batalha do Avaí (1868): um dos últimos episódios",
+        "Escravos podiam alistar-se nos Voluntários da Pátria",
+        "Vitória brasileira, com mudanças sociais e prejuízos econômicos"
+      ]
+    },
+    {
+      "title": "Abolição Gradual",
+      "points": [
+        "Eusébio de Queiroz proíbe tráfico interatlântico de africanos; mantém interprovincial",
+        "Ventre Livre: livres filhos de escravos nascidos desde 1871",
+        "Sexagenários: liberdade para escravos com mais de 65 anos",
+        "Lei Áurea assinada em 13 de maio de 1888"
+      ]
+    },
+    {
+      "title": "Fim do Reinado",
+      "points": [
+        "D. Pedro contrapõe-se às elites, Igreja e militares",
+        "Proclamação da República: primeiro presidente, Marechal Deodoro da Fonseca"
+      ]
+    }
+  ]
+}

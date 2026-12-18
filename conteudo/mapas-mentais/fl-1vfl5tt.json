@@ -1,0 +1,62 @@
+{
+  "center": "Hidrostática: Fluidos em Equilíbrio",
+  "branches": [
+    {
+      "title": "Conceito Inicial",
+      "points": [
+        "Estuda força por e sobre fluidos em equilíbrio",
+        "Fluidos incluem líquidos e gases",
+        "Abrange pressão, densidade, Stevin, Pascal e Arquimedes"
+      ]
+    },
+    {
+      "title": "Pressão e Densidade",
+      "points": [
+        "Pressão: P = F/A, grandeza escalar",
+        "Menor área de aplicação, maior pressão",
+        "Densidade absoluta: d = m/V, em kg/m³",
+        "Massa específica: μ = m/V, substância homogênea",
+        "Maior volume, mesma massa: densidade pode ser < água"
+      ]
+    },
+    {
+      "title": "Pressão Atmosférica",
+      "points": [
+        "Ar exerce sobre a superfície terrestre",
+        "Maior altitude, menor pressão",
+        "Nível do mar: suporta coluna de água de 10 m",
+        "Torricelli: equivale a 760 mm de mercúrio"
+      ]
+    },
+    {
+      "title": "Teorema de Stevin",
+      "points": [
+        "ΔP = μ·g·Δh",
+        "Só altura da coluna; independe da forma do recipiente",
+        "Mesmo nível: mesma pressão, pontos isóbaros",
+        "Vasos comunicantes abertos com água: colunas iguais",
+        "20 m: 3 atm = ar (1) + água (2)"
+      ]
+    },
+    {
+      "title": "Princípio de Pascal",
+      "points": [
+        "Líquido perfeito: volume constante, viscosidade desprezível",
+        "Líquidos incompressíveis; força perpendicular às superfícies",
+        "Pressão aplicada transmite-se integralmente no líquido ideal",
+        "F1/A1 = F2/A2",
+        "Exemplos: seringas de injeção e freios hidráulicos"
+      ]
+    },
+    {
+      "title": "Teorema de Arquimedes",
+      "points": [
+        "Imersão parcial ou total em qualquer fluido gera empuxo",
+        "Empuxo: força vertical, de baixo para cima",
+        "Igual ao peso do líquido deslocado",
+        "E = df·Vf·g; df densidade, Vf volume do fluido",
+        "Grandeza vetorial, em Newton; peso do corpo inalterado"
+      ]
+    }
+  ]
+}

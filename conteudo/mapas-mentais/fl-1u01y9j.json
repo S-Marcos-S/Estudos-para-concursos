@@ -1,0 +1,47 @@
+{
+  "center": "Estequiometria: cálculo de mols",
+  "branches": [
+    {
+      "title": "Base quantitativa",
+      "points": [
+        "Quantidades expressas em número de mols",
+        "Essencial: n, Clapeyron e Avogadro"
+      ]
+    },
+    {
+      "title": "Cálculo do n",
+      "points": [
+        "Fórmula: n = m/MM",
+        "n: número de mols",
+        "m representa a massa",
+        "MM representa a massa molar"
+      ]
+    },
+    {
+      "title": "Equação de Clapeyron",
+      "points": [
+        "Fórmula: PV = nRT",
+        "P: pressão; V: volume",
+        "n: número de mols",
+        "R: constante; T: temperatura"
+      ]
+    },
+    {
+      "title": "Valores de R",
+      "points": [
+        "Três valores possíveis para R",
+        "R = 0,082 atm.L/mol.K",
+        "R = 8,314/mol.K",
+        "R = 1,987 cal/mol.K"
+      ]
+    },
+    {
+      "title": "Constante de Avogadro",
+      "points": [
+        "Valor: 6,02 x 10²³",
+        "Memorizar junto a n = m/MM",
+        "Memorizar junto a PV = nRT"
+      ]
+    }
+  ]
+}

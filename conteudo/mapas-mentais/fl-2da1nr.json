@@ -1,0 +1,71 @@
+{
+  "center": "Formas Nominais do Verbo",
+  "branches": [
+    {
+      "title": "Conceito e funções",
+      "points": [
+        "Infinitivo, gerúndio e particípio",
+        "Valem como substantivo, adjetivo e advérbio",
+        "Estudar: sujeito; correndo: modo; iluminada: adjetivo",
+        "Peças centrais das locuções verbais"
+      ]
+    },
+    {
+      "title": "Infinitivo",
+      "points": [
+        "Impessoal: -ar (1ª), -er (2ª), -ir (3ª)",
+        "Impessoal não é flexionado",
+        "Pessoal flexiona conforme pessoa gramatical",
+        "Ex.: para eu estudar, tu estudares"
+      ]
+    },
+    {
+      "title": "Gerúndio e particípio",
+      "points": [
+        "Em -ndo, expressa continuidade: lendo, trabalhando",
+        "Em Portugal: \"estou a trabalhar\"",
+        "Regular: -ado (1ª), -ido (2ª/3ª)",
+        "Irregular/reduzido; passiva, tempos compostos, orações reduzidas",
+        "Abundantes: 2+ formas, geralmente particípio; chegar/trazer não"
+      ]
+    },
+    {
+      "title": "Locução verbal",
+      "points": [
+        "Principal: sentido pleno, último, em forma nominal",
+        "Auxiliar flexiona número, pessoa, tempo, modo",
+        "Principais auxiliares: ter, haver, ser, estar",
+        "Ocasionais: ir, vir, andar, tornar, ficar, dever, acabar, começar",
+        "Unidade de sentido, mesmo sujeito: vai resolver"
+      ]
+    },
+    {
+      "title": "Causativos e sensitivos",
+      "points": [
+        "Fazer, mandar, deixar exprimem causa",
+        "Fiz chorar, mandei sair, deixei falar",
+        "Sensitivos indicam um dos sentidos"
+      ]
+    },
+    {
+      "title": "Tempo e modo",
+      "points": [
+        "Tempo situa fato em relação à fala; ocorrência ≠ narração",
+        "Presente; pretérito perfeito/mais-que-perfeito simples/compostos; imperfeito",
+        "Futuro do presente (simples/composto) e do pretérito",
+        "Indicativo: fato certo, real",
+        "Subjuntivo: dúvida, probabilidade, hipótese, condição, desejo"
+      ]
+    },
+    {
+      "title": "Aspecto, classificações e análise",
+      "points": [
+        "Aspecto: duração/percurso; pontual momentâneo ou durativo",
+        "Irregulares alteram radical: digo, caibo, faço, meço",
+        "Tempos derivados dos primitivos ajudam a prever",
+        "Vicários substituem verbos e evitam repetição",
+        "Análise: forma, função; auxiliar + mesmo sujeito = locução"
+      ]
+    }
+  ]
+}

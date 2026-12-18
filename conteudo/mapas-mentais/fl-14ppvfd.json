@@ -1,0 +1,60 @@
+{
+  "center": "Fuso Horário",
+  "branches": [
+    {
+      "title": "Orientação pelo Sol",
+      "points": [
+        "Sol nasce no leste e se põe no oeste",
+        "Manhã: sombra para oeste; tarde: para leste",
+        "Setentrional é norte; meridional é sul",
+        "Acima do zênite projeta norte; abaixo, sul",
+        "Maçã acima de Capricórnio, tarde verão norte: nordeste"
+      ]
+    },
+    {
+      "title": "Zênite e estações",
+      "points": [
+        "Zênite: radiação solar perpendicular à superfície terrestre",
+        "Solstício: zênite nos trópicos, 21/12 e 21/06",
+        "Equinócio: noites iguais nos hemisférios, 21/03 e 23/09",
+        "Dia aumenta do fim do inverno ao solstício verão",
+        "Verão começa no solstício, dia mais longo; inverno, mais curto"
+      ]
+    },
+    {
+      "title": "Duração do dia",
+      "points": [
+        "Macapá, no equador: 12h de dia, 12h noite",
+        "São Paulo, nos trópicos: verão dias longos, noites curtas",
+        "São Paulo no inverno: dias curtos, noites longas",
+        "No verão, dia paulista maior que em Macapá",
+        "Dia mais longo depende da estação"
+      ]
+    },
+    {
+      "title": "Projeções cartográficas",
+      "points": [
+        "Cilíndrica: latitudes baixas; cônica: médias; azimutal: altas",
+        "Conforme (Mercator): deforma área, mantém forma",
+        "Equivalente (Peters): deforma forma, mantém área",
+        "Mercator: paralelos formam ângulos constantes com meridianos"
+      ]
+    },
+    {
+      "title": "Antípoda",
+      "points": [
+        "Latitude: inverta o sentido",
+        "Longitude: 180 menos valor, inverta sentido",
+        "Exemplo: 15° norte, 45° leste → 15° sul, 135° oeste"
+      ]
+    },
+    {
+      "title": "Horário de verão",
+      "points": [
+        "Adiante o relógio em uma hora",
+        "5h viram 6h; 19h viram 20h",
+        "Acordar às 6h para escola: ainda escuro"
+      ]
+    }
+  ]
+}

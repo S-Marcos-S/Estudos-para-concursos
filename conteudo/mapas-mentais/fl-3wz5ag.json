@@ -1,0 +1,61 @@
+{
+  "center": "Ligações químicas",
+  "branches": [
+    {
+      "title": "Ligação iônica e covalente",
+      "points": [
+        "Iônica: metal perde elétrons; cátions/ânions, metal+ametal/semimetal/H; NaCl",
+        "Covalente: compartilhamento entre H, ametais/semimetais, sem íons; σ ou π",
+        "Dativa: seta → ao receptor; exige estabilidade e elétrons disponíveis",
+        "Átomos mono, bi, tri ou tetravalentes conforme elétrons compartilhados"
+      ]
+    },
+    {
+      "title": "Ligação metálica e octeto",
+      "points": [
+        "Entre metais: perda de elétrons da camada de valência",
+        "Nuvem de elétrons confere maleabilidade e ductibilidade",
+        "Dois+ metais: liga — aço, aço inoxidável, bronze, latão",
+        "Octeto não vale para todos; exceção: metais de transição",
+        "Número de oxidação: carga real conforme elétrons perdidos/ganhos"
+      ]
+    },
+    {
+      "title": "Geometria molecular",
+      "points": [
+        "Distribuição espacial dos átomos na molécula",
+        "Pares eletrônicos da valência se repelem, determinando arranjo",
+        "Arranjos: angular, linear, piramidal, trigonal plana, tetraédrica"
+      ]
+    },
+    {
+      "title": "Polaridade e fórmulas",
+      "points": [
+        "Momento dipolar µ: vetor do menos ao mais eletronegativo",
+        "Covalente polar: par desloca-se ao mais eletronegativo; Cl₂ apolar",
+        "Molecular/bruta: só nº de átomos; eletrônica: fórmula de Lewis",
+        "Estrutural plana: traços = pares compartilhados",
+        "Iônica: indica íons formados e sua proporção"
+      ]
+    },
+    {
+      "title": "Forças intermoleculares",
+      "points": [
+        "Tipos: ligação de hidrogênio, dipolo permanente, dipolo induzido",
+        "Hidrogênio, a mais forte: polar, H + eletronegativo pequeno; água",
+        "Dipolo induzido: em todas, exclusivo das apolares",
+        "Apolares dissolvem-se bem em solventes apolares"
+      ]
+    },
+    {
+      "title": "Propriedades e resolução",
+      "points": [
+        "Iônicos: sólidos a 25 °C; conduzem só líquidos",
+        "Covalentes: sólidos, líquidos ou gasosos à temperatura ambiente",
+        "Metálica: condução exige íons com capacidade de movimento",
+        "Resolver: identificar participantes e tipo de ligação",
+        "Depois: geometria, polaridade e forças explicam propriedades"
+      ]
+    }
+  ]
+}

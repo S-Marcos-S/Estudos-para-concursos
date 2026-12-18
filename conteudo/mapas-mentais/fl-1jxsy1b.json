@@ -1,0 +1,74 @@
+{
+  "center": "Filosofia Contemporânea",
+  "branches": [
+    {
+      "title": "Nietzsche: crítica à moral",
+      "points": [
+        "Moral cristã-ocidental: cristianismo e Sócrates",
+        "Valoriza só apolíneo: razão e controle",
+        "Dionisíaco reprimido: instintos, paixões e prazeres",
+        "Repressão gera Santo Cristão ressentido e decadente",
+        "Moral de escravos: sofrimento e amargura"
+      ]
+    },
+    {
+      "title": "Martelo, niilismo e super-homem",
+      "points": [
+        "Filosofia com martelo nega moral tradicional",
+        "Niilismo transitório: sem vida eterna nem recompensa",
+        "Camelo sofre; leão revolta-se: niilismo",
+        "Criança ressignifica e cria novo sentido",
+        "Super-homem constrói nova ordem de valores"
+      ]
+    },
+    {
+      "title": "Freud: id, ego, superego",
+      "points": [
+        "Id inconsciente busca prazer sexual",
+        "Ego consciente administra id e superego",
+        "Superego cultural reprime e limita",
+        "Libido: energia para buscar prazer sexual",
+        "Id límbico; ego, córtex pré-frontal"
+      ]
+    },
+    {
+      "title": "Sartre: existencialismo e liberdade",
+      "points": [
+        "Existência precede a essência",
+        "Primeiro nascemos; depois formamos personalidade",
+        "“O homem é aquilo que ele faz de si mesmo”",
+        "Liberdade absoluta, sem determinismo",
+        "Responsabilidade total pelas atitudes e rumo"
+      ]
+    },
+    {
+      "title": "Autenticidade, angústia e má-fé",
+      "points": [
+        "Ser em si: objeto, vida inautêntica",
+        "Ser para si: sentido autônomo, autêntico",
+        "Angústia: sentimento ruim diante da escolha",
+        "Má-fé conosco alivia a angústia"
+      ]
+    },
+    {
+      "title": "Foucault: os dois poderes",
+      "points": [
+        "Formal: poder do Estado",
+        "Informal: muito mais forte que formal",
+        "Atua pelos microssistemas de poder",
+        "Sociedade vigia e pune indiretamente",
+        "Funciona como força coercitiva"
+      ]
+    },
+    {
+      "title": "Padrões, vigilância e exclusão",
+      "points": [
+        "Padrões estéticos, familiares, sexuais, de sucesso",
+        "Dentro do padrão: normal; fora: anormal",
+        "Sociedade vigia e é vigiada constantemente",
+        "Quem não se enquadra é excluído",
+        "Exemplo: aluno novo vigiado e punido pelo grupo"
+      ]
+    }
+  ]
+}

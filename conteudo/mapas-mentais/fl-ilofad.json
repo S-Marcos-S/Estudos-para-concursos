@@ -1,0 +1,70 @@
+{
+  "center": "América Colonial",
+  "branches": [
+    {
+      "title": "Ciclo do Açúcar",
+      "points": [
+        "Séculos XVI-XVIII: ouro branco, altos lucros, clima e solo favoráveis",
+        "Destino principal Europa; financiamento da burguesia holandesa",
+        "Tabaco e algodão também foram produtos de destaque",
+        "Fim: Antilhas holandesas superaram e suprimiram produção brasileira"
+      ]
+    },
+    {
+      "title": "Plantation",
+      "points": [
+        "Monocultura, latifúndio, escravismo e mercado externo",
+        "Pacto colonial: comércio somente com a Metrópole",
+        "Terras ociosas do senhor de engenho: lavradores",
+        "Brechas camponesas: subsistência insuficiente, pouco incentivadas pelo senhor"
+      ]
+    },
+    {
+      "title": "Escravidão Inicial",
+      "points": [
+        "Começo com indígenas, chamados negros da terra",
+        "1570: leis portuguesas proibiram escravização indígena",
+        "Jesuítas e Igreja contrários à escravização indígena",
+        "Igreja não se posicionou contra escravização negra"
+      ]
+    },
+    {
+      "title": "Tráfico Negreiro",
+      "points": [
+        "Escambo: tecidos, joias, tabaco, armas, cachaça, algodão",
+        "Tumbeiros: mortes por péssimas condições e banzo (melancolia)",
+        "Principais vendas: Rio de Janeiro e Salvador",
+        "Expectativa de trabalho africano: cerca de 10 anos",
+        "Pão alimenta, pano veste, pau controla (açoite, Debret)"
+      ]
+    },
+    {
+      "title": "Invasões Francesas",
+      "points": [
+        "Colônias Antártica e Equinocial: Rio de Janeiro e Maranhão",
+        "São Luís (1612-1615): controlar navios espanhóis da prata",
+        "Confederação dos Tamoios: portugueses e índios contra França"
+      ]
+    },
+    {
+      "title": "Domínio Holandês",
+      "points": [
+        "Filipe II cortou relações com a Holanda",
+        "União Ibérica perdeu monopólio açucareiro para holandeses",
+        "Período Nassoviano: domínio da economia açucareira",
+        "Insurreição Pernambucana expulsou holandeses do Nordeste",
+        "Motivos: endividamento dos engenhos, açúcar em queda, cobrança diferenciada dívidas"
+      ]
+    },
+    {
+      "title": "Expansão e Missões",
+      "points": [
+        "Território ampliado por bandeirantes, jesuítas e agropecuária",
+        "Bandeiras (XVII-XVIII) intensificadas pela corrida do ouro",
+        "Companhia de Jesus (1534): estudantes da Universidade de Paris",
+        "Basco Íñigo López lidera; Santo Inácio; bula papal em 1540",
+        "Latifúndios às margens do São Francisco: Rio dos Currais"
+      ]
+    }
+  ]
+}

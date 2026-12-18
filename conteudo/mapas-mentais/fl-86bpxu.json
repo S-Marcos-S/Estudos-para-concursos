@@ -1,0 +1,70 @@
+{
+  "center": "Filosofia Moderna: conhecer e organizar",
+  "branches": [
+    {
+      "title": "Descartes e racionalismo",
+      "points": [
+        "Conhecimento só pela razão: certeza, demonstração, análise",
+        "Discurso do Método inaugurou filosofia moderna; francês popularizador",
+        "Homem: substância extensa e pensante",
+        "Conhecimento imaginado como árvore",
+        "Razão, espírito, mente, alma: mesmo significado"
+      ]
+    },
+    {
+      "title": "Dúvida e método",
+      "points": [
+        "Dúvida metódica: duvidar de tudo",
+        "Gênio maligno: Deus enganador faz-nos crer certos",
+        "Segunda certeza: Deus; só ideias quantitativas verdadeiras",
+        "Regras: evidência, análise, síntese, enumeração sem omissões"
+      ]
+    },
+    {
+      "title": "Bacon e empirismo",
+      "points": [
+        "Conhecimento fruto das experiências",
+        "Crítico de Aristóteles; método no Novum Organum",
+        "Abandonar ídolos para progredir cientificamente"
+      ]
+    },
+    {
+      "title": "Ídolos a abandonar",
+      "points": [
+        "Tribo: sem conexão entre natureza humana e coisas",
+        "Caverna: não analisar natureza por crenças particulares",
+        "Foro: impossível descobrir natureza só conversando com outros",
+        "Teatro: não crer falsas doutrinas filosóficas e científicas"
+      ]
+    },
+    {
+      "title": "Newton e Principia",
+      "points": [
+        "Nome completo: Princípios Matemáticos da Filosofia Natural",
+        "Primeira obra a descrever quantitativamente o universo",
+        "Unificou empirismo e racionalismo",
+        "Deus racional considerado plausível",
+        "Influenciou muito as revoluções industriais"
+      ]
+    },
+    {
+      "title": "Hobbes: natureza humana",
+      "points": [
+        "Contrariou aristotélicos; organização social: causa e efeito",
+        "Homem mau por natureza: lobo do homem",
+        "Sociabilidade criada, não inata",
+        "Estado de natureza: barbárie inicial"
+      ]
+    },
+    {
+      "title": "Leviatã e Estado",
+      "points": [
+        "Renunciar parte do poder, transferindo-o a outro homem",
+        "Obra principal; contrato que cria poder estatal",
+        "Por que Estado? Origem do poder absoluto",
+        "Monarquia ideal; crítica à democracia",
+        "Causa guerra civil inglesa: soberania rei–parlamento dividida"
+      ]
+    }
+  ]
+}

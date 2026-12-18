@@ -1,0 +1,75 @@
+{
+  "center": "Geografia de Populações",
+  "branches": [
+    {
+      "title": "Conceitos básicos",
+      "points": [
+        "Populoso: grande população absoluta; povoado: alta densidade",
+        "Ecúmene favorável: relevo suave, clima ameno, água",
+        "Anecumene desfavorável: desertos, altitudes, relevo acidentado",
+        "Crescimento vegetativo: nascimentos menos mortes",
+        "Superpovoamento: Estado não garante necessidades básicas"
+      ]
+    },
+    {
+      "title": "Teorias e transição",
+      "points": [
+        "Malthusiana: comida em PA, população em PG; controlar natalidade",
+        "Neomalthusiana: crescimento gera subdesenvolvimento; marxista inverte",
+        "Transição demográfica ligada à urbanização; explosão demográfica",
+        "Natalidade alta: contraceptivos precários; filho=mão de obra",
+        "Mortalidade alta: saneamento e atendimento médico precários"
+      ]
+    },
+    {
+      "title": "Desigualdade e desenvolvimento",
+      "points": [
+        "Gini: 0 menor, 1 maior desigualdade de renda",
+        "Brasil: IDH alto = saúde, educação e renda",
+        "Avanços: maior escolaridade e expectativa de vida",
+        "Fome persiste: concentração de renda, perda, desperdício",
+        "Deserto alimentar: sem frescos, dieta de ultraprocessados"
+      ]
+    },
+    {
+      "title": "Setores da economia",
+      "points": [
+        "Primário: agropecuária e extrativismo",
+        "Secundário: transformação, como montar carro",
+        "Terciário: comércio e serviços; lidera PIB e PEA",
+        "Mecanização/automação: desemprego estrutural; fechamentos: conjuntural",
+        "Produtos: reprimarização; população: terciarização"
+      ]
+    },
+    {
+      "title": "Migrações internas",
+      "points": [
+        "Nordeste→Sudeste: maior fluxo, apogeu 1950-1970",
+        "NE sem investimento; SE industrializado atraiu migrantes",
+        "Sem emprego para todos: microcefalia urbana, favelização",
+        "Sul→Centro-Oeste 1960-80: soja, Cerrado hotspot degradado",
+        "Retorno SE→NE nos 2000; desconcentração atrai cidades médias"
+      ]
+    },
+    {
+      "title": "Cidade e mobilidades",
+      "points": [
+        "Conurbação: cidades se encontram, ex. BH-Contagem",
+        "Movimento pendular: deslocamento diário entre cidades",
+        "Baixa renda: especulação e imóveis caros no centro",
+        "Ricos: violência → enclaves fortificados afastados",
+        "Transumância: migração sazonal, ex. colheita do café"
+      ]
+    },
+    {
+      "title": "Refugiados, fronteiras, previdência",
+      "points": [
+        "Refugiado: deslocamento forçado, amparado por leis internacionais",
+        "Causas: guerra, perseguição política, religiosa, étnica, ambiental",
+        "Mais refugiados no mundo pobre: proximidade física/cultural",
+        "Tijuana-San Diego: cidades gêmeas; muro anti-imigração ilegal",
+        "Previdência: mínima 65H/62M; rombo por informalidade/desemprego"
+      ]
+    }
+  ]
+}

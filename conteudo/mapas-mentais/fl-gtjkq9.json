@@ -1,0 +1,60 @@
+{
+  "center": "Genética para o ENEM",
+  "branches": [
+    {
+      "title": "Expressão gênica",
+      "points": [
+        "Penetrância: percentual que expressa o fenótipo esperado",
+        "Norma de reação: conjunto de fenótipos de um genótipo",
+        "Epigenética: fatores que influenciam a expressão gênica",
+        "Pleiotropia: um gene expressa mais de uma característica"
+      ]
+    },
+    {
+      "title": "Interações entre genes",
+      "points": [
+        "Epistasia: um gene impede características de outro",
+        "Interação gênica: dois genes atuam em conjunto sobre mesma característica",
+        "Codominância: heterozigoto expressa dois alelos simultaneamente",
+        "Dominância incompleta: heterozigoto tem fenótipo intermediário",
+        "Dominância incompleta é sinônimo de sem dominância"
+      ]
+    },
+    {
+      "title": "Di-híbridos, ligação e recombinação",
+      "points": [
+        "Di-híbrido apresenta genótipo AaBb",
+        "Ligação gênica é sinônimo de linkage",
+        "Taxa de recombinação: percentual de gametas recombinantes"
+      ]
+    },
+    {
+      "title": "Herança sexual",
+      "points": [
+        "Ligada ao sexo: genes exclusivos do cromossomo X",
+        "Restrita ao sexo: genes exclusivos do cromossomo Y",
+        "Restrita ao sexo é sinônimo de herança holândrica",
+        "Influenciada pelo sexo: concentração de hormônios sexuais"
+      ]
+    },
+    {
+      "title": "Cromossomo X e partenogênese",
+      "points": [
+        "Corpúsculo de Barr é o cromossomo X inativo",
+        "Inativação do X ocorre no período embrionário",
+        "Partenogênese é um processo de reprodução assexuada",
+        "Partenogênese: óvulo não fertilizado origina um indivíduo",
+        "Zangões haploides formam-se por partenogênese"
+      ]
+    },
+    {
+      "title": "Tipos sanguíneos",
+      "points": [
+        "Aglutinogênio é antígeno na membrana da hemácia",
+        "Tipo AB não apresenta aglutininas",
+        "Tipo O não apresenta aglutinogênios",
+        "Eritroblastose fetal: mãe Rh negativo e feto Rh positivo"
+      ]
+    }
+  ]
+}

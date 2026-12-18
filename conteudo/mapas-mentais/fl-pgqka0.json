@@ -1,0 +1,40 @@
+{
+  "center": "Termodinâmica: gases e máquinas térmicas",
+  "branches": [
+    {
+      "title": "Gases e transformações",
+      "points": [
+        "Gás real ≈ ideal: baixa pressão",
+        "Gás real ≈ ideal: elevada temperatura",
+        "Isocórica é sinônimo de isovolumétrica"
+      ]
+    },
+    {
+      "title": "Energia, trabalho, 1ª lei",
+      "points": [
+        "Fórmula da energia interna: gás monoatômico",
+        "Fórmula do trabalho realizado pelo gás",
+        "Fórmula da primeira lei da Termodinâmica",
+        "Identificar a grandeza pedida antes de calcular"
+      ]
+    },
+    {
+      "title": "Máquinas térmicas",
+      "points": [
+        "Rendimento de máquina térmica: fórmula própria",
+        "Rendimento do ciclo de Carnot: fórmula própria",
+        "Eficiência de máquina frigorífica: fórmula própria",
+        "Diferenciar as três relações"
+      ]
+    },
+    {
+      "title": "Motor a combustão",
+      "points": [
+        "1ª etapa: admissão",
+        "2ª etapa: compressão",
+        "3ª etapa: explosão / expansão",
+        "4ª etapa: escape"
+      ]
+    }
+  ]
+}

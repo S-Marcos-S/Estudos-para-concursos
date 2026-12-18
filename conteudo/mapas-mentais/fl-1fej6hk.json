@@ -1,0 +1,60 @@
+{
+  "center": "Biologia para o Vestibular",
+  "branches": [
+    {
+      "title": "Vitaminas Complexo B",
+      "points": [
+        "Fontes: carne, cereais e vegetais folhosos.",
+        "Inclui B1, B2 e B3."
+      ]
+    },
+    {
+      "title": "B1 Tiamina",
+      "points": [
+        "Atua no metabolismo energético.",
+        "Carência causa beribéri.",
+        "Inflama nervos das pernas, dificulta andar e ficar em pé."
+      ]
+    },
+    {
+      "title": "B2 Riboflavina",
+      "points": [
+        "Relacionada ao metabolismo de ATP e RNA.",
+        "Carência gera glossite, inflamação da língua.",
+        "Também causa queilite, inflamação dos lábios."
+      ]
+    },
+    {
+      "title": "B3 Niacina",
+      "points": [
+        "Relacionada ao metabolismo de aminoácidos.",
+        "Carência gera pelagra.",
+        "Pele seca e inflamada."
+      ]
+    },
+    {
+      "title": "Clasmocitose",
+      "points": [
+        "É um tipo de exocitose.",
+        "Expulsa resíduos do metabolismo celular.",
+        "É como o 'defecar' da célula."
+      ]
+    },
+    {
+      "title": "RER",
+      "points": [
+        "Forma proteínas de exportação.",
+        "Proteínas são empacotadas em vesículas.",
+        "Exemplo: neurotransmissores."
+      ]
+    },
+    {
+      "title": "REL",
+      "points": [
+        "Participa da produção de lipídios.",
+        "Exemplo: hormônios sexuais.",
+        "Auxilia a neutralizar toxinas."
+      ]
+    }
+  ]
+}

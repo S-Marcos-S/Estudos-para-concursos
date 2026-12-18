@@ -1,0 +1,69 @@
+{
+  "center": "Hidrosfera: Águas do Planeta",
+  "branches": [
+    {
+      "title": "Ciclo da Água",
+      "points": [
+        "Reúne águas do planeta em movimento constante",
+        "Evaporação, condensação, precipitação, infiltração e transpiração",
+        "Temperatura e pressão influenciam água na superfície",
+        "Com Sol e gravidade, água nunca acabará"
+      ]
+    },
+    {
+      "title": "Oceanos Atlântico e Pacífico",
+      "points": [
+        "Atlântico Norte/Sul: linha do Equador divide; banha o Brasil",
+        "Pacífico: Indonésia, Filipinas, Japão e Ilha de Páscoa",
+        "Fossa das Marianas: maior profundidade do Pacífico",
+        "Círculo de Fogo do Pacífico: movimentação das placas tectônicas causa terremotos/vulcões"
+      ]
+    },
+    {
+      "title": "Outros Oceanos e Aquíferos",
+      "points": [
+        "Índico entre África, Ásia, Oceania e Antártica",
+        "Antártico circunda globo inteiro; maior reserva mundial de água doce",
+        "Tratado da Antártica: limites/extensão do oceano; território internacional",
+        "Maior parte do comércio internacional ocorre via oceânica",
+        "Guarani: Brasil, Uruguai, Paraguai, Argentina; Bauru: São Paulo"
+      ]
+    },
+    {
+      "title": "Rios e Energia",
+      "points": [
+        "De planície: Amazonas, Paraguai e Parnaíba",
+        "Maior parte da energia elétrica brasileira vem das hidrelétricas",
+        "Hidrelétricas: energia, irrigação, empregos, navegação e transporte"
+      ]
+    },
+    {
+      "title": "Transporte e Hidrovias",
+      "points": [
+        "Hidroviário marítimo/fluvial: cargas gerais, a granel, frigorificadas",
+        "Cabotagem: transporte marítimo dentro do mesmo país",
+        "5 principais: Paraguai-Paraná, Tietê-Paraná, São Francisco, Madeira, Tocantins-Araguaia"
+      ]
+    },
+    {
+      "title": "Detalhes das Hidrovias",
+      "points": [
+        "Tocantins-Araguaia: Araguaia cruza Tocantins; Tocantins navegável Belém (PA)–Peixes (TO)",
+        "Tietê-Paraná formada por Tietê, Paraná, Paraguai, Grande, Paranaíba",
+        "Tietê-Paraná transporta soja, gado, trigo e madeira",
+        "Madeira: Porto Velho–foz; escoa produção de Acre, Amazonas, Mato Grosso, Rondônia",
+        "Paraguai-Paraná: minério manganês/ferro, soja; portos Cárceres (MT), Corumbá/Ladário (MS)"
+      ]
+    },
+    {
+      "title": "Poluição e Impactos",
+      "points": [
+        "Erosão pela água corrente, mecânica/química; combate: curvas de níveis, terraceamento",
+        "Agricultura: principal contaminação dos solos; eutrofização natural ou artificial",
+        "Lixo sólido orgânico/inorgânico/hospitalar; esgoto brasileiro: maioria sem tratamento",
+        "Maré negra: petróleo; vermelha natural/agravada por homem; nutrientes aumentam Pyrrophytas",
+        "Metais da poluição industrial: arsênico, cromo, cádmio, mercúrio e chumbo"
+      ]
+    }
+  ]
+}

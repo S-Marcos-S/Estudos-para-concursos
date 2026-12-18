@@ -1,0 +1,65 @@
+{
+  "center": "Cultura: imposição, diversidade e mercadoria",
+  "branches": [
+    {
+      "title": "Modelos culturais impostos",
+      "points": [
+        "Evolucionismo de Tylor, ligado ao darwinismo social imperialista",
+        "Países civilizados imporiam cultura aos pouco civilizados",
+        "Eurocentrismo: padrão europeu como modelo ideal",
+        "Universalismo, do helenismo: mesmos valores para todas sociedades",
+        "Universalismo gera etnocentrismo, apropriação cultural e desrespeito às diferenças"
+      ]
+    },
+    {
+      "title": "Respeito à diversidade",
+      "points": [
+        "Culturalismo de Boas opõe-se ao evolucionismo",
+        "Relativismo: diversidade, sem cultura ideal, imposição ou juízo valorativo",
+        "Multiculturalismo antiuniversalista e alteridade: respeitar, entender, conviver com outro",
+        "Interseccionalidade: sobreposição de identidades em situação de opressão",
+        "Mulher preta, mãe solteira, mais sofre; considerar políticas públicas"
+      ]
+    },
+    {
+      "title": "Decolonialidade, direitos e messianismo",
+      "points": [
+        "Estudos decoloniais desfazem narrativas colonizadoras sobre antigas colônias",
+        "Contexto: descolonização da África e da Ásia, perspectiva multicultural",
+        "Declaração Universal dos Direitos Humanos após Segunda Guerra e Holocausto",
+        "Busca dignidade humana integral; crítica à padronização universal, cultura secundária",
+        "Tradição messiânica: Deodoro da Fonseca, salvador brasileiro contra o Império"
+      ]
+    },
+    {
+      "title": "Cultura como mercadoria",
+      "points": [
+        "Indústria cultural: Adorno e Horkheimer, Escola de Frankfurt",
+        "Obra: A dialética do esclarecimento, referência ao marxismo cultural",
+        "Arte e cultura viram entretenimento padronizado visando lucro no capitalismo",
+        "Permeia visão da realidade, causa perda do senso crítico",
+        "Gera conformismo com a realidade"
+      ]
+    },
+    {
+      "title": "Sociedade de massa",
+      "points": [
+        "Contexto: Segunda Revolução Industrial",
+        "Indivíduos e cultura tornam-se homogeneizados",
+        "Cultura de massa é permeada pela mídia",
+        "Fatores: urbanização que aglomera e meios de comunicação",
+        "Capitalismo relaciona propaganda e consumo"
+      ]
+    },
+    {
+      "title": "Mídia e mundo digital",
+      "points": [
+        "McLuhan, Escola de Toronto: visão positiva da mídia",
+        "Aldeia global: encurtamento das distâncias pela comunicação",
+        "Levy: cyberespaço é interação digital via internet/redes sociais",
+        "Cybercultura: cultura, comunicação e compreensão no cyberespaço",
+        "Migração físico→digital acelerada desafia leis e demandas jurídicas"
+      ]
+    }
+  ]
+}

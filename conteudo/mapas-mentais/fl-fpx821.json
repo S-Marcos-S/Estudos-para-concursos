@@ -1,0 +1,64 @@
+{
+  "center": "Biomas brasileiros e mundiais",
+  "branches": [
+    {
+      "title": "Florestas pluviais",
+      "points": [
+        "Amazônia equatorial, Mata Atlântica tropical: dossel latifoliado perenefoliado",
+        "Higrófilas; umbrófilas na sombra, hidrófilas como vitória-régia",
+        "Amazônia: convectiva, húmus/latossolo lixiviado; várzea fertilizada na cheia",
+        "Mata Atlântica: chuva orográfica, orobioma do relevo",
+        "Amazônia, maior mundial (Norte/MA/MT); desmate por soja mecanizada"
+      ]
+    },
+    {
+      "title": "Cerrado",
+      "points": [
+        "2º maior, Brasil central, tropical: verão chuvoso, inverno seco",
+        "Chapadas sedimentares de arenito poroso; muita infiltração",
+        "Raízes profundas, folhas espessas, súber grosso contra seca",
+        "Troncos retorcidos pelo alumínio tóxico do solo",
+        "Caixa d'Água do Brasil; veredas onde lençol aflora"
+      ]
+    },
+    {
+      "title": "Caatinga e transições",
+      "points": [
+        "Endêmica do Brasil, biodiversa, adaptada à seca",
+        "Desertificação pelo desmatamento é principal problema",
+        "Mata de Cocais: transição Caatinga–Amazônia",
+        "Carnaúba da providência; babaçu, óleos extraídos por mulheres",
+        "Agreste: transição Zona da Mata–sertão nordestino"
+      ]
+    },
+    {
+      "title": "Pantanal e Pampas",
+      "points": [
+        "Pantanal: depressão MT–MS, planície quaternária, muitos rios",
+        "Mosaico de Cerrado, Caatinga, Campos e Cocais",
+        "Degradação do entorno: soja contamina, erosão causa assoreamento",
+        "Pampas: herbáceas da Campanha Gaúcha, coxilhas onduladas",
+        "Arenização pelo superpastoreio"
+      ]
+    },
+    {
+      "title": "Mangue",
+      "points": [
+        "Litoral tropical: águas quentes, calmas, alta pluviosidade",
+        "Berçário marinho: alimento e calma para reprodução",
+        "Degradação: contaminação, aterros e carcinicultura de camarão",
+        "Reentrâncias: enseada leve, armação moderada, baía forte"
+      ]
+    },
+    {
+      "title": "Biomas do mundo",
+      "points": [
+        "Desertos tropicais: alta pressão, alísios ao Equador; exceção amazônica",
+        "Estepes africanas semiáridas entre floresta e deserto; savana=Cerrado",
+        "Temperada ~40° caducifoliada latifoliada; degradada por urbanização/indústria/agricultura",
+        "A ~50°N, taiga/boreal/coníferas acucifoliadas perenefoliadas; degradação madeireira",
+        "Tundra: herbáceas, musgos e líquens baixos; taiga, pinheiros"
+      ]
+    }
+  ]
+}

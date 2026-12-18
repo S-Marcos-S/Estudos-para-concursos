@@ -1,0 +1,73 @@
+{
+  "center": "Idade Média",
+  "branches": [
+    {
+      "title": "Feudalismo e poder",
+      "points": [
+        "Poder descentralizado e organização feudal",
+        "Exceções: Império Carolíngeo e Sacro Império Germânico",
+        "Suserano cedia terras ao vassalo nobre",
+        "Direito consuetudinário variava por local"
+      ]
+    },
+    {
+      "title": "Sociedade estamental",
+      "points": [
+        "Clero orava, nobres lutavam, servos trabalhavam",
+        "Única mobilidade: servo formava o baixo clero",
+        "Economia agrária de subsistência",
+        "Servo fixo à terra, trabalho compulsório"
+      ]
+    },
+    {
+      "title": "Igreja medieval",
+      "points": [
+        "Monopólio do saber; controlava vida pública e privada",
+        "Justificava a ordem feudal e o trabalho servil",
+        "Doutrina do justo preço proibia o lucro",
+        "Usura era pecado: tempo pertence só a Deus",
+        "Perseguição a hereges, judeus e novos cristãos"
+      ]
+    },
+    {
+      "title": "Cruzadas",
+      "points": [
+        "Expedições militares da Igreja por volta de 1000",
+        "Objetivo: tomar Jerusalém, terra santa, dos árabes",
+        "Ocupar nobreza ociosa e expandir o feudalismo",
+        "Expandir catolicismo e conter a Igreja Ortodoxa",
+        "Reabriram o comércio do mar Mediterrâneo"
+      ]
+    },
+    {
+      "title": "Cidades e comércio",
+      "points": [
+        "Burgos diversos: renascimento urbano-comercial, pensamento laico",
+        "Sem herança: só primogênito herdava feudo ou gleba",
+        "Vilões: alquimistas, boticários, poetas e andarilhos",
+        "Corporações/guildas controlavam preço, padrão e produção",
+        "Legado positivo: técnicas como o arado de ferro"
+      ]
+    },
+    {
+      "title": "Crise do século XIV",
+      "points": [
+        "Queda feudal abriu caminho aos Estados nacionais",
+        "Problemas climáticos reduziram a produção agrícola",
+        "Revoltas servis levaram nobres à centralização",
+        "Servos nas comunas; burguesia apoiou rei autorizador",
+        "Peste negra completou o quadro da crise"
+      ]
+    },
+    {
+      "title": "Estados nacionais",
+      "points": [
+        "Poder político centralizado",
+        "Moeda, cultura e território nacional",
+        "Legislação nacional",
+        "Território exigiu exército nacional",
+        "Rei desmilitariza e controla os nobres"
+      ]
+    }
+  ]
+}

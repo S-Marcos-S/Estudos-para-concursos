@@ -1,0 +1,50 @@
+{
+  "center": "Transportes: custos, impactos, limitações",
+  "branches": [
+    {
+      "title": "Rodoviário no Brasil",
+      "points": [
+        "Caro: alto custo de manutenção",
+        "Verão chuvoso: dilatação, água e buracos",
+        "Custo operacional caro",
+        "Muito poluente"
+      ]
+    },
+    {
+      "title": "Dutovias: tipos e rotas",
+      "points": [
+        "Oleodutos RJ → MG: refinarias em Betim",
+        "Gasodutos RJ → MG: gás residencial, industrial, veicular",
+        "Minerodutos: MG → RJ"
+      ]
+    },
+    {
+      "title": "Dutovias: prós e contras",
+      "points": [
+        "Opera 24 horas por dia",
+        "Pouco poluente, baixo consumo energético",
+        "Lento: 2 a 5 km/h",
+        "Pouca flexibilidade de rotas",
+        "Alto custo de implantação"
+      ]
+    },
+    {
+      "title": "Modal aquaviário",
+      "points": [
+        "Grande capacidade de carga",
+        "Pouco consumo de energia",
+        "Pouco poluente",
+        "Baixo custo de manutenção",
+        "Principal desvantagem: lento"
+      ]
+    },
+    {
+      "title": "Canais e contêineres",
+      "points": [
+        "Viabilizadores do modal aquaviário",
+        "Canal encurta caminho: exemplo Panamá",
+        "Contêiner modular: caminhão, trem, navio"
+      ]
+    }
+  ]
+}

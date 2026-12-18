@@ -1,0 +1,75 @@
+{
+  "center": "Revolução Industrial",
+  "branches": [
+    {
+      "title": "Pioneirismo inglês",
+      "points": [
+        "Político: burguesia no Parlamento após Revolução Inglesa",
+        "Político: Atos de Navegação e cercamentos",
+        "Econômico: ferro, carvão e bancos",
+        "Econômico: pirataria e mercantilismo acumularam capital",
+        "Econômico: Tratado de Panos e Vinhos (Portugal)"
+      ]
+    },
+    {
+      "title": "Cercamentos",
+      "points": [
+        "Expulsão de camponeses das terras comunais",
+        "Atividade lucrativa: criar ovelhas para lã",
+        "Na Idade Moderna, século XIX",
+        "Liberação de mão de obra; êxodo rural",
+        "Deslocados formaram força de trabalho industrial"
+      ]
+    },
+    {
+      "title": "1ª fase (1790-1850)",
+      "points": [
+        "Inglaterra, França, Bélgica e EUA",
+        "Foco no setor têxtil",
+        "Energia a vapor; máquinas térmicas",
+        "Péssimas condições de trabalho",
+        "Movimentos operários primitivos"
+      ]
+    },
+    {
+      "title": "2ª fase (1850-1950)",
+      "points": [
+        "Ascensão: Itália, Alemanha, Japão e Rússia",
+        "Foco em transportes",
+        "Destaque para eletricidade e petróleo",
+        "Houve legislações trabalhistas",
+        "Formação de associações sindicais"
+      ]
+    },
+    {
+      "title": "Ludistas (1811)",
+      "points": [
+        "Contestavam sociedade industrial quebrando máquinas",
+        "Reagiam ao desemprego das novas tecnologias",
+        "Contra superexploração e longas jornadas",
+        "Exigiam melhores salários e garantia de emprego",
+        "Não criticavam as condições precárias"
+      ]
+    },
+    {
+      "title": "Cartistas (1838)",
+      "points": [
+        "Defesas registradas na Carta do Povo",
+        "Buscavam maior participação política",
+        "Defendiam voto universal",
+        "Salários para deputados",
+        "Fim da renda como critério eleitoral"
+      ]
+    },
+    {
+      "title": "Impactos",
+      "points": [
+        "Direitos trabalhistas via trabalhadores, sindicatos, ludistas e cartistas",
+        "Urbanização, péssimas moradias, mais produção agrícola",
+        "Maior separação trabalho-capital e divisão do trabalho",
+        "Hegemonia inglesa até início do século XX",
+        "Sociedade consumista, anarquismo, socialismo e movimentos operários"
+      ]
+    }
+  ]
+}

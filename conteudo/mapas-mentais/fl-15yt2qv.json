@@ -1,0 +1,48 @@
+{
+  "center": "Fórmulas do eletromagnetismo",
+  "branches": [
+    {
+      "title": "Como reconhecer",
+      "points": [
+        "Pelo que cada fórmula calcula",
+        "Pela situação descrita",
+        "Estudo organizado em três grupos"
+      ]
+    },
+    {
+      "title": "Campo magnético gerado",
+      "points": [
+        "Por fio reto: fórmula própria",
+        "Por espira circular: fórmula própria",
+        "Por solenoide: fórmula própria",
+        "Por bobina chata: fórmula própria"
+      ]
+    },
+    {
+      "title": "Força magnética",
+      "points": [
+        "Primeira fórmula, sem complemento",
+        "Segunda fórmula, em fio reto",
+        "Só a segunda nomeia fio reto"
+      ]
+    },
+    {
+      "title": "Fluxo e indução",
+      "points": [
+        "Fluxo magnético em superfície",
+        "Força eletromotriz induzida em espira",
+        "Complementos: superfície e espira, respectivamente"
+      ]
+    },
+    {
+      "title": "Conferência final",
+      "points": [
+        "Recitar oito nomes sem trocar situações",
+        "Quatro de campo magnético gerado",
+        "Duas de força magnética",
+        "Uma fluxo, uma força eletromotriz induzida",
+        "Ajuda a identificar fórmula pedida"
+      ]
+    }
+  ]
+}

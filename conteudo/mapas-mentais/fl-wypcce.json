@@ -1,0 +1,72 @@
+{
+  "center": "Conjuntos, Funções 1º e 2º Grau",
+  "branches": [
+    {
+      "title": "Conjuntos Numéricos",
+      "points": [
+        "Naturais, inteiros, racionais (Q), irracionais (I), reais",
+        "Naturais incluem o zero; pares: 0, 2, 4, 6",
+        "Naturais não nulos: 1, 2, 3, 4; Ni: ímpares",
+        "Primos: 2, 3, 5, 7"
+      ]
+    },
+    {
+      "title": "Notações e Relações",
+      "points": [
+        "Z*: não nulos; Z+: não negativos",
+        "Z*-: negativos, sem o zero",
+        "Não positivos: -3, -2, -1, 0",
+        "Inteiros ⊂ racionais: razão entre inteiros",
+        "Irracional: real não racional (π), sem divisão de inteiros"
+      ]
+    },
+    {
+      "title": "Dízimas Periódicas",
+      "points": [
+        "Simples: período imediatamente após a vírgula",
+        "Composta: pode haver parte inteira",
+        "Composta: algarismos entre vírgula e período",
+        "Esses algarismos são o antiperíodo"
+      ]
+    },
+    {
+      "title": "Propriedades e Intervalos",
+      "points": [
+        "Neutro: A ∪ ∅ = A; A ∩ U = A (U universo)",
+        "Associativa ∪: (A ∪ B) ∪ C = A ∪ (B ∪ C)",
+        "Associativa ∩: (A ∩ B) ∩ C = A ∩ (B ∩ C)",
+        "Aberto de extremos; fechado de extremos",
+        "Aberto à direita; aberto à esquerda"
+      ]
+    },
+    {
+      "title": "Função de 1º Grau",
+      "points": [
+        "Também chamada função afim: f(x) = ax + b",
+        "Gráfico é uma reta",
+        "a: coeficiente angular, define a inclinação",
+        "Pode ser crescente, decrescente ou constante",
+        "Decrescente: a é negativo"
+      ]
+    },
+    {
+      "title": "Função de 2º Grau",
+      "points": [
+        "f(x) = ax² + bx + c",
+        "Gráfico é uma parábola",
+        "Vértice: muda crescimento ou decrescimento",
+        "Intersecção: b > 0 crescente; b < 0 decrescente"
+      ]
+    },
+    {
+      "title": "Discriminante e Soluções",
+      "points": [
+        "Δ = b² - 4ac",
+        "x = (-b ± √Δ) / (2a)",
+        "Soma das raízes = -b/a",
+        "Δ = 0: uma única raiz real",
+        "Δ < 0: nenhuma raiz real"
+      ]
+    }
+  ]
+}

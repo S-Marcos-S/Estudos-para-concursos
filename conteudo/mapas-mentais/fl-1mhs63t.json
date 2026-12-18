@@ -1,0 +1,53 @@
+{
+  "center": "Urbanização e ambiente urbano",
+  "branches": [
+    {
+      "title": "Conceitos e território",
+      "points": [
+        "Crescimento urbano: população própria cresce, sem migração rural",
+        "Urbanização: recebe população rural; Brasil recente e desorganizada",
+        "Mais urbanizadas: Sudeste primeiro, Centro-Oeste segundo, não Sul",
+        "Gêmeas: países distintos, fronteira, conurbadas — Foz do Iguaçu/Ciudad del Este",
+        "Involução positiva: metrópoles perdem peso demográfico/econômico; outras crescem"
+      ]
+    },
+    {
+      "title": "Gentrificação",
+      "points": [
+        "Modernização privada provoca exclusão social",
+        "Obras públicas não caracterizam o fenômeno",
+        "Rua Sapucaí: imóveis e alimentação encareceram muito",
+        "Custo inviável afasta frequentadores e moradores"
+      ]
+    },
+    {
+      "title": "Ilha de calor",
+      "points": [
+        "Aquecimento antrópico: alteração superficial muda albedo",
+        "Desmatamento, asfalto e concreto aquecem, irradiando infravermelho",
+        "Fósseis e verticalização agravam; circulação atmosférica cai",
+        "Solução: ampliar áreas verdes e jardins verticais",
+        "Áreas claras refletem mais, absorvem menos energia"
+      ]
+    },
+    {
+      "title": "Inversão térmica",
+      "points": [
+        "Inverno: ar frio estagnado embaixo quebra convecção",
+        "Poluentes não dispersam e formam smog (smoke+fog)",
+        "No verão, ar quente sobe",
+        "Comum em São Paulo, Londres e Cubatão",
+        "Solução: reduzir os poluentes"
+      ]
+    },
+    {
+      "title": "Outros fenômenos ambientais",
+      "points": [
+        "Chuva ácida nem sempre é causada pelo humano",
+        "Em áreas vulcânicas, enxofre produz chuva ácida naturalmente",
+        "Enchente: rio fica cheio",
+        "Inundação: rio transborda"
+      ]
+    }
+  ]
+}

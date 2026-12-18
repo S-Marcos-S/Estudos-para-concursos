@@ -1,0 +1,68 @@
+{
+  "center": "Primeiro Reinado e Regência",
+  "branches": [
+    {
+      "title": "Primeiro Reinado (1822–1831)",
+      "points": [
+        "Instabilidade social, política e econômica",
+        "D. Pedro I divergia da elite nacional",
+        "Estados Unidos reconheceram primeiro a independência",
+        "Dívida externa: empréstimos junto à Inglaterra"
+      ]
+    },
+    {
+      "title": "Constituinte e Constituição",
+      "points": [
+        "Constituinte da Mandioca (1823): excluía partido português",
+        "Beneficiava elite agrária por terra e mandioca plantada",
+        "Rejeitada por D. Pedro I",
+        "Constituição de 25/3/1824: monarquia hereditária constitucional",
+        "Catolicismo como religião; voto aberto e censitário"
+      ]
+    },
+    {
+      "title": "Quatro Poderes",
+      "points": [
+        "Executivo: imperador e ministros",
+        "Legislativo: Câmara dos Deputados e Senado",
+        "Judiciário: poder previsto na Constituição",
+        "Moderador: exclusivo do imperador"
+      ]
+    },
+    {
+      "title": "Crises do Reinado",
+      "points": [
+        "Confederação do Equador republicana: RN, Ceará, Paraíba; líderes mortos",
+        "Guerra da Cisplatina (1825–1828) queria anexar-se ao reino da Prata",
+        "Cisplatina tornou-se República Oriental do Uruguai",
+        "Abdicação em 7 de abril de 1831",
+        "Crise econômica, disputa pelo trono de Portugal, conflitos luso-brasileiros"
+      ]
+    },
+    {
+      "title": "Período Regencial (1831–1840)",
+      "points": [
+        "Disputas políticas e revoltas nas províncias",
+        "Liberais moderados (chimango): defendiam a monarquia",
+        "Liberais exaltados (farroupilhas): revisão política, fim da monarquia",
+        "Restauradores: queriam retorno de D. Pedro I"
+      ]
+    },
+    {
+      "title": "Revoltas Regenciais",
+      "points": [
+        "Cabanagem, Sabinada, Balaiada, Farrapos, Revolta dos Malês",
+        "Cabanagem (1835–1840): revolta popular no Pará",
+        "Balaiada no Maranhão reuniu camadas oprimidas",
+        "Na Balaiada: índios, negros, vaqueiros e escravos"
+      ]
+    },
+    {
+      "title": "Guerra dos Farrapos",
+      "points": [
+        "Líderes: Bento Gonçalves, Giuseppe Garibaldi, Davi Canabarro",
+        "Fim: tropas imperiais acordaram com proprietários de terra gaúchos/catarinenses"
+      ]
+    }
+  ]
+}

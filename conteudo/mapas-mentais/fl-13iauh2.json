@@ -1,0 +1,75 @@
+{
+  "center": "Zoologia comparada: desenvolvimento e água",
+  "branches": [
+    {
+      "title": "Blastoporo, cordados, tetrápodes",
+      "points": [
+        "Protostômio: blastoporo vira boca",
+        "Deuterostômio: blastoporo vira ânus (equinodermas, cordados)",
+        "Cordado: notocorda, tubo neural dorsal, fendas faringeanas, cauda pós-anal",
+        "Notocorda não vira coluna; há cordados sem coluna",
+        "SN invertebrado ventral ganglionar; tetrápodes desde anfíbios, inclusive cobra"
+      ]
+    },
+    {
+      "title": "Poríferos, cnidários, nematelmintos",
+      "points": [
+        "Poríferos: só digestão intracelular, sem cavidade digestiva",
+        "Corais Anthozoa: exoesqueleto calcáreo, mutualismo com zooxantelas fotossintetizantes",
+        "Aquecimento expulsa zooxantelas e causa branqueamento dos corais",
+        "Nematelmintos triblásticos protostômios pseudocelomados; digestório completo pioneiro",
+        "SN anel periesofagiano; excreção célula H; dioicos, sem circulação/respiração"
+      ]
+    },
+    {
+      "title": "Moluscos e anelídeos",
+      "points": [
+        "Ambos triblásticos, protostômios, celomados; moluscos sem segmentação",
+        "Moluscos estreiam circulação/respiração; digestório completo, SN ventral",
+        "Anelídeos metamerizados, moela; circulação fechada, hemoglobina plasmática",
+        "Ambos excreção nefridial; anelídeos respiração cutânea",
+        "Minhocas fertilizam solo; monoicas trocam gametas, gerando diversidade"
+      ]
+    },
+    {
+      "title": "Artrópodes e equinodermas",
+      "points": [
+        "Artrópodes quitina/ecdise, apêndices articulados, circulação aberta",
+        "Crustáceos: cefalotórax, abdome, 2 pares antenas, 5+ patas",
+        "Crustáceos brânquias/glândulas antenais; aranha injeta veneno quelíceras",
+        "Equinodermas deuterostômios, próximos vertebrados; larva bilateral, adulto radial",
+        "Endoesqueleto calcário regenerativo; sistema hidrovascular usa água como sangue"
+      ]
+    },
+    {
+      "title": "Peixes condrictes e osteíctes",
+      "points": [
+        "Condríctes cartilaginosos, fecundação interna, ureia isotônica ao mar",
+        "Sem bexiga natatória; fígado oleoso, válvula espiral, escamas-dentes",
+        "Sentidos: linha lateral ambos; ampolas Lorenzini só condrictes",
+        "Osteíctes bexiga natatória, amônia; coração bicavitário, circulação simples completa",
+        "Doce: urina diluída; salgada: bebe mar, acumula sais"
+      ]
+    },
+    {
+      "title": "Anfíbios e répteis",
+      "points": [
+        "Larva anfíbia aquática: brânquias, amônia, coração bicavitário",
+        "Adulto úmido, patas; respiração cutânea principal, ureia, tricavitário",
+        "Répteis pecilotérmicos economizam alimento; tegumento queratina impermeável",
+        "Fecundação interna, ovo casca, âmnion; excretam ácido úrico econômico",
+        "Coração tricavitário, crocodilianos tetracavitário; ambos misturam sangue"
+      ]
+    },
+    {
+      "title": "Aves e excreção",
+      "points": [
+        "Voo: asas, penas, ossos pneumáticos; sem dentes/bexiga",
+        "Uropigiana hidrofóbica, cerebelo desenvolvido; sacos aéreos sem hematose",
+        "Coração tetracavitário; aves/répteis únicos vertebrados ácido úrico",
+        "Solubilidade/toxicidade amônia > ureia > ácido úrico; amônia exige água",
+        "Rins: pronefro celoma, mesonefro celoma/sangue, metanefro sangue"
+      ]
+    }
+  ]
+}

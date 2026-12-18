@@ -1,0 +1,62 @@
+{
+  "center": "Energia",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Energia é tema central para entender a matriz brasileira e mundial."
+      ]
+    },
+    {
+      "title": "Matriz energética e consumo",
+      "points": [
+        "Os combustíveis fósseis comandam a matriz energética do Brasil e do mundo.",
+        "No consumo, a atividade industrial é a que mais consome eletricidade."
+      ]
+    },
+    {
+      "title": "Combustíveis fósseis e bacias sedimentares",
+      "points": [
+        "Os combustíveis fósseis são encontrados em bacias sedimentares.",
+        "Bacia do Amazonas: gás natural",
+        "Bacia do Paraná: carvão mineral",
+        "Bacias Costeiras (Campos-RJ e Santos-SP): petróleo"
+      ]
+    },
+    {
+      "title": "Carvão mineral, xisto e pré-sal",
+      "points": [
+        "Do carvão mineral, o tipo mais utilizado hoje é a hulha.",
+        "No Brasil, o carvão concentra-se no “S” do Carvão, no Rio Grande do Sul e em Santa Catarin",
+        "Na plataforma continental está o petróleo pesado."
+      ]
+    },
+    {
+      "title": "Hidrelétricas e seus impactos",
+      "points": [
+        "Não se deve desmatar áreas próximas a hidrelétricas.",
+        "Ambientais: perda de fauna e flora, fim da piracema e alterações no microclima",
+        "Sociais: deslocamento populacional, perda do lugar e perdas arqueológicas e paleontológica",
+        "A piracema é a época de reprodução dos peixes."
+      ]
+    },
+    {
+      "title": "Energia solar e eólica",
+      "points": [
+        "O cinturão solar é a região brasileira de grande potencial solar, com alta incidência e po",
+        "Mesmo com potencial, a solar é pouco utilizada pelo grande custo de instalação.",
+        "A eólica, com destaque no Nordeste, afeta pássaros e gera poluição visual e sonora."
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Combustíveis fósseis dominam a matriz energética do Brasil e do mundo; a hidrelétrica coma",
+        "Fósseis estão em bacias sedimentares: Amazonas-gás natural, Paraná-carvão mineral e Campos",
+        "A hulha é o carvão mais utilizado e o antracito, o melhor e mais caro; o carvão do RS e de",
+        "Hidrelétricas causam perda de fauna e flora, fim da piracema, mudança de microclima e desl",
+        "Solar e eólica também têm impactos; o Proálcool (1975) respondeu à alta do petróleo e prec"
+      ]
+    }
+  ]
+}

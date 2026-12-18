@@ -1,0 +1,73 @@
+{
+  "center": "Funções Orgânicas",
+  "branches": [
+    {
+      "title": "Aldeídos e Cetonas",
+      "points": [
+        "Aldeído: -CHO na extremidade, sufixo -al",
+        "Cetona: R-CO-R entre carbonos, sufixo -ona",
+        "Aldeído oxida, Tollens e Fehling positivos; cetona não",
+        "Tollens: espelho de prata; Fehling: precipitado de cobre",
+        "Desmembre CHO e COOH: ligação pi oculta"
+      ]
+    },
+    {
+      "title": "Álcoois e Fenóis",
+      "points": [
+        "Álcool -ol: OH em sp³; enol: OH em sp²",
+        "Metanol, etanol e propanol solúveis por hidrogênio em água",
+        "Cadeia longa: parte apolar diminui solubilidade",
+        "Cresol: o-, m- ou p-metilfenol; creolina desinfetante",
+        "Ácido carboxílico reage com NaHCO₃; fenol não"
+      ]
+    },
+    {
+      "title": "Éteres e Enxofre",
+      "points": [
+        "Éter apolar; sistemática: ramificação + oxi",
+        "Radicalar: éter + ramificações em ordem alfabética",
+        "Tioálcool: C-SH; tioéter: C-S-C",
+        "Enxofre substitui oxigênio nesses compostos"
+      ]
+    },
+    {
+      "title": "Ácidos Carboxílicos",
+      "points": [
+        "Nomenclatura: ácido ____oico",
+        "Carboxilato: ácido após perder H⁺",
+        "Ácido sulfônico: SO₃H ligado à cadeia",
+        "Ácido sulfônico é forte; orgânicos geralmente fracos",
+        "Ácido benzoico é fenilmetanoico; acético é etanoico"
+      ]
+    },
+    {
+      "title": "Ésteres e Sais",
+      "points": [
+        "Éster: R-COOC, ____oato de ____ila",
+        "Oato vem do ácido; ila, do álcool",
+        "Carbonila tem prioridade; propanoato de etila: propanoico + etanol",
+        "Fenil é só anel benzênico; benzil, carbono + anel",
+        "ICO vira ATO, ex. etanoato; ligação metal–cadeia iônica"
+      ]
+    },
+    {
+      "title": "Aminas e Amidas",
+      "points": [
+        "Aminas básicas: ramificações + amina, ordem alfabética",
+        "Amidas não têm caráter básico",
+        "Amida: nitrogênio ligado à carbonila",
+        "Propanoamida é amida não substituída",
+        "N-metiletanoamida é amida substituída"
+      ]
+    },
+    {
+      "title": "Sabão",
+      "points": [
+        "Sal carboxílico com mais de 13 carbonos",
+        "Usa metais 1A para ser solúvel em água",
+        "Tem caráter básico: ácido fraco e NaOH forte",
+        "Maior raio, menor força iônica: sólido e líquido"
+      ]
+    }
+  ]
+}

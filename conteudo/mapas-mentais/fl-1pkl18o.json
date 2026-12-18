@@ -1,0 +1,56 @@
+{
+  "center": "Regionalização do Brasil",
+  "branches": [
+    {
+      "title": "Político-administrativa",
+      "points": [
+        "Norte, Nordeste, Centro-Oeste, Sudeste e Sul",
+        "Respeita os limites dos estados"
+      ]
+    },
+    {
+      "title": "Geoeconômica",
+      "points": [
+        "Valoriza o critério econômico",
+        "Amazônia, Centro-Sul e Nordeste",
+        "Não respeita os limites regionais",
+        "Corta, por exemplo, MG, MT e MA"
+      ]
+    },
+    {
+      "title": "Os 4 Brasis",
+      "points": [
+        "Milton Santos: meio técnico-científico-informacional",
+        "Amazônia e Nordeste",
+        "Centro-Oeste + Tocantins",
+        "Região Concentrada (Sul + Sudeste)"
+      ]
+    },
+    {
+      "title": "Integração da Amazônia",
+      "points": [
+        "Governo militar: principal responsável pela integração",
+        "Criou a Transamazônica",
+        "Criou a Zona Franca de Manaus",
+        "Criou o Projeto Grande Carajás",
+        "Entre outros projetos criados"
+      ]
+    },
+    {
+      "title": "Mapeamento e vigilância",
+      "points": [
+        "RADAM, governo militar: mapear a Amazônia",
+        "SIVAM, cerca de 1990: vigiar a Amazônia",
+        "SIVAM reduziu bem o desmatamento"
+      ]
+    },
+    {
+      "title": "Curitiba e industrialização",
+      "points": [
+        "Produzir em São Paulo ficou muito caro",
+        "Pela proximidade, indústrias migraram para Curitiba",
+        "Migração favoreceu o desenvolvimento de Curitiba"
+      ]
+    }
+  ]
+}

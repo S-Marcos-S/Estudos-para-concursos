@@ -1,0 +1,60 @@
+{
+  "center": "Problemas Ambientais",
+  "branches": [
+    {
+      "title": "Estocolmo 1972",
+      "points": [
+        "Consciência ambiental surgiu do Clube de Roma",
+        "Ricos defendiam desenvolvimento zero: congelar economia",
+        "Pobres defendiam desenvolvimento a qualquer custo",
+        "Maiores potências responsáveis pela maior poluição"
+      ]
+    },
+    {
+      "title": "Rio 92: Agenda 21",
+      "points": [
+        "Cúpula da Terra no Rio de Janeiro",
+        "Agenda 21: recursos para políticas ambientais",
+        "Diversidade Biológica em vigor em 1993",
+        "Mudanças Climáticas em vigor em 1994"
+      ]
+    },
+    {
+      "title": "Kyoto e Paris",
+      "points": [
+        "Kyoto: reduzir emissões inicialmente 5%",
+        "Reformulação em 2001: meta caiu para 2%",
+        "EUA não assinaram: danos ao crescimento",
+        "COP 21 Paris 2015, vigor em 2020",
+        "Paris: reduzir temperatura 2 °C até 2100"
+      ]
+    },
+    {
+      "title": "Rio+20 e Sustentabilidade",
+      "points": [
+        "Rio de Janeiro, 2012: O futuro que queremos",
+        "Desenvolvimento sustentável exige regras claras",
+        "Usar recursos conscientemente, sem esgotá-los",
+        "Garantir recursos às gerações futuras",
+        "ONGs: Greenpeace, WWF, S.O.S Mata Atlântica"
+      ]
+    },
+    {
+      "title": "Resíduos e Coleta Seletiva",
+      "points": [
+        "Marrom: orgânicos; amarela: metal; vermelha: plástico",
+        "Baterias recicladas: manganês, aço, zinco, carbono",
+        "Aterro sanitário: drenagem coleta biogás",
+        "Biogás: metano, gás carbônico, vapor d'água"
+      ]
+    },
+    {
+      "title": "Eólica, Solar e Nuclear",
+      "points": [
+        "Eólica depende: hélices, gerador, vento, rendimento",
+        "Solar: coletores concentradores e planos",
+        "Nuclear: resíduos radioativos e risco de acidentes"
+      ]
+    }
+  ]
+}

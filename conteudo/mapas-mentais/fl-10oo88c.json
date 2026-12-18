@@ -1,0 +1,74 @@
+{
+  "center": "Ortografia em prova",
+  "branches": [
+    {
+      "title": "Os quatro porquês",
+      "points": [
+        "porque junto, sem acento = pois; resposta causal/explicativa",
+        "por que separado, sem acento = por que motivo/pelo qual",
+        "por quê separado, com acento: fim de frase/oracão interrogativa",
+        "porquê junto, com acento = o motivo, com determinante"
+      ]
+    },
+    {
+      "title": "Expressões confundíveis",
+      "points": [
+        "em vez de = substituição; ao invés de = oposição",
+        "ao encontro de: a favor; de encontro a: contrário",
+        "há: existe ou tempo decorrido; a cerca de sem passado",
+        "se não: retirar o não mantém a frase coesa",
+        "onde/aonde/donde seguem a preposição do verbo: em/a/de"
+      ]
+    },
+    {
+      "title": "J, G e X",
+      "points": [
+        "J em -jar e derivadas de -ja: viajem, lojista",
+        "J em origem tupi-guarani: jiló, jiboia, jirau, jenipapo",
+        "G em -ágio/-égio/-ígio/-ógio/-úgio: pedágio, relógio, refúgio",
+        "G em substantivos -gem: viagem, coragem; exceções pajem, lambujem",
+        "X com me-, en- e após ditongo: mexer, enxada, caixa"
+      ]
+    },
+    {
+      "title": "S, SS, Ç, diminutivo",
+      "points": [
+        "Ç de -to/-tor/ter: intenção, seção, detenção",
+        "S de -nder/-ndir: pretensão, defesa, compreensão, expansão",
+        "S em -isa e pós-ditongo (som z): poetisa, coisa",
+        "-cess/-press/-gress de -ceder/-primir/-gredir: excesso, impressão, progresso",
+        "Diminutivo: casinha (s no radical), pãozinho (z sem s)"
+      ]
+    },
+    {
+      "title": "Grafias para memorizar",
+      "points": [
+        "ansioso, bandeja, digladiar, disenteria, empecilho",
+        "prazeroso, privilégio, receoso, reivindicar, repercussão",
+        "discussão, sobrancelha, supersticioso, supetão, ultraje",
+        "Sem i sobrando: bandeja, prazeroso, receoso",
+        "Evitar: desinteria, impecilho, previlégio, sombrancelha"
+      ]
+    },
+    {
+      "title": "Verbos e derivação",
+      "points": [
+        "dá, está, vê = singular; dar, estar, ver = infinitivo",
+        "Teste bebe/beber: se combina beber, use infinitivo",
+        "Verbos -uir, singular presente com i: constitui, atribui, distribui",
+        "Derivado segue primitivo: compor→pôr, deter/obter→ter (obtiveram)",
+        "reaver: reouve, não reavi; requerer: requis é errado"
+      ]
+    },
+    {
+      "title": "Homônimos e pares",
+      "points": [
+        "Mesma grafia e/ou pronúncia, sentidos diferentes",
+        "Homógrafos: mesma escrita, pronúncia diferente (gosto, conserto)",
+        "acender iluminar; ascender subir; aferir medir, auferir obter",
+        "incipiente iniciante; insipiente ignorante; mandado ordem, mandato período político",
+        "ratificar confirmar; retificar corrigir; sortir abastecer; surtir gerar efeito"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "center": "Migrações, Urbanização e População",
+  "branches": [
+    {
+      "title": "Indicadores demográficos",
+      "points": [
+        "Natalidade e mortalidade: eventos anuais ×1.000 ÷ população absoluta",
+        "Ambas diminuem com urbanização e melhores condições de vida",
+        "Expectativa de vida: Brasil 72,5; Austrália 83,9 anos",
+        "Mortalidade infantil reflete saúde, saneamento básico e educação",
+        "Filhos por mulher e crescimento vegetativo em diminuição"
+      ]
+    },
+    {
+      "title": "Pirâmide etária",
+      "points": [
+        "Gráfico da distribuição populacional por idade",
+        "Topo representa a expectativa de vida",
+        "Jovem: altos índices de fecundidade e natalidade",
+        "Envelhecida: indica amadurecimento da população",
+        "Brasil jovem; maduro em cerca de 30 anos"
+      ]
+    },
+    {
+      "title": "Migrações internacionais",
+      "points": [
+        "Fluxo constante de migração de retorno",
+        "Após 1929, estrangeiros declinaram com crise do café",
+        "Portugueses mais numerosos: economia e compatibilidade linguística",
+        "Italianos, espanhóis, alemães, poloneses e japoneses",
+        "São Paulo atraiu pela economia cafeeira; japoneses concentraram-se lá"
+      ]
+    },
+    {
+      "title": "Êxodo e urbanização",
+      "points": [
+        "Saída rural impulsionada por industrialização e automação agrícola",
+        "Megacidade: mais de dez milhões de habitantes",
+        "Megalópole: conurbação de duas ou mais metrópoles",
+        "Planejamento em países ricos prioriza pobres perto do centro"
+      ]
+    },
+    {
+      "title": "Regiões brasileiras",
+      "points": [
+        "Norte jovem: alta fecundidade passada",
+        "Norte concentra maior população indígena, economia de subsistência",
+        "Sudeste e Sul: população mais envelhecida",
+        "Centro-Oeste semelhante à média brasileira"
+      ]
+    },
+    {
+      "title": "Trabalho e conceitos",
+      "points": [
+        "Idade ativa: economicamente ativa ou não ativa",
+        "Não ativa: aposentados, estudantes, donas de casa, crianças",
+        "Secundário industrial; terciário comércio e serviços",
+        "Desemprego conjuntural causado normalmente por crise econômica",
+        "Densidade: distribuição territorial; superpovoamento: recursos naturais insuficientes"
+      ]
+    }
+  ]
+}

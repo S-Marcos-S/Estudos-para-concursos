@@ -1,0 +1,37 @@
+{
+  "center": "Tipos de Polímeros",
+  "branches": [
+    {
+      "title": "Tipos de polímeros",
+      "points": [
+        "Classificados em diferentes tipos",
+        "Cada tipo: característica própria",
+        "Condensação, adição e condutores"
+      ]
+    },
+    {
+      "title": "Condensação e adição",
+      "points": [
+        "Condensação: monômeros difuncionais",
+        "Adição: quebra de ligações pi",
+        "Mecanismos de síntese contrastantes"
+      ]
+    },
+    {
+      "title": "Polímeros condutores",
+      "points": [
+        "Apresentam ligações duplas alternadas",
+        "Característica estrutural marcante",
+        "Associar duplas alternadas a esse tipo"
+      ]
+    },
+    {
+      "title": "Nomenclatura usual",
+      "points": [
+        "Estireno é vinilbenzeno",
+        "Estireno: nome usual",
+        "Um nome remete ao outro"
+      ]
+    }
+  ]
+}

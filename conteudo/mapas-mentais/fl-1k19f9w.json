@@ -1,0 +1,63 @@
+{
+  "center": "Solos: formação, regiões e manejo",
+  "branches": [
+    {
+      "title": "Formação e composição",
+      "points": [
+        "Pedogênese lenta: intemperismo degrada rochas, forma sedimentos",
+        "Composição: 45% mineral, 25% água, 25% ar, 5% orgânica",
+        "Mineral conforme rocha; água/ar atmosféricos; orgânica da vegetação",
+        "Camadas O/A orgânica; B decomposta; C em decomposição",
+        "D: rocha matriz/sã, lençol freático logo acima"
+      ]
+    },
+    {
+      "title": "Água e transformações",
+      "points": [
+        "Percolação abastece lençol freático, causa intemperismo químico/lixiviação",
+        "Lixiviação: lavagem química retira sais, empobrece solo",
+        "Litificação consolida sedimentos, forma rochas sedimentares",
+        "Laterização tropical: chuvas lixiviam, ferro forma crostas/cangas"
+      ]
+    },
+    {
+      "title": "Tipos de solo",
+      "points": [
+        "Latossolos: úmidos, relevo suave, desenvolvidos, pobres por lixiviação",
+        "Litossolos/Neossolos: rasos, áreas secas ou íngremes; Sertão/Caatinga",
+        "Massapê: Zona da Mata nordestina, historicamente cana-de-açúcar",
+        "Nitossolos/terra roxa vulcânica: café, oeste paulista/norte paranaense",
+        "Aluviais: sedimentos fluviais, Amazônia/Pantanal, fertilização sazonal"
+      ]
+    },
+    {
+      "title": "Cerrado e Amazônia",
+      "points": [
+        "Cerrado: latossolo ácido; alumínio libera H+ da água",
+        "Amazônia: umidade/intemperismo químico geram latossolo lixiviado pobre",
+        "Nutrientes da decomposição de folhas e árvores amazônicas",
+        "Soja: terras baratas, relevo suave, mercados pelo Amazonas"
+      ]
+    },
+    {
+      "title": "Sertão e Centro-Oeste",
+      "points": [
+        "Sertão: litossolo rochoso, raso, pouco desenvolvido, salino",
+        "Semiárido, pouca chuva: menos lixiviação e pedogênese",
+        "Solo salino favorece fruticultura no Vale do São Francisco",
+        "Centro-Oeste celeiro desde 1970: calagem reduz acidez/alumínio",
+        "Chapadas suaves mecanizadas; tropical, irrigação, plantio verão/inverno"
+      ]
+    },
+    {
+      "title": "Degradação e manejo",
+      "points": [
+        "Salinização: irrigação excessiva evapora sais, risco desertificação",
+        "Gotejamento: quantidade exata de água na fruticultura são-franciscana",
+        "Arenização gaúcha: superpastoreio, erosão e areais; chove, não deserto",
+        "Desertificação sertaneja: desmatamento reduz evaporação/infiltração, aumenta aridez",
+        "Desertização: expansão natural dos desertos, como Saara"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "center": "Filosofia Pré-Socrática e Clássica",
+  "branches": [
+    {
+      "title": "Mito e filosofia",
+      "points": [
+        "Cosmogonia: origem e organização do mundo pelos deuses",
+        "Teogonia: narrativa da origem dos deuses",
+        "Mito: tempo indeterminado, imaginação, sem questionamentos",
+        "Filosofia: explicação racional da ordem do mundo",
+        "Ruptura ou continuidade: Cornford e Jaeger defendem continuidade"
+      ]
+    },
+    {
+      "title": "Pré-socráticos e physis",
+      "points": [
+        "Tales de Mileto: água é origem de tudo",
+        "Heráclito de Éfeso: fogo é princípio originador",
+        "Pitágoras: número é princípio originador",
+        "Parmênides: ser humano é imutável — “Parmanece”",
+        "Anaxágora: espermatas, múltiplas partículas-sementes"
+      ]
+    },
+    {
+      "title": "Atenas: reformas e pólis",
+      "points": [
+        "Reformas marcam passagem do arcaico ao clássico",
+        "Sólon: fim da escravização por dívidas; limite às propriedades",
+        "Classificação social pela riqueza, não pelo nascimento",
+        "Sólon partiu sob risco de morte; não virou tirano",
+        "Ostracismo: 10 anos; mistoforia ligada à isonomia"
+      ]
+    },
+    {
+      "title": "Estrutura política ateniense",
+      "points": [
+        "Participavam: aristocracia, pequenos proprietários, artesãos, comerciantes",
+        "Três elementos: Assembleia, Boulé e Estratego",
+        "Mulheres sem mesmos direitos políticos que homens",
+        "Escravos circulavam livremente pelas ruas"
+      ]
+    },
+    {
+      "title": "Sócrates e Platão",
+      "points": [
+        "Sócrates: Atenas, 470 a.C.; período antropológico",
+        "Homem é alma; alma é razão",
+        "Sócrates: não fundou escolas nem deixou escritos",
+        "Platão: principal discípulo de Sócrates",
+        "Platão: família aristocrática, influente na política"
+      ]
+    },
+    {
+      "title": "Aristóteles",
+      "points": [
+        "Quatro causas: material, eficiente, formal e final",
+        "Todas as coisas têm finalidade e função",
+        "Saberes: produtivos, práticos e teóricos",
+        "Produtivos: utilidades humanas; teóricos: independentes da existência humana",
+        "Influenciou diretamente a construção do mundo ocidental"
+      ]
+    }
+  ]
+}

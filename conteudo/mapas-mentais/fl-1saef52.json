@@ -1,0 +1,42 @@
+{
+  "center": "Logaritmo: inversa da exponenciação",
+  "branches": [
+    {
+      "title": "Definição e componentes",
+      "points": [
+        "Indica expoente para base gerar número",
+        "Componentes: base, logaritmando e logaritmo",
+        "Mesma base e logs iguais: logaritmandos iguais",
+        "a^(log_a b) = b"
+      ]
+    },
+    {
+      "title": "Bases e casos especiais",
+      "points": [
+        "Base omitida vale 10: log decimal",
+        "Base 2: logaritmo binário",
+        "Logaritmando igual à base: resultado 1",
+        "Logaritmando igual a 1: resultado 0",
+        "Cologaritmo é oposto do logaritmo"
+      ]
+    },
+    {
+      "title": "Propriedades operatórias",
+      "points": [
+        "Produto vira soma dos logaritmos",
+        "Quociente vira diferença dos logaritmos",
+        "Potência: produto da potência pelo logaritmo"
+      ]
+    },
+    {
+      "title": "Função logarítmica",
+      "points": [
+        "Base a: a > 0 e a ≠ 1",
+        "Domínio: reais maiores que zero",
+        "Contradomínio: conjunto dos números reais",
+        "Exponencial crescente se base maior que 1",
+        "Exponencial decrescente se 0 < base < 1"
+      ]
+    }
+  ]
+}

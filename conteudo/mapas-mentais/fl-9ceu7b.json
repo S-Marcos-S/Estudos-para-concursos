@@ -1,0 +1,52 @@
+{
+  "center": "Correlação dos Tempos Verbais",
+  "branches": [
+    {
+      "title": "Conceito e identificação",
+      "points": [
+        "Combinação de tempos na mesma sentença",
+        "Observe os verbos da frase",
+        "Nomeie o tempo de cada um"
+      ]
+    },
+    {
+      "title": "Duas correlações principais",
+      "points": [
+        "Futuro do subjuntivo + futuro do presente indicativo",
+        "Se você vier, faremos uma festa",
+        "Imperfeito do subjuntivo + futuro do pretérito indicativo",
+        "Se mantivéssemos disciplina, obteríamos melhores resultados",
+        "Exemplos com se, quando e caso"
+      ]
+    },
+    {
+      "title": "Outras com subjuntivo",
+      "points": [
+        "Presente do indicativo + presente do subjuntivo",
+        "Eu espero que você me entenda",
+        "Perfeito/imperfeito do indicativo + imperfeito do subjuntivo",
+        "Sempre quis que você estivesse comigo",
+        "Eu esperava que você me entendesse"
+      ]
+    },
+    {
+      "title": "Outras no indicativo",
+      "points": [
+        "Perfeito do indicativo + futuro do pretérito indicativo",
+        "Informaram que o técnico não daria entrevistas",
+        "Perfeito do indicativo + mais-que-perfeito do indicativo",
+        "Li o livro que você havia indicado",
+        "Composto: havia indicado; simples: disponibilizara"
+      ]
+    },
+    {
+      "title": "Espero versus esperava",
+      "points": [
+        "Espero que entenda: presente indicativo + presente subjuntivo",
+        "Preciso que faça: mesma correlação presente",
+        "Esperava que entendesse: imperfeito do subjuntivo",
+        "Precisava que fizesse: imperfeito do subjuntivo"
+      ]
+    }
+  ]
+}

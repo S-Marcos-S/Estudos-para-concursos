@@ -1,0 +1,52 @@
+{
+  "center": "Emprego do Hífen: Exercícios",
+  "branches": [
+    {
+      "title": "Estratégia em prova",
+      "points": [
+        "Não decida pelo som; identifique composta ou prefixo",
+        "Aplique a regra do grupo identificado",
+        "Confira exceções consagradas, as mais cobradas"
+      ]
+    },
+    {
+      "title": "Palavras compostas",
+      "points": [
+        "Perderam composição, sem hífen: passatempo, girassol, mandachuva, pontapé, paraquedistas",
+        "Sem ligação; botânicas/zoológicas, hífen: couve-flor, guarda-chuva, pimenta-de-cheiro",
+        "Com ligação, sem hífen: mula sem cabeça, dia a dia, pé de moleque, fim de semana",
+        "Tradição/hífen: água-de-colônia, arco-da-velha, cor-de-rosa, mais-que-perfeito, pé-de-meia",
+        "Mantêm hífen: para-lamas, para-choque, para-raios, norte-americano, sul-americano"
+      ]
+    },
+    {
+      "title": "Prefixação",
+      "points": [
+        "Fim x início: iguais repelem (hífen), diferentes atraem (sem)",
+        "Diferentes (o≠e): autoescola, hiperativo, microestrutura",
+        "Iguais (a=a): contra + ataque = contra-ataque",
+        "co-/re- fogem mesmo iguais: coobrigar, reeditar, reescrever, coadquirido, coabitar",
+        "Cuidado r/s: anti + rugas = antirrugas, sem hífen, rr"
+      ]
+    },
+    {
+      "title": "Casos especiais",
+      "points": [
+        "Com hífen: além-, aquém-, bem-, ex-, pós-, recém-, sem-, vice- (recém-nascido)",
+        "sub- diante de r: sub-raça, sub-regional",
+        "circum-/pan- + vogal, m, n, h: circum-hospitalar, pan-helenismo",
+        "Antes de h, hífen: anti-histórico",
+        "mal + vogal/h, hífen: mal-educado, mal-intencionado"
+      ]
+    },
+    {
+      "title": "Bem- e tupi-guarani",
+      "points": [
+        "Derivados fazer/querer, sem hífen: benfeito, benfeitor, benquerer",
+        "VOLP aceita bem-fazer e bem-querer",
+        "-açu/-guaçu/-mirim, hífen após vogal acentuada/som nasal: jacaré-açu, cajá-mirim",
+        "Sem essa terminação, sem hífen: Mogi Mirim, Mogi Guaçu"
+      ]
+    }
+  ]
+}

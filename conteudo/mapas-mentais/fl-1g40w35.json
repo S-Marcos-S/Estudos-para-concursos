@@ -1,0 +1,75 @@
+{
+  "center": "Filosofia Medieval",
+  "branches": [
+    {
+      "title": "Patrística e Escolástica",
+      "points": [
+        "Patrística (1-9): pais da Igreja, monastérios, Platão dualista",
+        "Escolástica (10-15): teólogos universitários; Aristóteles via mundo árabe",
+        "Anselmo: crer para entender, entender para crer",
+        "Justino: fé superior, crer para além de entender",
+        "Asceticismo: renunciar prazeres por perfeição espiritual e moral"
+      ]
+    },
+    {
+      "title": "Santo Agostinho",
+      "points": [
+        "Do maniqueísmo ao cristianismo: mal é ausência do bem",
+        "Livre-arbítrio: ilusão, mente presa ao tempo pelo demiurgo",
+        "Liberdade: obedecer a Deus, meditar e escutar sua voz",
+        "Predestinação: disponibilizar-se no presente; Deus puxa à eternidade",
+        "Purgatório destina-se a quem se disponibiliza"
+      ]
+    },
+    {
+      "title": "Tomás de Aquino",
+      "points": [
+        "Releitura cristã de Aristóteles, o zoon politikon",
+        "Homem sociável por natureza, nasceu para viver em sociedade",
+        "Razão subordinada à fé, mas explica-a logicamente",
+        "Visão otimista, contrária a Agostinho: inteligência, dom divino",
+        "Busca verdades terrenas e espirituais; concilia céu e terra"
+      ]
+    },
+    {
+      "title": "Cinco Provas de Deus",
+      "points": [
+        "Deus é causa incausada: causa tudo, nada o causa",
+        "Primeiro motor e causa eficiente (Aristóteles)",
+        "Ser necessário versus ser contingente",
+        "Graus de perfeição: Deus é o máximo",
+        "Finalidade do ser (Aristóteles): Deus, causa final"
+      ]
+    },
+    {
+      "title": "Maquiavel: Natureza e Realismo",
+      "points": [
+        "Homem mau e egoísta por natureza",
+        "Sociedade: conflito antinatural para o homem",
+        "Governar conforme demandas da realidade",
+        "Matar ou crueldade pelo bem comum: estabilidade, ordem social",
+        "Sem certo/errado em si: fins justificam os meios"
+      ]
+    },
+    {
+      "title": "Maquiavel: Ética e Virtú",
+      "points": [
+        "Separar vida privada da vida pública",
+        "Privada: ética cristã da bondade, piedade, perdão",
+        "Governar: ética política do bem comum",
+        "Virtú: esperteza, habilidade, inteligência; fortuna: ocasião, sorte, oportunidade",
+        "Defende república; absolutismo inicial para unificar Itália"
+      ]
+    },
+    {
+      "title": "Contratualistas e Hobbes",
+      "points": [
+        "Direitos naturais sagrados, variam por autor",
+        "Exemplo de direito natural: direito à vida",
+        "Hobbes: contrato social para defender absolutismo",
+        "Leviatã: Estado absoluto que gera medo",
+        "Para Hobbes: súditos, não cidadãos"
+      ]
+    }
+  ]
+}

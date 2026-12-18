@@ -1,0 +1,70 @@
+{
+  "center": "Calorimetria e Gases",
+  "branches": [
+    {
+      "title": "Calor sensível e latente",
+      "points": [
+        "Sensível: Q = m.c.ΔT, muda a temperatura",
+        "Latente: Q = m.L, muda o estado",
+        "Na mudança de estado, temperatura não se altera",
+        "SI: joule (J); 1 cal = 4,18 J",
+        "Caloria eleva 1 g de água: 14,5→15,5 °C"
+      ]
+    },
+    {
+      "title": "Processos e capacidade térmica",
+      "points": [
+        "Endotérmicos: fusão e vaporização",
+        "Exotérmicos: solidificação e liquefação, L negativo",
+        "Capacidade térmica: unidade no SI é J/K",
+        "Oceanos têm alta capacidade e regulam temperaturas; areia, baixa",
+        "Água ferve mais lentamente que leite: c maior"
+      ]
+    },
+    {
+      "title": "Trocas de calor e potência",
+      "points": [
+        "Calorímetro: instrumento para estudar troca de calor",
+        "Sistema isolado: calor recebido igual ao cedido",
+        "Potência: energia por unidade de tempo",
+        "Pot = Q/ΔT"
+      ]
+    },
+    {
+      "title": "Gás ideal e transformações",
+      "points": [
+        "Estado físico: conhecer pressão (P) e temperatura (T)",
+        "Ideal: movimento desordenado e colisões elásticas",
+        "Sem atração/repulsão; massa, baixa densidade, volume desprezível",
+        "Transformações: isotérmica, isobárica, isocórica e adiabática",
+        "Isobárica P constante; isocórica V constante; adiabática sem calor"
+      ]
+    },
+    {
+      "title": "Leis das transformações",
+      "points": [
+        "Boyle-Mariotte isotérmica: P inversamente proporcional a V; P.V = K",
+        "K de Boyle depende de natureza, temperatura e massa",
+        "Gay-Lussac isobárica: V e T proporcionais; V = K.T",
+        "Charles isocórica: P e T diretamente proporcionais"
+      ]
+    },
+    {
+      "title": "Equações dos gases",
+      "points": [
+        "Clapeyron: P.V = n.R.T, união das três leis",
+        "R = 0,082 atm.L/mol.K; n é número de mol",
+        "Geral dos perfeitos: P1.V1/T1 = P2.V2/T2",
+        "1/2 indica inicial/final; K é constante molar"
+      ]
+    },
+    {
+      "title": "Condições normais e Avogadro",
+      "points": [
+        "Temperatura normal: 273 K, ou 0 °C",
+        "Pressão normal: 1 atm, ou 760 mmHg",
+        "Avogadro: 6,02×10²³ partículas"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "center": "Equilíbrio químico",
+  "branches": [
+    {
+      "title": "Foco da aula",
+      "points": [
+        "Organizar três definições essenciais",
+        "pH, pOH e constante de hidrólise"
+      ]
+    },
+    {
+      "title": "Cálculo de pH",
+      "points": [
+        "pH = -log [H+]",
+        "Identifique primeiro o valor de [H+]",
+        "Calcule o logaritmo de [H+]",
+        "Aplique o sinal negativo da fórmula"
+      ]
+    },
+    {
+      "title": "Cálculo de pOH",
+      "points": [
+        "pOH = -log [OH-]",
+        "Mesma estrutura do cálculo de pH",
+        "Termo dentro do logaritmo: [OH-]"
+      ]
+    },
+    {
+      "title": "Constante de hidrólise",
+      "points": [
+        "Reconhecer o significado de cada símbolo",
+        "Kh: constante de hidrólise",
+        "Kw: produto iônico da água",
+        "K (a ou b): constante do ácido ou base"
+      ]
+    }
+  ]
+}

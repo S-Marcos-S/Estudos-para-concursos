@@ -1,0 +1,60 @@
+{
+  "center": "Filosofia Moderna",
+  "branches": [
+    {
+      "title": "Ética: Kant x Bentham",
+      "points": [
+        "Bentham: consequências e maior felicidade para maioria",
+        "Kant: fazer o certo porque é certo",
+        "Imperativo categórico: máximas como leis universais",
+        "Sem exceções: não mentir, mesmo para salvar família"
+      ]
+    },
+    {
+      "title": "Criticismo e Empirismo",
+      "points": [
+        "Une empirismo e racionalismo",
+        "Experiência + razão geram conhecimento verdadeiro",
+        "Pensamento especulativo: experimentação, logo empirismo"
+      ]
+    },
+    {
+      "title": "Descartes: Racionalismo",
+      "points": [
+        "Matemática é o conhecimento perfeito",
+        "Critério da dúvida: duvidável não se aceita",
+        "Conhecimento anterior: base falha do empirismo",
+        "Reconstruir sobre base sólida racionalista"
+      ]
+    },
+    {
+      "title": "Nova Visão do Universo",
+      "points": [
+        "Copérnico: heliocentrismo contra geocentrismo de Aristóteles, Ptolomeu, Bíblia",
+        "Mecanicismo: desencantamento e leis universais acessíveis",
+        "Deus relojoeiro: cria leis e não interfere",
+        "Galileu: universo escrito em linguagem matemática",
+        "Separar Igreja-ciência: proteger Igreja de críticas"
+      ]
+    },
+    {
+      "title": "Locke: Contrato Social",
+      "points": [
+        "Estado faz justiça: julga e pune racionalmente",
+        "Estado subordinado à vontade da maioria",
+        "Sem isso, direito legítimo de depor Estado",
+        "Primeiro defensor da tripartição do poder",
+        "Legislativo, Executivo e Federativo; Montesquieu modifica depois"
+      ]
+    },
+    {
+      "title": "Kant: Noumenon e Fenômeno",
+      "points": [
+        "Noumenon: coisa em si, essência incognoscível",
+        "Além da capacidade humana de conhecer",
+        "Fenômeno: coisa como é para nós",
+        "Só conhecemos fenômeno: verdade humana"
+      ]
+    }
+  ]
+}

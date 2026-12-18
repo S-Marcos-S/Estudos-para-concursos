@@ -1,0 +1,60 @@
+{
+  "center": "Formação do Clima Brasileiro",
+  "branches": [
+    {
+      "title": "Tempo e Clima",
+      "points": [
+        "Tempo: estado atual da atmosfera",
+        "Clima: sucessão de tempos que caracteriza região",
+        "Fatores climáticos interferem entre si; estudar em conjunto"
+      ]
+    },
+    {
+      "title": "Fatores Climáticos",
+      "points": [
+        "Maior latitude/altitude, menor temperatura; Manaus > Brasília",
+        "Amplitude térmica (máx.–mín.): menor perto do mar",
+        "Continentalidade (rios/lagos/continente); maritimidade (mares/oceanos)",
+        "Montanhas e depressões influenciam movimentos das massas de ar",
+        "Estações: eixo terrestre inclinado em relação à órbita solar"
+      ]
+    },
+    {
+      "title": "Pressão e Temperatura",
+      "points": [
+        "Pressão do ar sobre superfície; medida pelo barômetro",
+        "Não a sentimos: atua em todos os sentidos",
+        "Ar tem peso; envolve ventos, alta/baixa pressão",
+        "Equilíbrio radiação solar–calor irradiado; aquecimento por irradiação"
+      ]
+    },
+    {
+      "title": "Massas de Ar",
+      "points": [
+        "Porções de ar que se deslocam e influenciam clima",
+        "Variam conforme região onde se formaram",
+        "Movimento: de alta para baixa pressão",
+        "Raios solares também podem movimentá-las",
+        "Maior movimentação de nuvens nos trópicos que nos polos"
+      ]
+    },
+    {
+      "title": "Massas Brasileiras e Correntes",
+      "points": [
+        "Equatorial quente/úmida; equatorial e tropical continentais",
+        "Tropical atlântica: maior parte do litoral brasileiro",
+        "Polar atlântica: atua no inverno brasileiro",
+        "Águas quentes: Equador→polos; frias: polos→Equador",
+        "Correntes superficiais mais quentes; profundas, mais frias"
+      ]
+    },
+    {
+      "title": "Tipos de Chuva",
+      "points": [
+        "Convectiva: intensa, curta, ventos/relâmpagos; comum no verão",
+        "Frontal: encontro de massa quente/úmida com fria",
+        "Orográfica: relevo barra ventos e massas de ar"
+      ]
+    }
+  ]
+}

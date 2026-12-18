@@ -1,0 +1,53 @@
+{
+  "center": "Acidez dos Compostos Orgânicos",
+  "branches": [
+    {
+      "title": "Brönsted-Lowry",
+      "points": [
+        "Ácido doa H+ e tem base conjugada.",
+        "Base recebe H+; força é inversamente proporcional.",
+        "NH3 é base de Brönsted, não de Arrhenius.",
+        "Ácido mais fraco atua como base recebendo H+.",
+        "CH3-NH2 é base; CH3NH3+ é ácido conjugado."
+      ]
+    },
+    {
+      "title": "Lewis",
+      "points": [
+        "Ácido recebe elétrons em orbital vazio.",
+        "Base doa seu par não ligante.",
+        "Boro tem orbital livre no estado excitado.",
+        "Ácidos: B, Al e todos os cátions.",
+        "Bases: compostos de nitrogênio e todos os ânions."
+      ]
+    },
+    {
+      "title": "Acidez geral",
+      "points": [
+        "Mais grupos eletronegativos, maior a acidez.",
+        "Eles puxam a nuvem e facilitam saída do H+.",
+        "Carbono é eletrorepelente e reduz a acidez.",
+        "Mais carbonos, mais difícil a saída do H+."
+      ]
+    },
+    {
+      "title": "Comparações de acidez",
+      "points": [
+        "Ácido sulfônico > ácido carboxílico por mais grupos eletronegativos.",
+        "Fenol > álcool pela ressonância eletronegativa do anel.",
+        "Fenol não reage com bicarbonato de sódio.",
+        "Só reage com bases fortes, ao contrário do carboxílico."
+      ]
+    },
+    {
+      "title": "Basicidade das aminas",
+      "points": [
+        "Alifáticas > NH3 fraca > aromáticas em basicidade.",
+        "Alifática aumenta nuvem do N; anel aromático reduz.",
+        "Etilamina > metilamina: cadeia maior favorece receber H+.",
+        "Metilamina > trimetilamina por impedimento estérico.",
+        "NO2 eletronegativo reduz; CH3 em orto aumenta basicidade."
+      ]
+    }
+  ]
+}

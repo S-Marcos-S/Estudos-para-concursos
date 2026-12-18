@@ -1,0 +1,46 @@
+{
+  "center": "Geometria Analítica",
+  "branches": [
+    {
+      "title": "Visão geral",
+      "points": [
+        "Usa coordenadas para descrever figuras",
+        "Retas, pontos e circunferências por equações",
+        "Descrições feitas com fórmulas"
+      ]
+    },
+    {
+      "title": "Reta reduzida",
+      "points": [
+        "Forma: y = mx + n",
+        "Identifique a estrutura na questão",
+        "Reconheça a reta nessa forma"
+      ]
+    },
+    {
+      "title": "Distância entre pontos",
+      "points": [
+        "d = √[(Xb - Xa)² + (Yb - Ya)²]",
+        "Subtraia as coordenadas correspondentes",
+        "Eleve cada diferença ao quadrado",
+        "Some resultados e extraia raiz"
+      ]
+    },
+    {
+      "title": "Ponto médio",
+      "points": [
+        "Média das coordenadas dos pontos",
+        "Xm = (Xa + Xb) / 2",
+        "Ym = (Ya + Yb) / 2"
+      ]
+    },
+    {
+      "title": "Circunferência reduzida",
+      "points": [
+        "(x - a)² + (y - b)² = r²",
+        "a e b: coordenadas do centro",
+        "r representa o raio"
+      ]
+    }
+  ]
+}

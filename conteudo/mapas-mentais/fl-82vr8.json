@@ -1,0 +1,73 @@
+{
+  "center": "Clima: Pressão, Ventos e Massas",
+  "branches": [
+    {
+      "title": "Conceitos e Pressão",
+      "points": [
+        "Tempo: mudanças rápidas, de 6 em 6 horas; meteorologia",
+        "Clima: padrão lento, cerca de 30 anos; climatologia",
+        "Baixa pressão: quente, receptora; alta: fria, dissipadora",
+        "Maior altitude, menor pressão: São Paulo > La Paz"
+      ]
+    },
+    {
+      "title": "Ventos e Aquecimento",
+      "points": [
+        "Vento: diferença de pressão; alísios alta→baixa, contra-alísios inverso",
+        "ZCIT equatorial quente, baixa pressão; Nordeste: alísios geram energia eólica",
+        "Célula de Hadley: equador sem ventos, prejudicava caravelas",
+        "Albedo = reflexão: alto neve/gelo/areia; baixo vegetação",
+        "14h > meio-dia: absorção máxima, infravermelho aquece atmosfera"
+      ]
+    },
+    {
+      "title": "Chuvas e Precipitação",
+      "points": [
+        "Convectiva/verão: rápida, forte; ar quente úmido sobe, esfria, condensa; Amazônia",
+        "Orográfica: relevo força ar úmido subir, condensar; Mata Atlântica",
+        "Frontal: massa fria eleva quente, condensa; fraca, demorada",
+        "Precipitação: água que cai — chuva, neve, granizo",
+        "Orvalho: condensação por contato; geada, seu congelamento; não são precipitação"
+      ]
+    },
+    {
+      "title": "Fenômenos Intensos",
+      "points": [
+        "Ciclones: baixa pressão sobre oceano aquecido, comuns no verão",
+        "Evaporação e condensação exotérmica: ventos acima de 119 km/h",
+        "Furacão no Atlântico; tufão, Pacífico oriental; ciclone tropical, Índico",
+        "Tornado: grande contraste térmico continental, nuvem-funil; no oceano, tromba-d'água"
+      ]
+    },
+    {
+      "title": "Massas de Ar",
+      "points": [
+        "Quentes úmidas: Equatorial Continental/Atlântica e Tropical Atlântica",
+        "Tropical Continental quente seca; Polar Atlântica fria úmida",
+        "Verão: predomina Equatorial Continental sobre a Amazônia",
+        "Inverno polar: friagem Acre/Rondônia; geadas, possível neve no Sul",
+        "Inverno: risco geada sul MG/SP; chuvas frontais litoral oriental Nordeste"
+      ]
+    },
+    {
+      "title": "Climas do Brasil",
+      "points": [
+        "Equatorial quente úmido: ±3.000 mm/ano irregulares, baixa amplitude térmica",
+        "Tropical: verão chuvoso, inverno seco, estações pluviais; Brasil Central/Cerrado",
+        "Subtropical: quatro estações, ±1.800 mm/ano uniformes, alta amplitude térmica",
+        "Semiárido: 300–800 mm/ano escassos, mal distribuídos; Sertão/Caatinga, norte MG",
+        "Borborema, barreira orográfica Zona da Mata; Sertão alta pressão exporta ventos→Amazônia"
+      ]
+    },
+    {
+      "title": "Monções e El Niño",
+      "points": [
+        "Monções Índia: continente, menor calor específico; verão úmido ±9.000mm, inverno inverte",
+        "Ressurgência: vento afasta quente, fria sobe; peixes↑, temp.↓; Peru/Bolívia alta pressão",
+        "El Niño: alísios cessam (normal: quente→Austrália); Pacífico aquece, ressurgência acaba",
+        "El Niño sem padrão: Brasil chuvas Nordeste/Amazônia↓, Sul↑",
+        "Verão norte > sul: grande oceano meridional é termorregulador"
+      ]
+    }
+  ]
+}

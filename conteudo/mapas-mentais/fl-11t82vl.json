@@ -1,0 +1,67 @@
+{
+  "center": "Química para Vestibular",
+  "branches": [
+    {
+      "title": "Elétrons e Dualidade",
+      "points": [
+        "De Broglie: elétron é partícula e onda",
+        "Heisenberg: posição e velocidade não são exatas juntas",
+        "Eletronegatividade atrai elétrons em ligação covalente"
+      ]
+    },
+    {
+      "title": "Ionização e Eletroafinidade",
+      "points": [
+        "Ionização absorve energia para formar cátions",
+        "Eletroafinidade libera energia para formar ânions",
+        "Ambas crescem nesse sentido"
+      ]
+    },
+    {
+      "title": "Tabela Periódica e Vinil",
+      "points": [
+        "Elementos centrais têm maior densidade",
+        "Elementos das extremidades têm menor densidade",
+        "Sódio boia na água; ferro é superdenso",
+        "Vinil tem 2 carbonos com ligação dupla"
+      ]
+    },
+    {
+      "title": "Densidade Gasosa",
+      "points": [
+        "d = P.M/R.T, com P pressão e R = 0,082",
+        "M é massa molar; H2O = 18 g",
+        "T em kelvin: Tk = Tc + 273",
+        "Densidade e difusão são inversamente proporcionais",
+        "Em mesma P e T, maior massa molar, menor velocidade"
+      ]
+    },
+    {
+      "title": "Difusão e Efusão",
+      "points": [
+        "Difusão dispersa de maior para menor pressão",
+        "Efusão passa por orifício, de maior para menor pressão",
+        "Balão murcha por efusão nos microporos",
+        "Gás sai do botijão por efusão e dispersa por difusão"
+      ]
+    },
+    {
+      "title": "Avogadro e Pressões",
+      "points": [
+        "Mesmo volume, P e T: mesmo número de moléculas",
+        "10 L de H2 e CO2 têm átomos diferentes",
+        "Novo gás não altera as pressões parciais",
+        "Pressão total é a soma das parciais"
+      ]
+    },
+    {
+      "title": "Sólidos Iônicos",
+      "points": [
+        "Maioria insolúvel em água, dura e isolante elétrico",
+        "Pouco maleáveis e não dúcteis",
+        "Condutores no estado líquido ou aquoso",
+        "Sal na água aumenta temperatura de ebulição"
+      ]
+    }
+  ]
+}

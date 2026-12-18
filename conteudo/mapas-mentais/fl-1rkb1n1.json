@@ -1,0 +1,48 @@
+{
+  "center": "Refração da Luz",
+  "branches": [
+    {
+      "title": "Cores, índice e velocidade",
+      "points": [
+        "Violeta: maior índice de refração nos meios materiais",
+        "Violeta: menor velocidade de propagação nos meios materiais",
+        "Vermelha: menor índice de refração nos meios materiais",
+        "Vermelha: maior velocidade de propagação nos meios materiais"
+      ]
+    },
+    {
+      "title": "Sistemas ópticos",
+      "points": [
+        "Dioptro plano em destaque no estudo",
+        "Lente convergente em destaque no estudo",
+        "Memorizar natureza, orientação, tamanho e localização da imagem"
+      ]
+    },
+    {
+      "title": "Lente convergente: casos I",
+      "points": [
+        "Real, invertida e menor, entre Fi e Ai",
+        "Real, invertida e maior, à direita de Ai",
+        "Pontual, em Fi"
+      ]
+    },
+    {
+      "title": "Lente convergente: casos II",
+      "points": [
+        "Virtual, direita e maior, atrás do objeto",
+        "Imagem imprópria",
+        "Real, invertida e de mesmo tamanho, em Ai"
+      ]
+    },
+    {
+      "title": "Fórmulas para memorizar",
+      "points": [
+        "Lei de Snell-Descartes",
+        "Profundidade aparente",
+        "Ângulo limite (L)",
+        "Equação de Halley",
+        "Vergência equivalente: associação com justaposição"
+      ]
+    }
+  ]
+}

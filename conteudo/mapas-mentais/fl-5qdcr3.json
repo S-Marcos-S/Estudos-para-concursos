@@ -1,0 +1,40 @@
+{
+  "center": "Logaritmos: função e propriedades",
+  "branches": [
+    {
+      "title": "Função logarítmica",
+      "points": [
+        "Lei de formação: f(x) = log_a x",
+        "Indica logaritmo de x na base a"
+      ]
+    },
+    {
+      "title": "Produto",
+      "points": [
+        "log_a(u × v) = log_a u + log_a v",
+        "Multiplicação dentro vira soma fora"
+      ]
+    },
+    {
+      "title": "Quociente",
+      "points": [
+        "log_a(u/v) = log_a u − log_a v",
+        "Divisão dentro vira diferença fora"
+      ]
+    },
+    {
+      "title": "Potenciação",
+      "points": [
+        "log_a(u^v) = v × log_a u",
+        "Expoente v multiplica o logaritmo"
+      ]
+    },
+    {
+      "title": "Mudança de base",
+      "points": [
+        "log_a u = log_b u / log_b a",
+        "Quociente entre logaritmos na nova base b"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "center": "8 - Geometria Espacial",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula, vamos organizar a geometria espacial por classificação, elementos e fórmulas."
+      ]
+    },
+    {
+      "title": "Prisma, cubo, paralelepípedo e pirâmide",
+      "points": [
+        "Prisma: seus elementos são base, altura, arestas, vértices e faces laterais; as bases são ",
+        "Pela forma da base: triangular, quadrangular, pentagonal, hexagonal, heptagonal ou octogon",
+        "Prisma reto: as arestas laterais são perpendiculares à base e as faces laterais são retang",
+        "Prisma oblíquo: as faces laterais são paralelogramos; a classificação geral do prisma é re",
+        "Prisma regular: a base é um polígono regular e as arestas laterais são perpendiculares ao "
+      ]
+    },
+    {
+      "title": "Cilindro, cone e esfera",
+      "points": [
+        "Cilindro: seus elementos são raio, base, geratriz e diretriz; o diâmetro é fixo ao longo d",
+        "Cilindro reto ou oblíquo: no cilindro reto, a geratriz é perpendicular ao plano da base.",
+        "Cone: sua base é um círculo, não um hexágono; classifica-se em reto ou oblíquo, inclusive ",
+        "Cilindro: área da base Ab = πr² e área lateral Al = 2πrh.",
+        "Cone: área da base Ab = πr², área lateral Al = πrg e área total At = πr(g + r)."
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Prisma reto tem faces laterais retangulares; o oblíquo, paralelogramos. No regular, a base",
+        "Cubo: 12 arestas, 6 faces quadrangulares e 8 vértices; V = a³ e At = 6a². Se At = 96 cm², ",
+        "Cilindro: Ab = πr² e Al = 2πrh. Cone: Ab = πr², Al = πrg, At = πr(g + r) e V = 1/3 πr²h.",
+        "Esfera: Ae = 4πr² e Ve = 4πr³/3; a calota é cortada por um plano e a cunha vem do giro de ",
+        "Paralelepípedo tem base em paralelogramo. Na pirâmide, os apótemas são da base e da pirâmi"
+      ]
+    }
+  ]
+}

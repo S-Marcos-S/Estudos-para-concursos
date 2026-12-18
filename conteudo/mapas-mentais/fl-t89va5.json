@@ -1,0 +1,75 @@
+{
+  "center": "Período Colonial Brasileiro",
+  "branches": [
+    {
+      "title": "Origens da Colonização",
+      "points": [
+        "Litorâneos nômades antropófagos; tapuias do Cerrado; cacicados amazônicos",
+        "Portugal pioneiro: Avis, burguesia, Sagres e guerra justa",
+        "Inter Coetera 1493; Tordesilhas ampliou parte portuguesa",
+        "Pau-brasil por escambo; capitanias, donatários, sesmarias, homens bons",
+        "Jesuítas catequizavam; 1555 franceses/Tamoios expulsos, fundado Rio"
+      ]
+    },
+    {
+      "title": "Açúcar, Escravidão e Pecuária",
+      "points": [
+        "Bahia e Pernambuco: clima, massapê e proximidade europeia",
+        "Engenho: casa-grande, capela e senzala vigiada contra fugas",
+        "Vizinhança mestiça pobre produzia mandioca, gado e cachaça",
+        "Século XVI indígena; XVII africana, pois indígenas fugiam/adoeciam",
+        "Pecuária interiorizou, abastecia mercado interno, pagava mestiços em gado"
+      ]
+    },
+    {
+      "title": "Holandeses e Bandeirantes",
+      "points": [
+        "União Ibérica proibiu açúcar; holandeses ocuparam Pernambuco",
+        "Nassau: empréstimos baratos, tráfico negreiro, arte, liberdade religiosa",
+        "Após Nassau, rigor da Companhia gerou Insurreição 1645",
+        "Vitória portuguesa 1654; concorrência açucareira nas Antilhas",
+        "Paulistas interiorizaram: apresamento, sertanismo de contrato, minerais"
+      ]
+    },
+    {
+      "title": "Ouro, Cidades e Tributos",
+      "points": [
+        "Cidades mineiras apressadas; tropeiros traziam suprimentos e luxos",
+        "Intendência distribuía datas aos maiores senhores de escravos",
+        "Emboabas 1707: bandeirantes disputaram ouro com forasteiros",
+        "Capitação, quinto 20%, finta 1,5t/ano, derrama-confisco",
+        "Escravidão de ganho: serviços permitiam negociar alforria"
+      ]
+    },
+    {
+      "title": "Revoltas Nativistas e Pombal",
+      "points": [
+        "Causas: proibições, monopólios, abusos fiscais e corrupção",
+        "Beckman 1684: elite maranhense antijesuíta defendia escravização indígena",
+        "Mascates 1710: Olinda contra emancipação comercial do Recife",
+        "Pombal iluminista expulsou jesuítas e aboliu escravização indígena",
+        "Capitanias à Coroa, capital no Rio, companhias, Derrama"
+      ]
+    },
+    {
+      "title": "Crises e Separatismo",
+      "points": [
+        "Inconfidência 1789 elitista contra tributos, manufaturas proibidas, derrama",
+        "Planejava república mineira independente; Tiradentes foi executado",
+        "Conjuração Baiana: classes baixas, Iluminismo e Revolução Francesa",
+        "Alfaiates queriam república democrática e abolir escravidão africana",
+        "Criollos discriminados buscaram independência na América espanhola"
+      ]
+    },
+    {
+      "title": "Corte no Brasil",
+      "points": [
+        "1808 portos abertos; 1810 tarifas inglesas menores",
+        "Indústrias legalizadas; Banco do Brasil; Guiana/Cisplatina anexadas",
+        "1815 Reino Unido; 1817 Pernambuco republicano liberal reprimido",
+        "Porto 1820: João retornou, Pedro permaneceu no Brasil",
+        "Eusébio proibiu tráfico; cafeicultores estimularam imigração europeia branqueadora"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "center": "Aspectos macroscópicos da matéria",
+  "branches": [
+    {
+      "title": "Matéria e estados físicos",
+      "points": [
+        "Matéria: possui massa e ocupa espaço",
+        "Sólido, líquido e gasoso são os estados",
+        "Plasma: quarto estado, ausente naturalmente na Terra",
+        "Agitação: intermediária no líquido, alta no gasoso"
+      ]
+    },
+    {
+      "title": "Mudanças e fenômenos",
+      "points": [
+        "Mudanças dependem de temperatura e pressão",
+        "Fusão, vaporização, liquefação/condensação, solidificação, sublimação, ressublimação",
+        "Vaporização: evaporação lenta, ebulição rápida, calefação brusca",
+        "Fenômeno físico não altera constituição; ex.: cortar carne",
+        "Fenômeno químico altera constituição; ex.: queimar álcool"
+      ]
+    },
+    {
+      "title": "Substâncias e alotropia",
+      "points": [
+        "Substância pura: simples ou composta",
+        "Alotropia: um elemento, duas ou mais substâncias simples diferentes",
+        "Carbono, oxigênio, enxofre e fósforo: lembre COSPe"
+      ]
+    },
+    {
+      "title": "Misturas",
+      "points": [
+        "Duas ou mais substâncias, sem alterar estruturas iniciais",
+        "Homogênea monofásica: fases indistinguíveis; gases sempre homogêneos",
+        "Heterogênea polifásica: duas ou mais fases nítidas",
+        "Álcool, água e óleo: conjunto bifásico",
+        "Eutética: fusão a temperatura constante, ebulição variável"
+      ]
+    },
+    {
+      "title": "Separação de misturas",
+      "points": [
+        "Físicos (homogêneas): evaporação, destilação simples e fracionada",
+        "Destilação simples: diferença de pontos de ebulição",
+        "Evaporação: evaporar parte líquida, não acumulá-la",
+        "Filtração (mecânico): meio permeável retém sólido em líquido",
+        "Decantação (mecânico): baseada em diferenças de densidades"
+      ]
+    },
+    {
+      "title": "Leis ponderais e energia",
+      "points": [
+        "Lavoisier: nada se perde/cria; tudo se transforma",
+        "Conservação: soma massas reagentes = soma massas produtos",
+        "Proust: massas reagentes/formadas guardam proporção constante",
+        "Endotérmico: processo com absorção de energia"
+      ]
+    },
+    {
+      "title": "Unidades do SI",
+      "points": [
+        "Massa: quantidade de matéria; quilograma (kg)",
+        "Densidade: massa/volume; kg/m³",
+        "Pressão: força perpendicular/área (F/S); pascal (Pa)",
+        "Temperatura: kelvin (K)"
+      ]
+    }
+  ]
+}

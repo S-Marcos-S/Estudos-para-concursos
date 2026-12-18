@@ -1,0 +1,60 @@
+{
+  "center": "Tendências na busca da verdade",
+  "branches": [
+    {
+      "title": "Racionalismo",
+      "points": [
+        "Busca verdade exclusivamente pela razão",
+        "Todo adepto é dualista",
+        "Verdade imutável versus ilusão mutável"
+      ]
+    },
+    {
+      "title": "Empirismo",
+      "points": [
+        "Busca verdade pela razão",
+        "Também utiliza os sentidos"
+      ]
+    },
+    {
+      "title": "Dogmatismo e criticismo",
+      "points": [
+        "Ambas as tendências são dogmáticas",
+        "Para céticos, classificação não faz sentido",
+        "Kant uniu racionalismo e empirismo",
+        "Kant encerrou essa classificação",
+        "Depois dele, todos são criticistas"
+      ]
+    },
+    {
+      "title": "Filósofos racionalistas",
+      "points": [
+        "Parmênides e Platão",
+        "Agostinho de Hipona e Descartes"
+      ]
+    },
+    {
+      "title": "Filósofos empiristas",
+      "points": [
+        "Heráclito e Aristóteles",
+        "Tomás de Aquino e Hume"
+      ]
+    },
+    {
+      "title": "Determinismo",
+      "points": [
+        "Verdade externa ao homem",
+        "Exemplo: mundo ideal de Platão",
+        "Exclusivo de dogmáticos"
+      ]
+    },
+    {
+      "title": "Livre-arbitrarismo",
+      "points": [
+        "Verdade indeterminada, interna ao homem",
+        "Céticos exclusivamente dessa categoria",
+        "Também inclui alguns dogmáticos"
+      ]
+    }
+  ]
+}

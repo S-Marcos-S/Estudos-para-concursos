@@ -1,0 +1,68 @@
+{
+  "center": "Química Orgânica I",
+  "branches": [
+    {
+      "title": "Carbono e cadeias",
+      "points": [
+        "Primário a quaternário: ligado a 1, 2, 3 ou 4 carbonos",
+        "Ligação sigma: primeira, mais forte e estável; outra é pi",
+        "Fórmulas: estrutural plana, condensada, em linha e molecular",
+        "Acíclicas: normais, ramificadas, homogêneas, heterogêneas, saturadas, insaturadas",
+        "Cíclicas: alicíclicas e aromáticas; benzeno alterna simples e duplas"
+      ]
+    },
+    {
+      "title": "Hidrocarbonetos e nomenclatura",
+      "points": [
+        "Formados apenas por carbono e hidrogênio",
+        "an simples; en/dien uma/duas duplas; in/diin uma/duas triplas",
+        "Parafinas, olefinas, acetilênicos: alcanos, alcenos, alcinos",
+        "Alcadienos: duas duplas; alcenos: cadeia mais longa com dupla",
+        "Ciclanos: nomenclatura dos alcanos precedida de ciclo"
+      ]
+    },
+    {
+      "title": "Funções oxigenadas",
+      "points": [
+        "Com oxigênio; álcool: OH, cadeia principal inclui seu carbono",
+        "Fenol: hidroxila em anel aromático; aldeído: grupo formila",
+        "Cetona: numerar pela extremidade mais próxima da carbonila",
+        "Ácido acético no vinagre; esterificação: ácido carboxílico + álcool",
+        "Anidridos: obtidos de ácidos por desidratação"
+      ]
+    },
+    {
+      "title": "Funções nitrogenadas",
+      "points": [
+        "Quatro: aminas, amidas, nitrocompostos e nitrilos",
+        "Aminas: primárias, secundárias e terciárias",
+        "Amidas: substituição do hidrogênio por radicais acila"
+      ]
+    },
+    {
+      "title": "Isomeria plana",
+      "points": [
+        "Subdivide-se em cadeia, posição e função",
+        "De cadeia: funções iguais, cadeias carbônicas diferentes",
+        "Metameria: variação da posição do heteroátomo"
+      ]
+    },
+    {
+      "title": "Isomeria espacial geométrica",
+      "points": [
+        "Divide-se em geométrica e óptica",
+        "Geométrica também chamada cis-trans",
+        "Trans: radicais complexos em lados opostos"
+      ]
+    },
+    {
+      "title": "Óptica e carbono quiral",
+      "points": [
+        "Carbono quiral: quatro ligantes diferentes, sempre saturado",
+        "Desvio da luz polarizada à direita: dextrógiro",
+        "Levógiro representado pela letra l",
+        "Isômeros ativos: 2^n, n = carbonos quirais"
+      ]
+    }
+  ]
+}

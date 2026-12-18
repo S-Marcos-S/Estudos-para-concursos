@@ -1,0 +1,72 @@
+{
+  "center": "Classificação e Propriedades Periódicas",
+  "branches": [
+    {
+      "title": "Estrutura da Tabela",
+      "points": [
+        "118 elementos: hidrogênio (1) ao oganesson (118)",
+        "Períodos são linhas; número indica camadas ocupadas",
+        "Grupos ou famílias são colunas; são 18",
+        "Família 14: carbono; família 16: calcogênios",
+        "Hidrogênio isolado, com propriedades únicas"
+      ]
+    },
+    {
+      "title": "Representativos e Transição",
+      "points": [
+        "Representativos terminam em s ou p (antiga A)",
+        "Transição termina em d ou f",
+        "Transição interna: elementos raros na natureza",
+        "Cisurânicos, antes do urânio: tecnécio, astato, frâncio, promécio",
+        "Transurânicos: posteriores ao urânio"
+      ]
+    },
+    {
+      "title": "Metais e Ametais",
+      "points": [
+        "Metais: maleáveis, dúcteis, brilho e boa condutibilidade",
+        "Metais formam cátions facilmente",
+        "Ametais: má condutibilidade, sem brilho, não maleáveis/dúcteis",
+        "Ametais têm baixa temperatura de fusão",
+        "Exceção: carbono tem alta temperatura de fusão"
+      ]
+    },
+    {
+      "title": "Semimetais e Gases Nobres",
+      "points": [
+        "Semimetais: boro, silício, germânio, arsênio, antimônio, telúrio, polônio",
+        "Gases nobres: hélio, neônio, argônio, criptônio, xenônio, radônio",
+        "Estáveis; reatividade química não pode ser definida"
+      ]
+    },
+    {
+      "title": "Densidade, Raio e Volume",
+      "points": [
+        "Densidade: razão entre massa e volume",
+        "Raio atômico: metade da distância internuclear mínima",
+        "Nas famílias, raio aumenta com mais camadas",
+        "Perder um elétron diminui o raio",
+        "Volume: cima→baixo nas famílias; centro→laterais nos períodos"
+      ]
+    },
+    {
+      "title": "Eletronegatividade e Eletroafinidade",
+      "points": [
+        "Eletronegatividade: tendência a receber elétrons (caráter não metálico)",
+        "Menor raio, maior atração por elétrons na ligação",
+        "Eletroafinidade: menor átomo atrai mais o elétron ganho",
+        "Eletronegatividade ↑: famílias baixo→cima; períodos esquerda→direita"
+      ]
+    },
+    {
+      "title": "Potencial de Ionização",
+      "points": [
+        "Energia para retirar elétron de átomo isolado gasoso",
+        "Elétron mais distante do núcleo sai mais facilmente",
+        "Aumenta baixo→cima nas famílias",
+        "Aumenta esquerda→direita nos períodos",
+        "Mesma tendência da eletronegatividade"
+      ]
+    }
+  ]
+}

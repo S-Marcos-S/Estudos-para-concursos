@@ -1,0 +1,40 @@
+{
+  "center": "Cinética Química",
+  "branches": [
+    {
+      "title": "Energia de ativação",
+      "points": [
+        "Energia necessária para romper ligações",
+        "Ligações rompidas: as dos reagentes"
+      ]
+    },
+    {
+      "title": "Complexo ativado",
+      "points": [
+        "Estrutura intermediária da reação",
+        "Situado entre reagentes e produtos"
+      ]
+    },
+    {
+      "title": "Catalisadores",
+      "points": [
+        "Diminuem a energia de ativação",
+        "Menos energia para romper ligações dos reagentes"
+      ]
+    },
+    {
+      "title": "Reação elementar",
+      "points": [
+        "Ocorre em etapa única",
+        "Apenas uma etapa de reação"
+      ]
+    },
+    {
+      "title": "Ordem global da reação",
+      "points": [
+        "Soma dos coeficientes dos reagentes",
+        "Coeficientes dos reagentes são somados"
+      ]
+    }
+  ]
+}

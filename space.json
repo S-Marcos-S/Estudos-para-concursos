@@ -1,0 +1,26 @@
+{
+  "description": "A study space for Brazilian public exams (concursos), with a chat tab, mock exams, flashcards and learning paths for all exam subjects, and a selector to choose which exam you are studying for so the practical content is generated for that exam.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [
+    {
+      "action": "reformatFlashcardLessons",
+      "id": "space-estudos-para-concursos-reformat-lessons",
+      "schedule": "interval 30m (silent; no-op once no legacy lessons remain)"
+    },
+    {
+      "action": "improveFlashcardLessonQuestions",
+      "id": "space-estudos-para-concursos-improve-questions",
+      "schedule": "interval 15m (silent; no-op once no legacy lesson questions remain)"
+    },
+    {
+      "action": "startExamSearch",
+      "args": { "force": false },
+      "id": "space-estudos-para-concursos-exam-search-daily",
+      "schedule": "daily 07:47 America/Sao_Paulo (silent; searches open/announced concursos and nearby prefeituras, skips if searched in the last 20h)"
+    }
+  ],
+  "name": "Estudos para Concursos",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "estudos-para-concursos"
+}

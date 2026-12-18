@@ -1,0 +1,46 @@
+{
+  "center": "Emprego do Hífen",
+  "branches": [
+    {
+      "title": "Critério geral",
+      "points": [
+        "Depende de como a palavra foi formada",
+        "Compostas: algumas perderam, outras mantêm hífen",
+        "Prefixação: comparar letras do prefixo e seguinte"
+      ]
+    },
+    {
+      "title": "Compostas sem hífen",
+      "points": [
+        "Perderam a noção de composição",
+        "paraquedas, paraquedistas e paraquedismos: sem hífen",
+        "mandachuva, passatempo, girassol e vaivém",
+        "pontapé e aguardente também juntos"
+      ]
+    },
+    {
+      "title": "Hífen permanece",
+      "points": [
+        "Para prova, formas com hífen são corretas",
+        "para-lamas, para-choque e para-raios",
+        "Também sul-americano e norte-americano"
+      ]
+    },
+    {
+      "title": "Prefixação: letras diferentes",
+      "points": [
+        "Final do prefixo diferente da inicial seguinte",
+        "Diferentes se atraem: não há hífen",
+        "auto + escola = autoescola"
+      ]
+    },
+    {
+      "title": "Prefixação: letras iguais",
+      "points": [
+        "Final do prefixo igual à inicial seguinte",
+        "Iguais se repelem: há hífen",
+        "contra + ataque = contra-ataque"
+      ]
+    }
+  ]
+}

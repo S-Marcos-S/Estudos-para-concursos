@@ -1,0 +1,72 @@
+{
+  "center": "Revoluções do Século XVIII",
+  "branches": [
+    {
+      "title": "Independência dos EUA",
+      "points": [
+        "Inglaterra cobra impostos após Guerra dos Sete Anos",
+        "Self government colonial alimenta insatisfação separatista",
+        "Festa do Chá destrói carga da Companhia das Índias Orientais",
+        "Leis Intoleráveis: fechamento e ocupação militar de Boston",
+        "2º Congresso declara independência (1776); Tratado de Paris reconhece"
+      ]
+    },
+    {
+      "title": "França em crise",
+      "points": [
+        "França agrária, servidão, manufaturas e burguesia",
+        "Absolutismo de Luís XVI e Maria Antonieta",
+        "Nobreza parasita e guerras agravam crise econômica",
+        "Sans-culottes: barrete frígio vermelho simboliza revolução"
+      ]
+    },
+    {
+      "title": "Início da Revolução",
+      "points": [
+        "Nobreza recusa pagar impostos",
+        "Estados Gerais votariam aumento sobre terceiro estado",
+        "Terceiro estado funda Assembleia Constituinte",
+        "Tomada da Bastilha simboliza fim do absolutismo",
+        "Declaração iluminista: igualdade jurídica (não gênero), resistência à tirania"
+      ]
+    },
+    {
+      "title": "Convenção Nacional (1792-1794)",
+      "points": [
+        "Após monarquia constitucional, cai Luís XVI",
+        "Eleita por sufrágio universal masculino",
+        "Girondinos: alta burguesia, à direita",
+        "Jacobinos: baixa burguesia, à esquerda",
+        "Fase girondina executa Luís XVI"
+      ]
+    },
+    {
+      "title": "Fase Jacobina (1793-1794)",
+      "points": [
+        "Radicalização e nova Constituição",
+        "Voto universal masculino, antes censitário",
+        "Reforma agrária, preços congelados, educação pública",
+        "Novo calendário; comitês de segurança nacional e salvação pública"
+      ]
+    },
+    {
+      "title": "Terror e Termidor",
+      "points": [
+        "Robespierre guilhotina clero refratário e nobreza",
+        "Depois, guilhotina girondinos e jacobinos",
+        "Reação termidoriana mata Robespierre",
+        "Poder devolvido à alta burguesia"
+      ]
+    },
+    {
+      "title": "Diretório e Napoleão",
+      "points": [
+        "Diretório (1795-1799): governo da alta burguesia",
+        "Terceira Constituição restaura voto censitário",
+        "Inflação, ataques externos, golpes de nobreza/jacobinos",
+        "18 de Brumário: Napoleão assume o poder",
+        "Apoiado pela alta burguesia: estabilizar, garantir conquistas"
+      ]
+    }
+  ]
+}

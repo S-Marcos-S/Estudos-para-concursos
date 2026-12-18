@@ -1,0 +1,97 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796507713658,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796507713658,
+      "tag": "0002_study_tables_and_exam_selection",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796637484762,
+      "tag": "0003_add_anki_flashcards_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796639017202,
+      "tag": "0004_add_flashcard_lessons_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796640275140,
+      "tag": "0005_add_fc_gen_job_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796645238338,
+      "tag": "0006_add_lesson_mindmaps_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797251022081,
+      "tag": "0007_add_phrase_questions_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1797255506174,
+      "tag": "0008_lesson_questions_quality_and_background_jobs",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1797270078948,
+      "tag": "0009_ui_state_and_lesson_answers",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1797332078173,
+      "tag": "0010_simulado_background_generation_and_used_questions_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1797341409101,
+      "tag": "0011_available_exams_and_search_job",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1797343283353,
+      "tag": "0012_add_registration_url_to_available_exams",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1797589951198,
+      "tag": "0013_add_voice_lessons_table",
+      "breakpoints": true
+    }
+  ]
+}

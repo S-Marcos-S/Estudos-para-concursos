@@ -1,0 +1,61 @@
+{
+  "center": "Teoria Sociológica",
+  "branches": [
+    {
+      "title": "Origem da Sociologia",
+      "points": [
+        "Estuda relações sociais entre indivíduos",
+        "Ciência empírica",
+        "Surgiu na primeira metade do século XIX",
+        "Contexto das Revoluções Francesa e Industrial"
+      ]
+    },
+    {
+      "title": "Comte e Positivismo",
+      "points": [
+        "Criador da sociologia como área de estudo",
+        "Sociedade acima das individualidades; evitar revoluções",
+        "Clareza, objetividade e cientista imparcial",
+        "Crítica à metafísica; privilégio do conhecimento científico",
+        "Estágios: teológico, metafísico e positivo"
+      ]
+    },
+    {
+      "title": "Clássicos e Durkheim",
+      "points": [
+        "Clássicos: Durkheim, Marx e Weber",
+        "Consolidou a ciência; primeiro cargo de sociólogo",
+        "Sociedade como organismo vivo, cada ser com função",
+        "Fatos sociais externos; coerção social; suicídio",
+        "Solidariedade mecânica tradicional, orgânica complexa"
+      ]
+    },
+    {
+      "title": "Marx e Marxismo",
+      "points": [
+        "História pautada nas lutas de classes",
+        "Método: materialismo histórico e dialético",
+        "Capitalismo separa produtor dos meios de produção",
+        "Capitalismo aliena o trabalhador",
+        "Revolução do proletariado gera governo comunista"
+      ]
+    },
+    {
+      "title": "Max Weber",
+      "points": [
+        "Inaugurou a sociologia contemporânea",
+        "Objeto de estudo: ações sociais",
+        "Dominação legítima: força, tradição e carisma"
+      ]
+    },
+    {
+      "title": "Bourdieu e Bauman",
+      "points": [
+        "Bourdieu: principal termo é hábito",
+        "Poder simbólico na forma de sentir o mundo",
+        "Capitais: social, cultural e econômico",
+        "Bauman, marxista moderno: modernidade líquida"
+      ]
+    }
+  ]
+}

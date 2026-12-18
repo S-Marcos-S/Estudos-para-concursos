@@ -1,0 +1,41 @@
+{
+  "center": "Instrumentos e Setor Censitário",
+  "branches": [
+    {
+      "title": "Setor censitário",
+      "points": [
+        "Menor área geográfica definida pelo IBGE",
+        "Unidade territorial de coleta",
+        "Área de trabalho do Recenseador",
+        "Prioritariamente rural"
+      ]
+    },
+    {
+      "title": "Regras obrigatórias",
+      "points": [
+        "Nunca coletar fora do seu setor",
+        "Nunca alterar seu perímetro"
+      ]
+    },
+    {
+      "title": "Instrumentos de trabalho",
+      "points": [
+        "Mapa do Setor: descrição dos limites no verso",
+        "Descritivo do Setor",
+        "Mapa Municipal Estatístico (MME), no posto, todos setores municipais",
+        "DMC: tablet, mapa digital, lista prévia de endereços, questionários",
+        "Manual do Recenseador"
+      ]
+    },
+    {
+      "title": "Lista prévia",
+      "points": [
+        "Deve ser atualizada em campo",
+        "Confirmar endereços existentes",
+        "Incluir novos estabelecimentos encontrados",
+        "Excluir endereços não encontrados",
+        "Visitar TODOS os endereços, mesmo fora da lista"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "center": "Conhecimento e Filosofia Helenística",
+  "branches": [
+    {
+      "title": "Teoria do Conhecimento",
+      "points": [
+        "Empírico: adquirido por intermédio da observação",
+        "Científico: conhecimento real, fatos comprovados por experimentação",
+        "Filosófico: interrogação decifra imperceptível aos sentidos",
+        "Teológico: doutrina sagrada, sistema, evidências não verificáveis",
+        "Filosófico: valorativo, racional, sistemático, infalível, exato, não verificável"
+      ]
+    },
+    {
+      "title": "Filosofia Helenística",
+      "points": [
+        "Oposta à clássica platônica e aristotélica",
+        "Marco final: fim da República Romana",
+        "Estoicismo: corrente mais influente e duradoura",
+        "Platão: ideias eternas transcendentes originam realidade material",
+        "Contemplação suprassensível guia moral e política"
+      ]
+    },
+    {
+      "title": "Estoicismo",
+      "points": [
+        "Autocontrole e firmeza contra emoções destrutivas",
+        "Logos: razão universal, princípio ativo da matéria",
+        "Ética determinista: adequar vontade ao mundo",
+        "Feliz mesmo doente, exilado ou na desgraça",
+        "Conhecido principalmente por seus opositores"
+      ]
+    },
+    {
+      "title": "Epicurismo",
+      "points": [
+        "Epicuro de Samos; filosofia grega propagada em Roma",
+        "Felicidade atingível; bem ligado ao prazer",
+        "Atomismo e mecânica do universo",
+        "Indiferença dos deuses; distanciamento do divino",
+        "Noção fixa acerca dos sentidos"
+      ]
+    },
+    {
+      "title": "Cinismo",
+      "points": [
+        "Fundado por Antístenes, discípulo de Sócrates",
+        "Representantes: Crates de Tebas e Demetrius",
+        "Viver na virtude, conforme a natureza",
+        "Objetivos: eudaimonia, lucidez e liberdade",
+        "Defeitos: vaidade, arrogância, ignorância, insensatez"
+      ]
+    },
+    {
+      "title": "Ceticismo",
+      "points": [
+        "Primeira forma: pirronismo",
+        "Influência das filosofias orientais",
+        "Sexto Empírico registrou maioria dos dados",
+        "Representantes: Pirro e Carnéades",
+        "Filósofo indiferente, insensível e sereno"
+      ]
+    },
+    {
+      "title": "Outras Correntes",
+      "points": [
+        "Platonismo: Xenócrates, Arcesilaus e Plutarco",
+        "Escola Peripatética fundada por Aristóteles",
+        "Neopitagorismo: Alexandria, números essenciais",
+        "Neopitagorismo reúne Pitágoras, Platão, Aristóteles",
+        "Ecletismo concilia diferentes doutrinas filosóficas"
+      ]
+    }
+  ]
+}

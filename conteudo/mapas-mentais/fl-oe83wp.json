@@ -1,0 +1,46 @@
+{
+  "center": "Trigonometria: razões e leis",
+  "branches": [
+    {
+      "title": "Seno",
+      "points": [
+        "Sen = cateto oposto / hipotenusa",
+        "Para um ângulo agudo",
+        "Denominador: hipotenusa"
+      ]
+    },
+    {
+      "title": "Cosseno",
+      "points": [
+        "Cos = cateto adjacente / hipotenusa",
+        "Numerador: cateto adjacente",
+        "Denominador: hipotenusa"
+      ]
+    },
+    {
+      "title": "Tangente",
+      "points": [
+        "Tan = cateto oposto / cateto adjacente",
+        "Relaciona oposto diretamente ao adjacente",
+        "Denominador: cateto adjacente"
+      ]
+    },
+    {
+      "title": "Lei dos Senos",
+      "points": [
+        "sinA/a = sinB/b = sinC/c",
+        "Cada seno dividido pelo lado correspondente",
+        "As três razões são iguais"
+      ]
+    },
+    {
+      "title": "Lei dos Cossenos",
+      "points": [
+        "a² = b² + c² − 2bc cosA",
+        "Também chamada Teorema de Carnot",
+        "Destaque: termo −2bc cosA",
+        "Relaciona lados e ângulo A"
+      ]
+    }
+  ]
+}

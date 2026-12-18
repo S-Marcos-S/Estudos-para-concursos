@@ -1,0 +1,74 @@
+{
+  "center": "Ácidos: conceito e nomenclatura",
+  "branches": [
+    {
+      "title": "Conceito de Arrhenius",
+      "points": [
+        "Substâncias moleculares polares liberam H+ em água",
+        "H+ é o único cátion liberado na ionização",
+        "Exemplo de ionização: HCl → H+ + Cl-",
+        "Bases e sais sofrem dissociação iônica, ex.: NaCl"
+      ]
+    },
+    {
+      "title": "Classificação dos ácidos",
+      "points": [
+        "Hidrácidos não têm O; oxiácidos têm O",
+        "Ácido forma-se de ametal; H +1, O −2",
+        "Monoácido 1 H+, diácido 2, triácido 3, poliácido 4",
+        "Só o H ligado a O é ionizável",
+        "H3PO2 mono, H3PO3 di, H3PO4 triácido"
+      ]
+    },
+    {
+      "title": "Força dos ácidos",
+      "points": [
+        "Quanto maior o alfa, mais forte o ácido",
+        "Fortes: HCl, HBr, HI; HF médio, demais fracos",
+        "Oxiácidos: Δ = O − H ionizáveis",
+        "Δ 0 fraco, 1 moderado, 2 forte, 3 muito forte",
+        "Eletronegatividade: inversa nos hidrácidos, direta nos oxiácidos"
+      ]
+    },
+    {
+      "title": "Nomenclatura geral",
+      "points": [
+        "Veja família, NOX do ametal e faça troca-troca",
+        "Reaja com água para formar o ácido",
+        "Hidrácidos: sufixo -ídrico; ânion -eto",
+        "HCl clorídrico (cloreto); H2S sulfídrico (sulfeto)",
+        "Ânions: -ico vira -ato; -oso vira -ito"
+      ]
+    },
+    {
+      "title": "Nomenclatura por família",
+      "points": [
+        "6A: NOX +4 -oso, +6 -ico; H2SO4 sulfúrico",
+        "7A: +1 hipo-oso, +3 -oso, +5 -ico, +7 per-ico",
+        "5A: N +5 -ico, +3 -oso; P/As seguem NOX",
+        "Meta 1 H2O, piro 2, orto 3; orto opcional",
+        "Em H2CO3, pense H2(CO3)1, sem troca-troca"
+      ]
+    },
+    {
+      "title": "Propriedades e indicadores",
+      "points": [
+        "Gosto azedo, pH menor que 7",
+        "Conduzem eletricidade; mais íons, maior condutividade",
+        "São oxidantes e neutralizam bases e óxidos básicos",
+        "Fenolftaleína incolor em meio ácido",
+        "Papel de tornassol fica vermelho em ácido"
+      ]
+    },
+    {
+      "title": "Volatilidade e segurança",
+      "points": [
+        "Hidrácidos voláteis, exceto HF, HNO3 e HNO2",
+        "Fixos: oxiácidos são não voláteis",
+        "Adicione o ácido na água, nunca o contrário",
+        "Ionização de ácido forte é extremamente exotérmica",
+        "Água no H2SO4 ferve e espirra; ácido muriático é HCl"
+      ]
+    }
+  ]
+}

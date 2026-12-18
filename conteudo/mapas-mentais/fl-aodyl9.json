@@ -1,0 +1,75 @@
+{
+  "center": "Ditadura Militar e Nova República",
+  "branches": [
+    {
+      "title": "Endurecimento do Regime",
+      "points": [
+        "PAEG: menos gastos, achatamento salarial, flexibilização da CLT, empréstimos FMI",
+        "AI-1 (1964): Executivo fortalecido, cassação de mandatos, eleição presidencial indireta",
+        "AI-2 (1965): eleições indiretas para governadores e prefeitos",
+        "Bipartidarismo: ARENA situação; MDB oposição sob risco de cassação",
+        "Castelo/Costa: deputados/senadores diretos; Legislativo aberto simulava democracia"
+      ]
+    },
+    {
+      "title": "Protestos e AI-5",
+      "points": [
+        "1968: greves em Osasco e protestos da UNE",
+        "Marcha dos Cem Mil após morte de Edson Luiz",
+        "1968: discurso de Márcio Moreira Alves",
+        "AI-5: Congresso fechado indeterminadamente; habeas corpus suspenso para crimes políticos",
+        "AI-5: tribunais militares, censura prévia e reuniões proibidas"
+      ]
+    },
+    {
+      "title": "Médici: Milagre e Repressão",
+      "points": [
+        "Incentivos fiscais à indústria, expansão da soja, ufanismo",
+        "Itaipu, Transamazônica e apartamentos financiados pelo BNH",
+        "Prisões, interrogatórios, tortura DOI-CODI e exílios de artistas/intelectuais",
+        "Combate à Guerrilha do Araguaia, do PC do B",
+        "Guerrilhas urbanas: assaltos a bancos e sequestros combatidos"
+      ]
+    },
+    {
+      "title": "Geisel (1974-79) e Distensão",
+      "points": [
+        "Milagre insustentável e dívida externa muito maior",
+        "Crise do petróleo (Yom Kippur), PIB negativo, inflação",
+        "Abertura política lenta, gradual e segura",
+        "Lei Falcão: proibiu fala eleitoral para enfraquecer oposição",
+        "Pacote Abril: senadores biônicos (1/3 indireto), mandato seis anos"
+      ]
+    },
+    {
+      "title": "Figueiredo e Abertura",
+      "points": [
+        "Figueiredo (1979-85) continuou abertura; dívida, hiperinflação, desemprego",
+        "Lei da Anistia: agentes da ditadura e presos políticos anistiados",
+        "Reforma partidária restaurou o pluripartidarismo",
+        "Diretas Já (1984): movimento por voto direto presidencial",
+        "Oposição venceu maioria estados 1982; indireta: Tancredo presidente, Sarney vice"
+      ]
+    },
+    {
+      "title": "Sarney e Crise",
+      "points": [
+        "Sarney, da ARENA, assumiu após morte de Tancredo",
+        "Plano Cruzado: nova moeda, preços congelados, fiscais do Sarney",
+        "Após 1985, greves cresceram e inflação ficou descontrolada",
+        "Economia ruim desde as greves do ABC",
+        "Trabalhadores mais organizados após fim da ditadura"
+      ]
+    },
+    {
+      "title": "Collor ao Plano Real",
+      "points": [
+        "Neoliberalismo: Collor inicia; apogeu com Itamar e FHC",
+        "Plano Brasil Novo (1990): bloqueou poupança, tabelou preços, impopular",
+        "Impeachment: acusado desviar verba campanha; Caras Pintadas pressionaram",
+        "Plano Real (1994, Itamar Franco) controlou a inflação",
+        "Real atrelado dólar (R$1=US$1); privatizações, corte gastos"
+      ]
+    }
+  ]
+}

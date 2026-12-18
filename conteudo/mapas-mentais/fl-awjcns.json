@@ -1,0 +1,51 @@
+{
+  "center": "Repertório de Redação Preciso",
+  "branches": [
+    {
+      "title": "Precisão Essencial",
+      "points": [
+        "Nome, fonte e dado corretos",
+        "Temas: internet, letramento, presídios, resíduos"
+      ]
+    },
+    {
+      "title": "Internet",
+      "points": [
+        "IBGE, publicado pelo G1",
+        "2019: quase 40 milhões sem internet"
+      ]
+    },
+    {
+      "title": "Letramento Científico",
+      "points": [
+        "Instituto Brasileiro de Letramento Científico",
+        "Apenas 6% da população é eficiente",
+        "Analisar, interpretar e compreender dados"
+      ]
+    },
+    {
+      "title": "Presídios Brasileiros",
+      "points": [
+        "Série Violência Encarcerada, do O Globo",
+        "Mostra superlotação carcerária",
+        "Mostra péssimas condições prisionais"
+      ]
+    },
+    {
+      "title": "APACs",
+      "points": [
+        "Associação de Proteção e Assistência aos Condenados",
+        "Presos realizam trabalhos",
+        "Presos aprendem agricultura",
+        "Ideia central: dignidade aos condenados"
+      ]
+    },
+    {
+      "title": "Resíduos no Brasil",
+      "points": [
+        "40% dos resíduos vão para lixões",
+        "Percentual direto: citar com precisão"
+      ]
+    }
+  ]
+}

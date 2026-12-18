@@ -1,0 +1,43 @@
+{
+  "center": "Isomeria e seus tipos",
+  "branches": [
+    {
+      "title": "Definição e divisão",
+      "points": [
+        "Isômeros: FM iguais, FE diferentes",
+        "Separar constitucional de estereoisomeria"
+      ]
+    },
+    {
+      "title": "Constitucional ou plana",
+      "points": [
+        "Tipos: esqueletal, funcional e posicional",
+        "Compensação = metameria, caso particular da posicional",
+        "Dinâmica = tautomeria, caso particular da funcional"
+      ]
+    },
+    {
+      "title": "Estereoisomeria espacial",
+      "points": [
+        "Cis-trans e E-Z = geométrica",
+        "Diferem na posição frente a plano imaginário"
+      ]
+    },
+    {
+      "title": "Isomeria óptica",
+      "points": [
+        "Estereoisomeria com carbono assimétrico/quiral",
+        "Enantiômeros/antípodas: especulares não sobreponíveis",
+        "Diastereoisômeros: imagens não especulares"
+      ]
+    },
+    {
+      "title": "Racêmica e meso",
+      "points": [
+        "Racêmica: enantiômeros equimolares, compensação externa",
+        "Meso: inativo por compensação interna",
+        "Ambos opticamente inativos"
+      ]
+    }
+  ]
+}

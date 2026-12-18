@@ -1,0 +1,70 @@
+{
+  "center": "Termoquímica: Variação de Entalpia",
+  "branches": [
+    {
+      "title": "Sinal do ΔH",
+      "points": [
+        "Estuda energia das reações via ΔH",
+        "Exotérmica: ΔH < 0, H final menor, aquece ambiente",
+        "Endotérmica: ΔH > 0, H final maior, resfria ambiente"
+      ]
+    },
+    {
+      "title": "Entalpia e Estado Padrão",
+      "points": [
+        "H = cinética + potencial; T ligada à cinética",
+        "Exotérmica espontânea: potencial ↓, cinética/T ↑ sem troca",
+        "Estado físico/alotrópico altera H: gás→sólido mais exotérmico que gás→gás",
+        "Estado padrão: 25 °C e 1 bar"
+      ]
+    },
+    {
+      "title": "Entalpia de Formação",
+      "points": [
+        "1 mol de composto a partir de simples (padrão)",
+        "Nem sempre exotérmica: quebra e forma ligações",
+        "ΔH = Hfinal − Hinicial = Σprodutos − Σreagentes",
+        "Simples mais estáveis: ΔH = 0",
+        "Ex.: H₂, N₂, O₂, C(grafite), S(rômbico), P branco"
+      ]
+    },
+    {
+      "title": "Born-Haber e Estabilidade",
+      "points": [
+        "Forma sólido iônico de substâncias simples estáveis",
+        "Condições: 25 °C e 1 atm",
+        "KCl (K sólido, Cl gasoso): ΔH = −437 kJ",
+        "Menor ΔH = mais estável, menos reativo"
+      ]
+    },
+    {
+      "title": "Energia de Ligação",
+      "points": [
+        "ΔH = Σrompimento + Σformação (HRAFA)",
+        "Formar: exotérmico/negativo; maior liberação, mais estável (NaCl)",
+        "Não confundir com produtos − reagentes",
+        "C=C → C−C: energia(C=C) − energia(C−C)",
+        "Maior valor: mais estável, exige mais para romper"
+      ]
+    },
+    {
+      "title": "Lei de Hess",
+      "points": [
+        "Montar equações com reagentes e produtos",
+        "Inverter equação → inverter sinal do ΔH",
+        "Só importam início e fim do processo",
+        "Glicose → CO₂ + H₂O: ΔH igual via ácido lático"
+      ]
+    },
+    {
+      "title": "Combustão e Dissolução",
+      "points": [
+        "Sempre exotérmica",
+        "C+H+O₂ → CO₂+H₂O; só C→CO₂, só H→H₂O",
+        "Poder calorífico: kJ/g, nunca por mol (massa molar)",
+        "Depende do estado: metano sólido absorve mais, libera menos",
+        "Sais dissociados em água: endotérmica, só íon-dipolo, sem ligações novas"
+      ]
+    }
+  ]
+}

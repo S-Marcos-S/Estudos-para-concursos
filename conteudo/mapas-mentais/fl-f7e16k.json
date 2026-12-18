@@ -1,0 +1,60 @@
+{
+  "center": "Gráficos e Estatística",
+  "branches": [
+    {
+      "title": "Função e elementos",
+      "points": [
+        "Representação visual de dados e valores numéricos",
+        "Demonstram padrões, tendências e comparações",
+        "Permitem análises qualitativas e quantitativas",
+        "Elementos: título, fonte, dados e legenda"
+      ]
+    },
+    {
+      "title": "Tipos de gráficos",
+      "points": [
+        "Linhas/segmento: evolução ou diminuição do fenômeno",
+        "Colunas/barras: horizontais ou verticais",
+        "Pizza/setores: conceito central é proporcionalidade",
+        "Área: linhas e pontos, área preenchida"
+      ]
+    },
+    {
+      "title": "Histogramas",
+      "points": [
+        "Indicam a distribuição dos dados",
+        "Sem espaços entre barras, diferem das colunas"
+      ]
+    },
+    {
+      "title": "Forma da distribuição",
+      "points": [
+        "Simétrico: frequência cai nas bordas; média = mediana",
+        "Platô: frequências próximas ao centro semelhantes",
+        "Retângulos isolados: lacunas por anormalidades ou erros",
+        "Bimodal/dois picos: duas modas diferentes",
+        "Outras formas: assimétrico e despenhadeiro"
+      ]
+    },
+    {
+      "title": "Tendência central",
+      "points": [
+        "Média aritmética: M=(x1+...+xn)/n",
+        "Média ponderada: Σ(peso×valor) ÷ soma dos pesos",
+        "Exemplo: notas 80,50,40,90; pesos 3,2,3,2 → 64",
+        "Mediana: centro dos ordenados; se par, média dos centrais",
+        "Valores muito baixos/altos reduzem/aumentam a média"
+      ]
+    },
+    {
+      "title": "Inferência e dispersão",
+      "points": [
+        "Inferência: afirmações sobre população baseadas em amostra",
+        "Mede o grau de variabilidade dos dados",
+        "Amplitude: A = maior − menor",
+        "Variância: V=Σ(x−M)²/(n−1); menor, mais perto da média",
+        "Desvio padrão: DP=√V (≥0); CV=100·DP/M"
+      ]
+    }
+  ]
+}

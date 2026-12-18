@@ -1,0 +1,72 @@
+{
+  "center": "Era Vargas",
+  "branches": [
+    {
+      "title": "Governo Provisório",
+      "points": [
+        "Fechou as casas legislativas",
+        "Tenentes interventores como governadores estaduais",
+        "Crise 1929: comprou excedentes, regulamentou plantio do café"
+      ]
+    },
+    {
+      "title": "Voto e Constituição",
+      "points": [
+        "Código 1932: voto secreto, universal, Justiça Eleitoral",
+        "Mulheres votam primeira vez; analfabetos ficam excluídos",
+        "Revolução Constitucionalista: paulistas armados por eleições",
+        "1934 promulgada: governo constitucional, três poderes, federalismo reduzido",
+        "Vargas eleito; leis trabalhistas, sindicatos controlados"
+      ]
+    },
+    {
+      "title": "Polarização Ideológica",
+      "points": [
+        "Intensa polarização mundial em meados de 1934",
+        "AIB: ultranacionalista, inspiração fascista, Plínio Salgado",
+        "Saudação integralista era 'Anaue'",
+        "ANL antifascista, não oficialmente comunista, mas infiltrada"
+      ]
+    },
+    {
+      "title": "Intentona e Cohen",
+      "points": [
+        "Intentona 1935 após ANL ilegal: levante comunista-militar",
+        "Estado de sítio suspende Constituição de 1934",
+        "Censura, tortura e exílios após levante",
+        "Plano Cohen 1937: levante comunista forjado pelos integralistas",
+        "Eleições suspensas; começa ditadura Estado Novo"
+      ]
+    },
+    {
+      "title": "Estado Novo",
+      "points": [
+        "Constituição 1937 'Polaca' outorgada, rígida, mandato seis anos",
+        "Poder concentrado no Executivo e RJ; federalismo reduzido",
+        "Partidos todos fechados, revoltando inclusive integralistas",
+        "Corporativismo estatal fascista guiava imprensa, indústria, educação; aplicação incompleta",
+        "DIP fazia propaganda e censura oficial"
+      ]
+    },
+    {
+      "title": "Trabalho e Indústria",
+      "points": [
+        "CLT de Vargas: salário mínimo, jornada oito horas",
+        "Só urbanos sindicalizados; sindicatos controlados, greves proibidas",
+        "Estatais de base: CSN e Vale do Rio Doce",
+        "Petrobras não é desse período",
+        "Possibilitaram desenvolvimento futuro de JK e da ditadura"
+      ]
+    },
+    {
+      "title": "Guerra e Crise",
+      "points": [
+        "1942: Brasil com Aliados contra nazismo",
+        "Ditadura lutando com democracias contra autoritarismo",
+        "Liberais exigiram renúncia de Vargas",
+        "Queremismo urbano: democratização com Vargas candidato pela CLT",
+        "Novos partidos reabertos e anistia concedida"
+      ]
+    }
+  ]
+}

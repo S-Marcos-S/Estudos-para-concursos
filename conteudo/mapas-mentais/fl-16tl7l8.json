@@ -1,0 +1,70 @@
+{
+  "center": "Equilíbrio Químico e Iônico",
+  "branches": [
+    {
+      "title": "Equilíbrio químico",
+      "points": [
+        "Maioria das reações é reversível",
+        "Lados chamados 1º e 2º membros",
+        "Velocidades direta e inversa se igualam",
+        "Sem ação externa, permanece em equilíbrio"
+      ]
+    },
+    {
+      "title": "Constante e grau",
+      "points": [
+        "Porcentagem em mols de substância até equilíbrio",
+        "Kc = [C]^c[D]^d / ([A]^a[B]^b), concentração molar",
+        "Coeficientes são expoentes; sólido não entra",
+        "Kp aplica-se às substâncias gasosas",
+        "Só temperatura altera a constante"
+      ]
+    },
+    {
+      "title": "Fatores e pressão",
+      "points": [
+        "Concentração ↑: contra produção; ↓: a favor dela",
+        "Pressão ↑: menor volume gasoso; ↓: expansão",
+        "Temperatura ↑ desloca no sentido endotérmico",
+        "pV = nRT: n é mol dos gases, T em Kelvin",
+        "Sólido e catalisador não deslocam equilíbrio"
+      ]
+    },
+    {
+      "title": "Equilíbrio iônico",
+      "points": [
+        "Soluções aquosas de ácidos fracos e bases",
+        "Partículas iônicas e moléculas não ionizadas",
+        "Ácidos: Ka = [H+][A-] / [HA]",
+        "Bases: Kb = [B+][OH-] / [BOH]"
+      ]
+    },
+    {
+      "title": "Grau de ionização",
+      "points": [
+        "α: porcentagem do ácido ionizado na solução",
+        "α = moléculas ionizadas / moléculas iniciais",
+        "Lei de Ostwald: diluição aumenta α",
+        "Ka e α diretamente proporcionais"
+      ]
+    },
+    {
+      "title": "Água, pH e hidrólise",
+      "points": [
+        "Água autoioniza-se; eletrólito fraco, destilada neutra",
+        "pH é o potencial hidrogeniônico",
+        "Menor pH, maior acidez; maior, maior basicidade",
+        "Decomposição ou alteração de substância pela água"
+      ]
+    },
+    {
+      "title": "Solubilidade, Kps, tampão",
+      "points": [
+        "Temperatura ↑ aumenta solubilidade das substâncias",
+        "Kps: produto das concentrações dos íons presentes",
+        "Suporta grandes variações de pH com ácido/base",
+        "Pode ser ácido ou básico"
+      ]
+    }
+  ]
+}

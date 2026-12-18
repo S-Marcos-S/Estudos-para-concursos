@@ -1,0 +1,75 @@
+{
+  "center": "Trabalho, Potência e Energia",
+  "branches": [
+    {
+      "title": "Trabalho, potência, rendimento",
+      "points": [
+        "W escalar: energia transferida pela força",
+        "W = F·d·cosθ; paralelos, W = F·d",
+        "Unidade SI do trabalho: joule (J)",
+        "Potência = Δenergia/Δtempo, em watts (J/s)",
+        "Rendimento = Pútil/Ptotal; Pútil = Ptotal−Pdissipada"
+      ]
+    },
+    {
+      "title": "Energia cinética e potencial",
+      "points": [
+        "Ec = mv²/2",
+        "Ec×massa: 1º grau; Ec×velocidade: 2º grau",
+        "Trabalho resultante = variação da Ec",
+        "Ep depende da posição: maior altura, maior Ep",
+        "Mola: Ep = kx²/2, igualável a mv²/2"
+      ]
+    },
+    {
+      "title": "Forças conservativas, conservação",
+      "points": [
+        "Conservativa: trabalho independe da trajetória",
+        "Exemplos: peso, elástica e elétrica",
+        "Dissipativa: trabalho depende da trajetória",
+        "Emecânica = Ec + Ep, sistema fechado",
+        "Conserva se trabalho dissipativo é nulo; Ec↔Ep"
+      ]
+    },
+    {
+      "title": "Quantidade movimento e impulso",
+      "points": [
+        "Q = m·v, grandeza vetorial",
+        "Q conserva com forças externas nulas/desprezíveis",
+        "I = F·Δt, também vetorial",
+        "Teorema do impulso: I resultante = ΔQ",
+        "F·Δt = m(vf − vi)"
+      ]
+    },
+    {
+      "title": "Rebote e tempo contato",
+      "points": [
+        "Volta: +2 m/s → −2 m/s; há ΔQ",
+        "Retornar exige força maior que apenas parar",
+        "Bala borracha retorna; revólver atravessa, desacelera pouco",
+        "Mesmo impulso: menor Δt, maior força",
+        "Almofada aumenta Δt; chão, força enorme"
+      ]
+    },
+    {
+      "title": "Colisões elásticas e inelásticas",
+      "points": [
+        "Elástica: conserva Q e Ec (sinuca)",
+        "Inelástica: conserva Q, dissipa parte da Ec",
+        "Ec dissipada na deformação; antes > depois",
+        "Completamente inelástica: perda máxima de Ec",
+        "Completamente inelástica: corpos permanecem juntos"
+      ]
+    },
+    {
+      "title": "Aplicações",
+      "points": [
+        "0–100 km/h: ΔEc igual; B (12,9s) mais potente",
+        "Máxima 163 vs 165 km/h não decide",
+        "Mola: 4× velocidade exige 4× deformação",
+        "Mesma altura sem atrito: mesma velocidade final",
+        "Água 3600 kg/h a 30 m: P via ΔEpg"
+      ]
+    }
+  ]
+}

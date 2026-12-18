@@ -1,0 +1,51 @@
+{
+  "center": "Escolas Helênicas e Ataraxia",
+  "branches": [
+    {
+      "title": "Objetivo comum",
+      "points": [
+        "Helenistas tiraram o logus do pedestal",
+        "Logus usado para alcançar a ataraxia",
+        "Ataraxia: ausência de sofrimento, paz interior",
+        "Quatro escolas em busca dessa paz"
+      ]
+    },
+    {
+      "title": "Ceticismo",
+      "points": [
+        "Pirro: principal autor",
+        "Ataraxia vem da dúvida",
+        "Epoché: suspensão do juízo",
+        "Indiferentes, sem buscar a verdade",
+        "Sem respostas: religião, filosofia, ciência"
+      ]
+    },
+    {
+      "title": "Cinismo",
+      "points": [
+        "Diógenes, o cão: exemplo",
+        "Ataraxia pelo desapego",
+        "Bens, relações afetivas e intelectualidade"
+      ]
+    },
+    {
+      "title": "Estoicismo",
+      "points": [
+        "Zenão de Cítio, na Grécia",
+        "Sêneca e Epicteto, em Roma",
+        "Ataraxia pela entrega e aceitação",
+        "Aceitar o logus universal, mais sábio",
+        "Não controlar oscilações importantes do universo"
+      ]
+    },
+    {
+      "title": "Epicurismo: tetrafármacon",
+      "points": [
+        "Não temer a morte aleatória e única",
+        "Não temer deuses: moral heteronômica imposta",
+        "Prazer moderado, reflexivo, sem prejuízos",
+        "Suportar o mal passageiro"
+      ]
+    }
+  ]
+}

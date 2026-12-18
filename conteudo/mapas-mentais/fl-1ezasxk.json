@@ -1,0 +1,25 @@
+{
+  "center": "Análise Combinatória",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula de Análise Combinatória, você revisa os fatos centrais do tópico um a um, no fo",
+        "Esses carrinhos podem ser pintados de verde, vermelho, azul e branco. Deve ter pelo menos ",
+        "Quando a combinação deverá ser utilizada? Qual é a fórmula e suas notações alternativas — ",
+        "Quantos números ímpares de 4 algarismos distintos podemos formar com os dígitos 1, 2, 3, 4",
+        "Quantos números pares, de 3 algarismos distintos, maiores do que 700, existem no sistema d"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Esses carrinhos podem ser pintados de verde, vermelho, azul e branco. Deve ter pelo menos ",
+        "Quando a combinação deverá ser utilizada? Qual é a fórmula e suas notações alternativas: Q",
+        "Quantos números ímpares de 4 algarismos distintos podemos formar com os dígitos 1, 2, 3, 4",
+        "Quantos números pares, de 3 algarismos distintos, maiores do que 700, existem no sistema d",
+        "Quantos números naturais, de 3 algarismos, podemos formar com os dígitos 2, 3, 4, 5, 6? E "
+      ]
+    }
+  ]
+}

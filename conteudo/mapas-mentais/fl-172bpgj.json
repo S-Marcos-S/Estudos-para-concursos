@@ -1,0 +1,74 @@
+{
+  "center": "Geologia: estrutura da Terra",
+  "branches": [
+    {
+      "title": "Interior e tempo geológico",
+      "points": [
+        "Sísmica/meteoros: crosta silicato-Al, manto silicato-Mg, núcleo níquel-ferro",
+        "Litosfera/mesosfera duras; astenosfera/núcleo externo moles; núcleo interno duro",
+        "Descontinuidades: transições entre camadas da Terra",
+        "Pré-Cambriano simples; Paleozoico visível; Cenozoico mamíferos/humanos",
+        "Pangeia surge/fragmenta entre Paleozoico-Mesozoico; Gondwana no Mesozoico"
+      ]
+    },
+    {
+      "title": "Deriva continental e tectônica",
+      "points": [
+        "Continentes na teoria antiga; placas/convecção na tectônica",
+        "Evidências: contornos, geologia semelhante, ancestral comum/especiação",
+        "Fósseis e estrias glaciais de morenas comprovam",
+        "Teoria antiga refutada: não explicava causa do movimento",
+        "Continente: porção emersa; placa continental mais espessa que oceânica"
+      ]
+    },
+    {
+      "title": "Movimentos das placas",
+      "points": [
+        "Só convergência/subducção gera fossa oceânica e montanhas",
+        "Dobramentos cenozoicos: Andes, Rocky Mountains, Atlas, Alpes, Himalaia",
+        "Divergência: dorsal atlântica, rifte africano; horst alto, graben baixo",
+        "Falhas: transcorrente tangencial, normal no afastamento",
+        "Orogênese horizontal; epirogênese vertical ±, buscando isostasia"
+      ]
+    },
+    {
+      "title": "Vulcanismo e terremotos",
+      "points": [
+        "Brasil mesozoico: erupções na fragmentação da Gondwana",
+        "Pliniana: explosiva, viscosa, nuvem piroclástica; havaiana: calma",
+        "Placa sobre hotspot fixo: Havaí, Galápagos, Noronha inativo",
+        "Sismos: reflexo andino, reativação de falhas antigas",
+        "Induzidos por hidrelétricas/mineração; calcário; Montes Claros/norte mineiro"
+      ]
+    },
+    {
+      "title": "Rochas e intemperismo",
+      "points": [
+        "Cristalinas intrusivas/plutônicas profundas; granito com cristais visíveis",
+        "Sedimentares por diagênese/litificação: arenito detrítico, calcário químico",
+        "Calor/pressão: arenito→quartzito, granito→gnaisse, calcário→mármore, argilito→ardósia",
+        "Arenito: aquíferos; calcário: cavernas, estalactite-teto, estalagmite-chão",
+        "Químico-úmido degrada; físico-seco desagrega/termo/crioclastia; biológico ácidos/raízes"
+      ]
+    },
+    {
+      "title": "Brasil: estrutura e jazidas",
+      "points": [
+        "64% bacias sedimentares, 32% escudos cristalinos, 4% maciços antigos",
+        "Crátons/escudos/maciços/dobramentos pré-cambrianos estáveis: metálicos; serras erodidas",
+        "Bacias: combustíveis fósseis (petróleo, gás, carvão, folhelho betuminoso)",
+        "Minério é mineral com valor econômico",
+        "Carajás: ferro, Tucuruí, ferrovia, Itaqui, exportação à China"
+      ]
+    },
+    {
+      "title": "Relevo e paisagem brasileira",
+      "points": [
+        "Ross: RADAM, critérios morfoclimáticos/morfoesculturais, depressões",
+        "Azevedo: só altimetria; Ab'Saber: altimetria + morfodinâmica",
+        "Divisor de águas/interflúvio: parte mais alta montanhosa",
+        "Diferença litológica: tipo/estrutura das rochas, ex. falésias"
+      ]
+    }
+  ]
+}

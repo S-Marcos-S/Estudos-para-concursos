@@ -1,0 +1,72 @@
+{
+  "center": "Reações Químicas e Balanceamento",
+  "branches": [
+    {
+      "title": "Conceito e classificação",
+      "points": [
+        "Reagentes geralmente formam novas substâncias; átomos inalterados",
+        "Exotérmica libera calor; endotérmica absorve calor",
+        "Endotérmica: energia dos reagentes menor que produtos",
+        "Quanto à reversibilidade: reversível ou irreversível"
+      ]
+    },
+    {
+      "title": "Tipos de reação",
+      "points": [
+        "Síntese/adição: duas+ substâncias, produto único",
+        "Decomposição: uma substância gera dois+ produtos (fotólise/pirólise/eletrólise)",
+        "Simples troca/deslocamento: simples+composta→simples+composta; normalmente ácido+metal",
+        "Dupla troca/permutação: duas compostas; gás da decomposição de intermediário instável",
+        "Ex.: Fe+CuSO4→Cu+FeSO4; FeS+2HCl→FeCl2+H2S"
+      ]
+    },
+    {
+      "title": "Velocidade e reatividade",
+      "points": [
+        "Influenciam: temperatura, pressão, concentração dos reagentes",
+        "Presença/ausência de catalisador também influencia",
+        "Entre gases, a reação é rápida",
+        "Alcalinos > alcalinos terrosos > outros metais > hidrogênio > metais nobres"
+      ]
+    },
+    {
+      "title": "Balanceamento e Lavoisier",
+      "points": [
+        "Conservação da massa: nada se cria/perde, tudo transforma",
+        "Vinculado à lei; demonstra estabilidade e equilíbrio",
+        "Ajustar coeficientes, nunca alterar os índices",
+        "Ordem: metais, ametais, carbono, hidrogênio, oxigênio",
+        "Exemplo: 4NH3 + 5O2 → 4NO + 6H2O"
+      ]
+    },
+    {
+      "title": "Oxidação e redução",
+      "points": [
+        "Redox: variação do Nox de algum elemento",
+        "Nox ligado à perda/ganho de elétrons",
+        "Oxidação: perde elétrons, Nox aumenta",
+        "Redução: ganha elétrons, Nox diminui"
+      ]
+    },
+    {
+      "title": "Agentes e Nox",
+      "points": [
+        "Agente oxidante: reduz, recebe elétrons, Nox diminui",
+        "Agente redutor: oxida, perde elétrons, Nox aumenta",
+        "Quem sofre oxidação é o redutor",
+        "Nox de substância simples: zero",
+        "Hidrogênio: +1 em compostos; −1 com metal"
+      ]
+    },
+    {
+      "title": "Balanceamento redox",
+      "points": [
+        "1. Determinar Nox de cada elemento",
+        "2. Destacar elementos que mudaram Nox",
+        "3. Determinar variação total ΔNox",
+        "4. ΔNox redutor → coeficiente oxidante, e vice-versa",
+        "5. Demais coeficientes: método das tentativas"
+      ]
+    }
+  ]
+}

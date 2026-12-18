@@ -1,0 +1,25 @@
+{
+  "center": "Aritmética",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula de Aritmética, você revisa os fatos centrais do tópico um a um, no formato perg",
+        "O número 1 é primo — NÃO! O número 1 não é primo, sendo primo a partir do 2 (2, 3, 5, 7, 1",
+        "Qual a fórmula do termo geral na PA — an = a1 + (n-1).r Sendo a1 o primeiro termo da sequê",
+        "Tendo em vista a expressão numérica abaixo, qual será a pesquisa com menor margem de erro ",
+        "Qual a fórmula da escala — Para medidas lineares = Distância Da Maquete / Distância Real P"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "O número 1 é primo: NÃO! O número 1 não é primo, sendo primo a partir do 2 (2, 3, 5, 7, 11",
+        "Qual a fórmula do termo geral na PA: an = a1 + (n-1).r Sendo a1 o primeiro termo da sequên",
+        "Tendo em vista a expressão numérica abaixo, qual será a pesquisa com menor margem de erro:",
+        "Qual a fórmula da escala: Para medidas lineares = Distância Da Maquete / Distância Real Pa",
+        "O que é fração geratriz? Como encontrar para o número 2,13333: É a fração que origina uma "
+      ]
+    }
+  ]
+}

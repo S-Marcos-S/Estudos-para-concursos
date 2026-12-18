@@ -1,0 +1,59 @@
+{
+  "center": "Globalização e integração mundial",
+  "branches": [
+    {
+      "title": "Conceitos do espaço",
+      "points": [
+        "Lugar: subjetivo, subordinado à experienciação",
+        "Região: território físico, pobre ou montanhosa",
+        "Paisagem: tudo visível no espaço geográfico"
+      ]
+    },
+    {
+      "title": "Níveis de integração",
+      "points": [
+        "ZLC: acaba com medidas protecionistas",
+        "UA: ZLC + tarifa externa comum",
+        "MC: UA + livre circulação de pessoas",
+        "UM: MC + moeda única"
+      ]
+    },
+    {
+      "title": "Mercosul e NAFTA",
+      "points": [
+        "Mercosul: UA na teoria, ZLC na prática",
+        "Brasil e Argentina divergem sobre tarifa externa comum",
+        "NAFTA: desindustrializou parte dos EUA",
+        "Produzir no México era mais barato",
+        "Novo NAFTA: parte produzida nos EUA, não México"
+      ]
+    },
+    {
+      "title": "Divisão Internacional do Trabalho",
+      "points": [
+        "Antiga: colônias enviavam matéria-prima às metrópoles",
+        "Antiga: metrópoles enviavam manufaturados às colônias",
+        "Nova: desenvolvidos fornecem crédito e tecnologia",
+        "Nova: emergentes industrializados, com commodities primárias",
+        "Nova: subdesenvolvidos ficam com commodities"
+      ]
+    },
+    {
+      "title": "Concentração empresarial",
+      "points": [
+        "Holding gere outras: Itaúsa e Via Varejo",
+        "Truste funde empresas do mesmo setor: Ambev",
+        "Oligopólio: poucas controlam telefonia no Brasil"
+      ]
+    },
+    {
+      "title": "Crise de 2008",
+      "points": [
+        "Muito crédito oferecido a clientes subprime",
+        "Fechamento de indústrias gerou desemprego",
+        "Pagamentos imobiliários deixaram de ser pagos",
+        "Bancos ficaram sem dinheiro"
+      ]
+    }
+  ]
+}

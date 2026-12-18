@@ -1,0 +1,53 @@
+{
+  "center": "Geometria Plana e Analítica",
+  "branches": [
+    {
+      "title": "Ângulos, Retas, Segmentos",
+      "points": [
+        "Reto 90º, agudo <90º, obtuso >90º; também nulo, raso, côncavo",
+        "Reta: letra minúscula; horizontal, vertical ou inclinada",
+        "Segmento: porção limitada entre dois pontos diferentes",
+        "Concorrentes cruzam-se; paralelas não têm ponto comum",
+        "Perímetro: somatório de todos os lados da figura"
+      ]
+    },
+    {
+      "title": "Triângulos",
+      "points": [
+        "Três segmentos: retângulo 90º; acutângulo, três ângulos <90º",
+        "Isósceles: dois lados/ângulos congruentes, A=b.h/2; escaleno: todos diferentes",
+        "Equilátero: A = √3/4 . L²",
+        "Pitágoras acha terceiro lado; duas alturas coincidem com lados",
+        "Heron: área por semiperímetro e lados, sem altura"
+      ]
+    },
+    {
+      "title": "Quadriláteros",
+      "points": [
+        "Quadrado: quatro lados iguais, quatro ângulos retos",
+        "Retângulo: área A = b.h (base × altura)",
+        "Trapézio: quatro lados, dois paralelos chamados bases",
+        "Trapézio: ângulos internos somam 360º; perímetro soma lados/bases"
+      ]
+    },
+    {
+      "title": "Círculo e Circunferência",
+      "points": [
+        "Circunferência: linha limite; círculo: figura plana limitada por ela",
+        "São figuras diferentes; diâmetro equivale ao dobro do raio",
+        "Perímetro P = 2π.r; área A = π.r²",
+        "π = 3,14; r representa o raio"
+      ]
+    },
+    {
+      "title": "Geometria Analítica",
+      "points": [
+        "Também chamada cartesiana; representa retas e distâncias",
+        "Reta: ax+by+c=0 no plano cartesiano",
+        "Reduzida y=mx+n: m angular, n linear",
+        "Paralelas: coeficientes angulares iguais; concorrentes, diferentes; há perpendiculares",
+        "Distância entre pontos: d=√[(Xb-Xa)²+(Yb-Ya)²]"
+      ]
+    }
+  ]
+}

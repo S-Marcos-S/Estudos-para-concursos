@@ -1,0 +1,37 @@
+{
+  "center": "Eletrostática: conceitos e fórmulas",
+  "branches": [
+    {
+      "title": "Campo elétrico",
+      "points": [
+        "Região do espaço com possibilidade de força elétrica",
+        "Associar à possibilidade de força elétrica",
+        "Diferenciar do potencial elétrico"
+      ]
+    },
+    {
+      "title": "Potencial elétrico",
+      "points": [
+        "Região do espaço com possibilidade de ƐPEL",
+        "Associar à possibilidade de ƐPEL",
+        "Diferenciar do campo elétrico"
+      ]
+    },
+    {
+      "title": "Eletrização por atrito",
+      "points": [
+        "Não ocorre entre corpos de mesmo material",
+        "Guardar essa restrição ao identificá-la"
+      ]
+    },
+    {
+      "title": "Fórmulas para memorizar",
+      "points": [
+        "Fórmula do campo elétrico",
+        "Fórmula do potencial elétrico",
+        "Fórmula da ƐPEL",
+        "Fórmula da lei de Coulomb"
+      ]
+    }
+  ]
+}

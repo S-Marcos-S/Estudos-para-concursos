@@ -1,0 +1,47 @@
+{
+  "center": "Propriedades Coligativas",
+  "branches": [
+    {
+      "title": "Conceito fundamental",
+      "points": [
+        "Dependem só da concentração de partículas dissolvidas",
+        "Concentração afeta pressão de vapor, TE e TF"
+      ]
+    },
+    {
+      "title": "Pressão máxima de vapor",
+      "points": [
+        "Pressão do vapor em equilíbrio com líquido",
+        "Ebulição: pressão de vapor iguala pressão externa"
+      ]
+    },
+    {
+      "title": "Tonoscopia",
+      "points": [
+        "Mede abaixamento da pressão de vapor",
+        "Maior concentração de soluto, menor pressão"
+      ]
+    },
+    {
+      "title": "Ebulioscopia",
+      "points": [
+        "Mede aumento da TE",
+        "Maior concentração de soluto, maior TE"
+      ]
+    },
+    {
+      "title": "Crioscopia",
+      "points": [
+        "Mede abaixamento da TF",
+        "Maior concentração de soluto, menor TF"
+      ]
+    },
+    {
+      "title": "Pressão atmosférica e TE",
+      "points": [
+        "Maior pressão atmosférica, maior TE",
+        "Menor pressão atmosférica, menor TE"
+      ]
+    }
+  ]
+}

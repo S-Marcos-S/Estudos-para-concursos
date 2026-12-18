@@ -1,0 +1,72 @@
+{
+  "center": "Processo de Industrialização",
+  "branches": [
+    {
+      "title": "Fordismo e Toyotismo",
+      "points": [
+        "Fordismo: esteira, especialização, Ford T preto único",
+        "Verticalizado, estoques gigantes, salários maiores, fins de semana",
+        "Toyotismo japonês pós-Segunda Guerra: robôs e qualidade",
+        "Just in Time sem estoque, produção personalizada",
+        "Horizontalizado, com fornecedores terceirizados"
+      ]
+    },
+    {
+      "title": "Base e Concorrência",
+      "points": [
+        "Siderurgia converte ferro em aço",
+        "Metalurgia transforma aço em máquinas para bens de consumo",
+        "Dumping: vender abaixo do custo para quebrar concorrente",
+        "Cartel: mesmo ramo combina preços; exemplo OPEP, petróleo"
+      ]
+    },
+    {
+      "title": "Origens, Vargas e JK",
+      "points": [
+        "Século XIX: não duráveis privados, alimentícia e têxtil",
+        "Sudeste: café, infraestrutura e quadrilátero ferrífero atraem migração",
+        "Vargas anos 1930: CSN e Vale do Rio Doce estatais",
+        "JK anos 1950: duráveis, automóveis e eletrodomésticos internacionais"
+      ]
+    },
+    {
+      "title": "Milagre, Crise, Abertura",
+      "points": [
+        "Zona Franca de Manaus: montadoras, isenção, desenvolver Norte",
+        "Milagre 1968-1973: 10% ao ano com empréstimos do FMI",
+        "Crise do petróleo 1973 encerra Milagre sem verba",
+        "Anos 1980, década perdida: inflação, sucateamento, baixo crescimento",
+        "Plano Real 1994, privatizações, abertura: modernizaram ou quebraram"
+      ]
+    },
+    {
+      "title": "EUA e Rust Belt",
+      "points": [
+        "Rust Belt nordeste abandonado: desemprego e violência",
+        "NAFTA anos 1990: fábricas no México, mão de obra barata",
+        "Trump: novo NAFTA e protecionismo contra China",
+        "Crise EUA reduz importações e empregos no mundo",
+        "Brasil 2009 corta impostos, facilita crédito; crise em 2014"
+      ]
+    },
+    {
+      "title": "Tigres Asiáticos e China",
+      "points": [
+        "Tigres exportam bens de consumo, mão de obra barata",
+        "Taiwan, Tailândia, Malásia, Indonésia, Vietnã, Filipinas",
+        "ZEEs chinesas 1979 abrem iniciativa privada",
+        "China economicamente capitalista, ditadura unipartidária PCCH",
+        "Joint venture exige sócio chinês, sem segredo tecnológico"
+      ]
+    },
+    {
+      "title": "Nova Rota da Seda",
+      "points": [
+        "China investe constantemente no setor primário brasileiro",
+        "Balança positiva: Brasil exporta muito, China dependente",
+        "Risco: desindustrialização por crise e reprimarização",
+        "Sem China, exportações brasileiras seriam menores"
+      ]
+    }
+  ]
+}

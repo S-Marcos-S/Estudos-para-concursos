@@ -1,0 +1,47 @@
+{
+  "center": "Geometria Plana: perímetro e área",
+  "branches": [
+    {
+      "title": "Como resolver",
+      "points": [
+        "Cálculos centrais: perímetro e área",
+        "Identifique a figura primeiro",
+        "Confira o significado de cada letra",
+        "Só então aplique a fórmula"
+      ]
+    },
+    {
+      "title": "Perímetro",
+      "points": [
+        "Soma de todos os lados da figura",
+        "Quadrado: P = 4L",
+        "Retângulo: P = 2(b + h); b base, h altura",
+        "Círculo: P = 2πr; r é o raio"
+      ]
+    },
+    {
+      "title": "Áreas de quadriláteros",
+      "points": [
+        "Quadrado: A = L²; diagonal d = L√2",
+        "Retângulo: A = b·h; b base, h altura",
+        "Trapézio: A = (B + b)h/2; B base maior, b menor, h altura",
+        "Losango: A = D·d/2; D diagonal maior, d menor"
+      ]
+    },
+    {
+      "title": "Triângulos e círculo",
+      "points": [
+        "Triângulo isósceles: A = b·h/2; b base, h altura",
+        "Triângulo equilátero: A = (√3/4)·L²",
+        "Círculo: A = π·r²; π ≈ 3,14, r raio"
+      ]
+    },
+    {
+      "title": "Fórmula de Heron",
+      "points": [
+        "Área: S = √[p(p − a)(p − b)(p − c)]",
+        "p = (a + b + c)/2: metade da soma dos três lados"
+      ]
+    }
+  ]
+}

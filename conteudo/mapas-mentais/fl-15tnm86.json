@@ -1,0 +1,71 @@
+{
+  "center": "Hidrografia: rios, bacias e correntes",
+  "branches": [
+    {
+      "title": "Anatomia de um rio",
+      "points": [
+        "Cabeceira ou nascente: onde o rio nasce",
+        "Alto curso perto da nascente; baixo, da foz",
+        "Afluente deságua no principal na confluência",
+        "Montante: sentido da foz para a nascente",
+        "Jusante: sentido da nascente para a foz"
+      ]
+    },
+    {
+      "title": "Relevo e foz",
+      "points": [
+        "Planalto: muitas quedas d'água, predomínio erosivo",
+        "Planície: topografia suave, deposicional, rica em meandros",
+        "Estuário: uma saída ao mar (Prata, São Francisco)",
+        "Delta: várias saídas para o mar"
+      ]
+    },
+    {
+      "title": "Bacia hidrográfica e regime",
+      "points": [
+        "Relevo delimita; divisores de águas separam",
+        "Clima tropical: verão cheia, inverno vazante (seca)",
+        "Cobertura vegetal serve de proteção",
+        "Rede: rios, córregos e ribeirões drenam",
+        "Fauna e ser humano também compõem"
+      ]
+    },
+    {
+      "title": "Vegetação e vazão",
+      "points": [
+        "Floresta natural favorece infiltração nas cheias",
+        "Floresta artificial ou agricultura: infiltração baixa",
+        "Resultado: vazão aumenta, ocorrem enchentes"
+      ]
+    },
+    {
+      "title": "Bacias brasileiras em destaque",
+      "points": [
+        "Amazonas: maior do mundo, vários países",
+        "Amazonas: maior potencial, pouco usado (distância, Joule, custo)",
+        "Tocantins-Araguaia: maior 100% brasileira; UHE Tucuruí (Grande Carajás)",
+        "São Francisco: segunda maior; Sobradinho, deslocamento populacional",
+        "Paraná: maior potência instalada, principal produção energética"
+      ]
+    },
+    {
+      "title": "Correntes marítimas",
+      "points": [
+        "Macroporções oceânicas: circulação termohalina",
+        "Levam temperatura e salinidade da origem",
+        "Causas: rotação da Terra, diferença térmica",
+        "Petróleo do Atlântico chegou pela corrente do Brasil"
+      ]
+    },
+    {
+      "title": "Europa e aquecimento global",
+      "points": [
+        "Quentes do Atlântico amenizam inverno norte-europeu",
+        "Mantêm navegação perene, evitando congelamento",
+        "Aquecimento aumenta derretimento do oceano Ártico",
+        "Interfere na corrente do Atlântico Norte",
+        "Resultado: invernos europeus mais rigorosos"
+      ]
+    }
+  ]
+}

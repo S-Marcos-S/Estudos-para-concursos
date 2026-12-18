@@ -1,0 +1,64 @@
+{
+  "center": "Teoria da Eletrostática",
+  "branches": [
+    {
+      "title": "Fundamentos das Cargas",
+      "points": [
+        "Estuda cargas elétricas sem movimento",
+        "Ganhar ou perder elétrons eletriza o corpo",
+        "Ceder elétrons → carga positiva",
+        "Próton/elétron: igual intensidade, sinais contrários",
+        "Nêutron não apresenta carga elétrica"
+      ]
+    },
+    {
+      "title": "Propriedades e Materiais",
+      "points": [
+        "Condutores permitem movimento de cargas; isolantes/dielétricos não",
+        "Carga elementar do elétron: 1,6×10⁻¹⁹ C",
+        "Sinais iguais repelem; contrários atraem",
+        "Sistema isolado: soma algébrica das cargas constante",
+        "Terra neutra; pêndulo eletrostático e eletroscópio de folhas"
+      ]
+    },
+    {
+      "title": "Processos de Eletrização",
+      "points": [
+        "Atrito: transferência de elétrons; carga depende da substância",
+        "Contato: carga em excesso é dividida",
+        "Exemplo: −10Q e +4Q → −3Q cada",
+        "Indução: aproximação separa cargas no condutor",
+        "Induzido termina com carga contrária ao indutor"
+      ]
+    },
+    {
+      "title": "Força Elétrica",
+      "points": [
+        "Interação entre duas cargas: atração/repulsão",
+        "É uma força conservativa",
+        "Lei de Coulomb: produto negativo → atração",
+        "Constante no vácuo: k = 9·10⁹ N·m²/C²"
+      ]
+    },
+    {
+      "title": "Campo e Potencial",
+      "points": [
+        "E = kQ/d² (Q geradora, d distância)",
+        "Vetores: para fora da positiva, dentro da negativa",
+        "Linhas de campo: positiva → negativa",
+        "Potencial elétrico é grandeza escalar",
+        "Diferença de potencial: U = Va−Vb = kQ/ΔDₐ,ᵦ"
+      ]
+    },
+    {
+      "title": "Capacitores e Capacitância",
+      "points": [
+        "Dois condutores separados por isolante; carga total zero",
+        "Capacitância mede armazenamento de cargas; unidade farad (F)",
+        "C=Q/U; Q armadura positiva, U diferença de potencial",
+        "Formas plano/cilíndrico/esférico; associações série/paralelo/mista",
+        "Série: mesma carga; condutor esférico, capacidade ∝ raio"
+      ]
+    }
+  ]
+}

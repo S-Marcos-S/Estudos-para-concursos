@@ -1,0 +1,71 @@
+{
+  "center": "Revolução Francesa",
+  "branches": [
+    {
+      "title": "Origens e crise",
+      "points": [
+        "1789: iluminismo; liberdade, igualdade, fraternidade",
+        "Estados Gerais: nobreza, clero, burguesia; sem campesinato",
+        "Causas: Bourbons impopulares, guerras, burguesia por poder político",
+        "Constituição Civil do Clero eliminou dízimo",
+        "Luís XVI capturado pela Guarda Nacional, guilhotinado"
+      ]
+    },
+    {
+      "title": "Girondinos e jacobinos",
+      "points": [
+        "Girondinos: 1ª Declaração dos Direitos do Homem/Cidadão",
+        "Defendiam luta contra tirania e propriedade privada",
+        "Fim privilégios aristocráticos, excluindo camada camponesa",
+        "Jacobinos: pequena e média burguesia",
+        "Terror jacobino; escravidão colonial abolida"
+      ]
+    },
+    {
+      "title": "Diretório e 18 Brumário",
+      "points": [
+        "1794-1799: estrutura descentralizada, instabilidade política",
+        "Executivo comandado por cinco diretores",
+        "Golpe de Estado realizado por Bonaparte"
+      ]
+    },
+    {
+      "title": "Consulado napoleônico",
+      "points": [
+        "Anistia de presos políticos",
+        "Reatou laços com Igreja Católica",
+        "Código Civil defendeu propriedade privada",
+        "Banco da França e nova moeda",
+        "Obras públicas e barreiras de proteção"
+      ]
+    },
+    {
+      "title": "Império e expansionismo",
+      "points": [
+        "Trafalgar, 1805: Inglaterra venceu França",
+        "Bloqueio Continental: 21 de novembro de 1806",
+        "Confederação do Reno: dezesseis estados alemães",
+        "Tratado de Fontenebleau dividia Portugal: Espanha/França",
+        "Desrespeitou tratado: destronou rei espanhol, invadiu Portugal"
+      ]
+    },
+    {
+      "title": "Rússia e queda",
+      "points": [
+        "Iniciada em 1812, terminou em derrota francesa",
+        "Causas: frio, extensão territorial, resistência nacionalista",
+        "Tática da terra arrasada",
+        "Waterloo: última batalha da era napoleônica",
+        "Após derrotas sucessivas, Napoleão abdicou"
+      ]
+    },
+    {
+      "title": "Viena e Santa Aliança",
+      "points": [
+        "1814-1815: reorganização do território europeu",
+        "Princípios: legitimidade e equilíbrio na Europa",
+        "Santa Aliança conteve ideais liberais e nacionalistas napoleônicos"
+      ]
+    }
+  ]
+}

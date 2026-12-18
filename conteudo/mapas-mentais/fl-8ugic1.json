@@ -1,0 +1,74 @@
+{
+  "center": "Grécia e Roma",
+  "branches": [
+    {
+      "title": "Grécia homérica e arcaica",
+      "points": [
+        "Ilíada: Guerra de Troia; Odisseia: retorno de Odisseu",
+        "Genos: ancestralidade comum, terra coletiva sem poder",
+        "Pólis autônomas, ligadas por língua e cultura",
+        "Segunda diáspora: crescimento populacional, busca por terras",
+        "Poder aristocrático; Drácon: leis escritas; Sólon: fim escravidão por dívidas"
+      ]
+    },
+    {
+      "title": "Atenas e Esparta",
+      "points": [
+        "Cidadãos: homens livres atenienses maiores de 21",
+        "Democracia direta: isonomia, isegoria na ágora",
+        "Excluídos: mulheres, escravos, metecos e menores",
+        "Esparta: esparciatas privilegiados, periecos livres, hilotas servos",
+        "Esparta oligárquica militarizada: Gerúsia, dois reis"
+      ]
+    },
+    {
+      "title": "Guerras gregas e helenismo",
+      "points": [
+        "Guerras Médicas: gregos venceram os persas",
+        "Liga de Delos: tesouro comum apropriado por Atenas",
+        "Apogeu ateniense no tempo de Péricles",
+        "Guerra do Peloponeso: Atenas x Esparta, queda grega",
+        "Alexandre: helenismo fundiu Grécia e Oriente"
+      ]
+    },
+    {
+      "title": "Sociedade e poder romano",
+      "points": [
+        "Patrícios: nobreza; plebeus: população marginalizada",
+        "Clientes: plebeus associados a patrícios",
+        "Escravos: prisioneiros de guerra",
+        "Senado: leis, política interna/externa, comandava magistrados",
+        "Assembleia escolhia magistrados, poder executivo"
+      ]
+    },
+    {
+      "title": "Conflitos sociais romanos",
+      "points": [
+        "Tribuna da plebe: veto às leis",
+        "Lei das Doze Tábuas: primeiras leis escritas",
+        "Canuleia: casamento patrícios-plebeus; Licínia: fim escravidão por dívida",
+        "Lei Hortênsia: plebiscito ganhou força",
+        "Irmãos Graco: lei agrária antilatifúndio, cargos plebeus"
+      ]
+    },
+    {
+      "title": "Triunviratos, Império, Pax Romana",
+      "points": [
+        "Primeiro triunvirato: César ditador, morto pelo Senado",
+        "Segundo triunvirato: Otávio venceu, virou imperador",
+        "Expansão exigiu governo centralizado imperial",
+        "Pax Romana: apogeu, fronteiras estáveis",
+        "Pão e circo, menos conflitos internos"
+      ]
+    },
+    {
+      "title": "Baixo Império e queda",
+      "points": [
+        "Cristianismo pacifista enfraqueceu o exército",
+        "Império vasto, sem expansão, menos escravos",
+        "Ruralização: campo por subsistência e proteção",
+        "Fragilidade administrativa dividiu Ocidente e Oriente"
+      ]
+    }
+  ]
+}

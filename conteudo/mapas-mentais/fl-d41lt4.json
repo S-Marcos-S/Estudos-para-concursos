@@ -1,0 +1,70 @@
+{
+  "center": "Funções inorgânicas",
+  "branches": [
+    {
+      "title": "Visão geral",
+      "points": [
+        "Quatro principais: óxidos, ácidos, bases e sais",
+        "Hidretos e carbetos também são funções inorgânicas",
+        "Dominar definição, classificação e nomenclatura de cada grupo"
+      ]
+    },
+    {
+      "title": "Óxidos",
+      "points": [
+        "Binários, iônicos ou moleculares, com oxigênio: X2On",
+        "Tipos: básicos, ácidos, anfóteros, neutros, salinos, peróxidos, superóxidos",
+        "Básicos: metal + oxigênio; ácidos/anidridos gasosos geram ácidos em água",
+        "Anfóteros + ácido ou base forte → sal + água",
+        "Prefixos no molecular; metálico: óxido + nome do elemento"
+      ]
+    },
+    {
+      "title": "Ácidos",
+      "points": [
+        "Covalentes com capacidade de ionização",
+        "Hidrácidos e oxiácidos; oxiácidos têm oxigênio",
+        "Classificação: H ionizáveis, volatilidade, solubilidade, grau de ionização α",
+        "Forte: α ≥ 50%; fraco: α ≤ 5%, não nulo",
+        "Exemplo: HCl é o ácido clorídrico"
+      ]
+    },
+    {
+      "title": "Oxiácidos pelo Nox",
+      "points": [
+        "+1 ou +2: ácido + hipo + elemento + oso",
+        "+3 ou +4: ácido + elemento + oso",
+        "+5 ou +6: ácido + elemento + ico",
+        "+7: per + elemento + ico"
+      ]
+    },
+    {
+      "title": "Bases",
+      "points": [
+        "M(OH)n: em água libera OH- (hidroxila/oxidrila); M é metal",
+        "Classificação: número de hidroxilas, dissociação e solubilidade",
+        "Força pelo grau de dissociação, não pela solubilidade",
+        "Única volátil ambiente: hidróxido de amônio",
+        "Nox fixo: hidróxido de metal; variável: ico máximo, oso mínimo"
+      ]
+    },
+    {
+      "title": "Sais",
+      "points": [
+        "Ioniza-se liberando cátion ≠ H+ e ânion ≠ OH-",
+        "Sólidos cristalinos, alta ebulição; haloide sem oxigênio",
+        "Classificação: natureza dos íons, oxigênio e nº de elementos",
+        "Nome do radical do ácido + de + cátion",
+        "Sufixos: ídrico → eto, oso → ito, ico → ato"
+      ]
+    },
+    {
+      "title": "Neutralização e hidrólise",
+      "points": [
+        "Ácido + base → sal + água",
+        "Sais vêm de ácido + base, não ácido + óxido",
+        "Predomina caráter do eletrólito mais forte (ácido/base)"
+      ]
+    }
+  ]
+}

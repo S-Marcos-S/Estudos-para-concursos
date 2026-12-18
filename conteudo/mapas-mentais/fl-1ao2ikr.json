@@ -1,0 +1,70 @@
+{
+  "center": "Mundo Pós Segunda Guerra",
+  "branches": [
+    {
+      "title": "Guerra Fria",
+      "points": [
+        "Começa após Segunda Guerra Mundial",
+        "EUA capitalista contra URSS",
+        "Guerra sem armas, confronto indireto",
+        "Espionagem CIA/KGB e Crise dos Mísseis",
+        "Corrida espacial; primeiro ser vivo russo"
+      ]
+    },
+    {
+      "title": "Plano Marshall",
+      "points": [
+        "Auxílio dos EUA, 1948-1951",
+        "Empréstimos financeiros a países europeus",
+        "Estabilizar capitalismo na Europa",
+        "Beneficiados: Reino Unido, Itália, França, Alemanha"
+      ]
+    },
+    {
+      "title": "Alianças dos dois blocos",
+      "points": [
+        "OTAN: aliança militar capitalista",
+        "OTAN em Afeganistão, Líbia e Iraque",
+        "Pacto de Varsóvia: países socialistas",
+        "Varsóvia: pouca ação, dissolvido em 1991",
+        "COMECON: integração entre socialistas"
+      ]
+    },
+    {
+      "title": "Revolução Chinesa e Mao",
+      "points": [
+        "1911: fim das dinastias",
+        "1949: intervenção estatal na economia",
+        "Era Mao Tsé-tung: 1949-1976",
+        "Coletivização das terras, não privatização"
+      ]
+    },
+    {
+      "title": "Revolução Cubana",
+      "points": [
+        "1959: Fidel Castro e Che Guevara",
+        "Destituiu ditador Fulgêncio Batista",
+        "Relações estreitas com União Soviética",
+        "Guantánamo: fruto da Emenda Platt"
+      ]
+    },
+    {
+      "title": "Guerra da Coreia",
+      "points": [
+        "1950-1953: socialistas contra capitalistas",
+        "Península dividida em Sul e Norte",
+        "Sul apoiado por nações capitalistas",
+        "Norte comunista"
+      ]
+    },
+    {
+      "title": "Guerra do Vietnã",
+      "points": [
+        "1960-1975; fim registrado em 1976",
+        "Vietnã do Norte apoiado pela China",
+        "Ofensiva do Tet: invasão ao Sul",
+        "Participação dos EUA condenada por norte-americanos"
+      ]
+    }
+  ]
+}

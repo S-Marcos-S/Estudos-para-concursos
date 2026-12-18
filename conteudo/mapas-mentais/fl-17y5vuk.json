@@ -1,0 +1,25 @@
+{
+  "center": "Termodinâmica",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula de Termodinâmica, você revisa os fatos centrais do tópico um a um, no formato p",
+        "O que faz com que o rendimento real de uma máquina térmica seja menor do que o ciclo de ca",
+        "Porquê em máquinas térmicas o ciclo deve estar no sentido horário — Pois com isso, a curva",
+        "Como analisar uma transformação isotérmica a partir da 1 lei da termodinâmica — Na transfo",
+        "Como calcular a eficiência de um refrigerador — e = Qf/W Qf= Calor retirado de dentro da f"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "O que faz com que o rendimento real de uma máquina térmica seja menor do que o ciclo de ca",
+        "Porquê em máquinas térmicas o ciclo deve estar no sentido horário: Pois com isso, a curva ",
+        "Como analisar uma transformação isotérmica a partir da 1 lei da termodinâmica: Na transfor",
+        "Como calcular a eficiência de um refrigerador: e = Qf/W Qf= Calor retirado de dentro da fo",
+        "Qual a equação geral dos gases ideais (Clapeyron)? Qual a pegadinha que SEMPRE TEM nesses "
+      ]
+    }
+  ]
+}

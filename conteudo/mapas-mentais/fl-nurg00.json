@@ -1,0 +1,63 @@
+{
+  "center": "Capitalismo e Industrialização",
+  "branches": [
+    {
+      "title": "Capitalismo comercial",
+      "points": [
+        "Primeira fase: acumulação pelo lucro do comércio",
+        "Exploração do trabalho assalariado ou escravo",
+        "Expansão marítima europeia explorou colônias periféricas",
+        "América Latina, África e Ásia exploradas"
+      ]
+    },
+    {
+      "title": "Primeira Revolução Industrial",
+      "points": [
+        "Antes: maioria rural; guildas nas cidades",
+        "Têxtil principal; perfil rural virou urbano",
+        "Indústria progrediu mais que agricultura",
+        "Jornadas longas, salários baixos, sem auxílio-doença; impacto ambiental",
+        "Ludistas empregados ou desempregados contra máquinas têxteis"
+      ]
+    },
+    {
+      "title": "Segunda Revolução Industrial",
+      "points": [
+        "EUA, Alemanha e Japão participaram",
+        "Petróleo e motor a combustão substituíram carvão e vapor",
+        "Sindicatos: salários maiores, menos horas, melhores condições",
+        "Competição por matérias-primas gerou imperialismo no século XIX",
+        "Explorou recursos latinos, asiáticos e africanos"
+      ]
+    },
+    {
+      "title": "Fordismo",
+      "points": [
+        "Linha de montagem: trabalho repetitivo e padronizado",
+        "Produção em massa para consumo em massa",
+        "Crise no final dos anos 60",
+        "Keynesianismo: mais emprego, salários maiores, menos trabalho"
+      ]
+    },
+    {
+      "title": "Pós-fordismo",
+      "points": [
+        "Toyotismo, 3ª Revolução: biotecnologia, robótica, nanotecnologia",
+        "Neoliberalismo: menos Estado; Consenso de Washington, Estado mínimo",
+        "Tecnopolos desenvolvem novas tecnologias, impulsionam empresas",
+        "Exemplos: Rodovia 128 e Vale do Silício",
+        "4ª Revolução Industrial em curso no século XXI"
+      ]
+    },
+    {
+      "title": "Industrialização brasileira",
+      "points": [
+        "Economia em arquipélago: charque e agricultura no Sul",
+        "Tarifa Alves Branco: três mil importados, taxas 20%-60%",
+        "Século XX: desenvolvimento regionalmente desigual",
+        "Vargas nacionalista; nacional-desenvolvimentista 1956-1985; neoliberal desde 1990",
+        "JK incentivou transnacionais, sobretudo automobilísticas"
+      ]
+    }
+  ]
+}

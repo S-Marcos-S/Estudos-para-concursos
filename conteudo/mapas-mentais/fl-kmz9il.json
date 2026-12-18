@@ -1,0 +1,49 @@
+{
+  "center": "Economia do Brasil Colonial",
+  "branches": [
+    {
+      "title": "Atividades Complementares",
+      "points": [
+        "Pecuária integrava a economia colonial",
+        "Drogas do sertão: cacau, guaraná, castanhas",
+        "Extrações amazônicas coordenadas por jesuítas",
+        "Algodão: surtos por guerras nos EUA",
+        "Tabaco e cachaça também integravam conjunto"
+      ]
+    },
+    {
+      "title": "Açúcar Colonial",
+      "points": [
+        "Teve quedas nas exportações",
+        "Nunca enfrentou uma crise colonial",
+        "Resistiu à concorrência das Antilhas (Caribe)",
+        "Resistiu mesmo após descoberta do ouro"
+      ]
+    },
+    {
+      "title": "Comércio Colonial",
+      "points": [
+        "Também era atividade complementar",
+        "Podia gerar riquezas",
+        "Mal visto pela Igreja Católica",
+        "Feria doutrina do justo preço"
+      ]
+    },
+    {
+      "title": "Grosso Trato",
+      "points": [
+        "Movimentava grandes volumes",
+        "Geralmente produtos importados",
+        "Atividade exclusiva de estrangeiros"
+      ]
+    },
+    {
+      "title": "Comércio de Retalho",
+      "points": [
+        "Movimentava pequenos volumes",
+        "Vendido em porta aberta",
+        "Também vendido por ambulantes"
+      ]
+    }
+  ]
+}

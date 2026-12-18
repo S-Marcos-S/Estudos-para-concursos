@@ -1,0 +1,68 @@
+{
+  "center": "Acentuação Gráfica",
+  "branches": [
+    {
+      "title": "Ortoepia, prosódia, monossílabos",
+      "points": [
+        "Ortoepia: pronúncia correta; prosódia: posição da tônica",
+        "Oxítonas: Nobel, cateter, ureter, ruim, sutil",
+        "Paroxítonas: látex, gratuito, rubrica; proparoxítonas: ínterim, âmago",
+        "Átonos sem autonomia: me, te, lhe, de, com",
+        "Tônicos com autonomia: sol, más, mim, ti"
+      ]
+    },
+    {
+      "title": "Proparoxítonas e oxítonas",
+      "points": [
+        "Todas as proparoxítonas são acentuadas: árvore, lâmpada",
+        "Oxítonas em a(s), e(s), o(s): café, você, dominó",
+        "Oxítonas em em/ens: armazém, refém, amém"
+      ]
+    },
+    {
+      "title": "Paroxítonas",
+      "points": [
+        "Terminadas em i(s) e us: júri, lápis, vírus, bônus",
+        "Terminadas em um/uns: álbum, fórum; oxítonas: em/ens",
+        "Terminadas em -r, -x, -n, -l: caráter, tórax, hífen, fácil",
+        "Terminadas em ditongo, com ou sem s: Itália, memória",
+        "Me-mó-ria, gló-ria: ditongo crescente final"
+      ]
+    },
+    {
+      "title": "Regra do hiato",
+      "points": [
+        "i/u tônicos após vogal, isolados ou com s",
+        "Exemplos: saída, saúde, baú, país, Luís",
+        "Sem isolamento ou s, sem acento: Raul, juiz",
+        "Antes de nh, sem acento: rainha, bainha"
+      ]
+    },
+    {
+      "title": "Ditongos abertos",
+      "points": [
+        "São éi, ói e éu, de pronúncia aberta",
+        "Só acentuados em oxítonas ou monossílabos",
+        "Exemplos: chapéu, céu, anéis, herói",
+        "Por isso, assembleia e jiboia sem acento"
+      ]
+    },
+    {
+      "title": "Falsos hiatos",
+      "points": [
+        "Encontro vogal + semivogal + vogal (V-SV-V)",
+        "Novo Acordo: acento só em oxítonas",
+        "Piauí acentuada; feiura sem acento"
+      ]
+    },
+    {
+      "title": "Acento diferencial",
+      "points": [
+        "Facultativo: forma/fôrma e demos/dêmos, de dar",
+        "Ter e vir, 3ª plural presente: têm, vêm",
+        "Derivados: agudo no singular, circunflexo no plural",
+        "Exemplos: retém/retêm; intervém/intervêm"
+      ]
+    }
+  ]
+}

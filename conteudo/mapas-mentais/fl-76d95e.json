@@ -1,0 +1,75 @@
+{
+  "center": "Acentuação e Grafia: Exercícios",
+  "branches": [
+    {
+      "title": "Ç pela origem",
+      "points": [
+        "Grafia nasce da palavra de origem",
+        "Observe radical, terminação e exceções",
+        "-TIVO vira ç: relação, ação, intuição",
+        "Introspectivo vira introspecção, com ç",
+        "Após ditongo, ç com som s: feição"
+      ]
+    },
+    {
+      "title": "S e SS derivados",
+      "points": [
+        "-CORRER/-PELIR com s: expulsão, compulsão, discurso, expulso",
+        "-NDER/-NDIR com s: defesa, defensivo, repreensão",
+        "-ERTER/-ERTIR com s: conversão, diversão",
+        "-CEDER vira -CESS: concessão, excesso, não exceção",
+        "-PRIMIR/-METER: depressão, compromisso (-PRESS/-MISS/-MESS)"
+      ]
+    },
+    {
+      "title": "S ou Z: radical",
+      "points": [
+        "-ISAR com s no radical: pesquisa → pesquisar",
+        "-IZAR se radical não tem s",
+        "Exceção: catequese vira catequizar, com z",
+        "Diminutivo -inho, mesma lógica do radical",
+        "Sem s na origem: pãozinho, mulherzinha"
+      ]
+    },
+    {
+      "title": "Terminações S e Z",
+      "points": [
+        "-EZ/-EZA abstratos com z: embriaguez, limpeza, riqueza",
+        "-OSO/-OSA com s: gostoso, bondoso; exceção gozo",
+        "-ASE/-ESE/-ISE/-OSE com s: análise",
+        "Exceções com z: deslize, gaze",
+        "Feminino -ISA com s; juíza com z"
+      ]
+    },
+    {
+      "title": "G ou J",
+      "points": [
+        "-ÁGIO/-ÉGIO/-ÍGIO/-ÓGIO/-ÚGIO com g: pedágio",
+        "Substantivo -GEM com g: ferrugem, viagem",
+        "Exceções -GEM com j: pajem, lambujem",
+        "Verbo -JAR com j: enferrujem, viajem",
+        "Derivado de -JA com j: loja → lojista"
+      ]
+    },
+    {
+      "title": "X ou CH",
+      "points": [
+        "ME- inicial com x: México, mexer; exceção mecha",
+        "EN- inicial com x: enxurrada",
+        "Exceções EN-: encher, enchumaçar, encharcar",
+        "Após ditongo, x: caixa; exceções recauchutar, guache",
+        "Frase apoio: pretensiosa Luísa, inversão, análise horrorosa, expulsão"
+      ]
+    },
+    {
+      "title": "Prosódia",
+      "points": [
+        "É onde cai a sílaba tônica",
+        "Ímprobo proparoxítona; fluido paroxítona; cateter oxítona",
+        "Dupla: proparoxítona ou paroxítona",
+        "acróbata/acrobata; hieróglifo/hieroglifo",
+        "projétil/projetil; plural projéteis/projetis"
+      ]
+    }
+  ]
+}

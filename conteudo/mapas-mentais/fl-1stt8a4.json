@@ -1,0 +1,66 @@
+{
+  "center": "Radioatividade nuclear",
+  "branches": [
+    {
+      "title": "Conceito básico",
+      "points": [
+        "Elementos instáveis emitem partículas ou radiação eletromagnética",
+        "Fenômeno ligado ao núcleo do átomo"
+      ]
+    },
+    {
+      "title": "Alfa e beta",
+      "points": [
+        "Alfa: núcleo de hélio, 2 prótons, 2 nêutrons",
+        "Alfa: carga +2 e massa 4",
+        "Lei de Soddy: Z cai 2, massa 4; ex. 90→88",
+        "Beta: elétrons de alta energia, de nêutron desintegrado"
+      ]
+    },
+    {
+      "title": "Gama e penetração",
+      "points": [
+        "Gama: onda eletromagnética, carga e massa nulas",
+        "Comprimento de onda: 0,5 a 0,005 Å",
+        "Penetração crescente: alfa < beta < gama",
+        "Alfa barrada por papel; beta, por metal",
+        "Gama barrada por chumbo ou concreto; mais perigosa"
+      ]
+    },
+    {
+      "title": "Reações nucleares",
+      "points": [
+        "Fissão: um núcleo vira dois menores, em cadeia",
+        "Massa crítica: mantém cadeia autossustentada",
+        "Fusão: união de dois núcleos",
+        "Ambas liberam energia; fusão libera mais"
+      ]
+    },
+    {
+      "title": "Cinética radioativa",
+      "points": [
+        "Relação: velocidade de desintegração e nº de átomos",
+        "Mais átomos emissores, maior intensidade; diminuem com tempo",
+        "Intensidade: alfa/beta por período, em roentgen (r)",
+        "i = C·n (C constante; n = nº átomos)",
+        "Constante radioativa: C = v/n (v = velocidade)"
+      ]
+    },
+    {
+      "title": "Meia-vida e vida média",
+      "points": [
+        "Semidesintegração: tempo para metade dos átomos desintegrar",
+        "n = n0/2^(t/T) (t tempo; T meia-vida)",
+        "Vida média: grupo de átomos, não um único"
+      ]
+    },
+    {
+      "title": "Efeitos e acidentes",
+      "points": [
+        "Destruição celular, queimaduras e doenças genéticas",
+        "Acidentes: Chernobyl, Fukushima e Pensilvânia",
+        "Goiânia: acidente com césio"
+      ]
+    }
+  ]
+}

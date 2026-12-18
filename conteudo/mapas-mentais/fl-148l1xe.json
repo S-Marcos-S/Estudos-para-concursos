@@ -1,0 +1,56 @@
+{
+  "center": "Filosofia: Platão e Aristóteles",
+  "branches": [
+    {
+      "title": "Metafísica",
+      "points": [
+        "Busca a essência além do físico",
+        "Doxa: opinião",
+        "Episteme: verdade"
+      ]
+    },
+    {
+      "title": "Como conhecemos",
+      "points": [
+        "Platão racionalista: recordar o mundo das ideias",
+        "Para Platão, conhecimento não se aprende",
+        "Aristóteles empirista: aprendizado é possível"
+      ]
+    },
+    {
+      "title": "Substância e acidente",
+      "points": [
+        "Substância imutável: conjunto de essências",
+        "Homem: zoon logikon, animal lógico",
+        "Zoon politikon: animal político, vive em sociedade",
+        "Acidente mutável: cor do cabelo e olhos"
+      ]
+    },
+    {
+      "title": "Ato e potência",
+      "points": [
+        "Ato: o agora — sou estudante",
+        "Potência: possibilidades, como médico ou engenheiro"
+      ]
+    },
+    {
+      "title": "Amor platônico",
+      "points": [
+        "Philos: amor familiar e pertencimento",
+        "Eros: amor sexual, tesão e posse",
+        "Ágape: amor intelectual e admiração",
+        "Só mestre-discípulo reúne os três",
+        "Pederastia: amor homoafetivo entre iguais"
+      ]
+    },
+    {
+      "title": "Sofocracia platônica",
+      "points": [
+        "Platão antidemocrático; sofistas defendiam democracia",
+        "Governo dos mais sábios",
+        "Conselho de filósofos escolhe rei filósofo",
+        "Monarquia do saber, como o Vaticano"
+      ]
+    }
+  ]
+}

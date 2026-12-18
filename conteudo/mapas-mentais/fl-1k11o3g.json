@@ -1,0 +1,64 @@
+{
+  "center": "Eletroquímica e Oxirredução",
+  "branches": [
+    {
+      "title": "Conceitos Básicos",
+      "points": [
+        "Estuda transferência de elétrons",
+        "Converte energia química em elétrica",
+        "Oxidação perde elétrons; redução ganha",
+        "Ânodo oxida; cátodo reduz",
+        "Não confundir ânodo, cátodo e polos"
+      ]
+    },
+    {
+      "title": "Pilha",
+      "points": [
+        "Dois eletrodos e um eletrólito",
+        "Eletrodo: superfície sólida, troca elétrons",
+        "Química → elétrica espontaneamente",
+        "Elétrons: ânodo negativo → cátodo positivo",
+        "Bateria: duas ou mais; alcalina, hidróxido de potássio"
+      ]
+    },
+    {
+      "title": "Pilha de Daniell",
+      "points": [
+        "Eletrodos (ânodo/cátodo), cubas, fio, voltímetro, ponte salina",
+        "Cubas: soluções salinas dissociadas em íons",
+        "Ponte salina: passagem de íons entre cubas",
+        "Voltímetro mede voltagem da corrente elétrica",
+        "Massa do eletrodo que oxida diminui"
+      ]
+    },
+    {
+      "title": "Potencial, Tensão e Faraday",
+      "points": [
+        "Eletrodo: oxidação ou redução, em volt",
+        "ddp = Eoxid + Ered",
+        "Padrão positivo indica reação espontânea",
+        "Representa a carga molecular",
+        "Relaciona carga elétrica e estequiometria"
+      ]
+    },
+    {
+      "title": "Eletrólise",
+      "points": [
+        "Corrente elétrica decompõe compostos em simples",
+        "Fenômeno não espontâneo",
+        "Gerador na produção de energia elétrica",
+        "Ocorre em voltâmetros, células e cubas eletrolíticas"
+      ]
+    },
+    {
+      "title": "Tipos e Polaridade",
+      "points": [
+        "Ígnea: eletrólito fundido",
+        "Aquosa: água é solvente ionizante",
+        "Aquosa: eletrodos inertes ou ativos",
+        "Invertida: ânodo positivo, cátodo negativo",
+        "Galvanização ocorre por eletrólise"
+      ]
+    }
+  ]
+}

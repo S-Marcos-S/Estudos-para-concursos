@@ -1,0 +1,74 @@
+{
+  "center": "Filósofos Pré-Socráticos",
+  "branches": [
+    {
+      "title": "Ontologia e Mito",
+      "points": [
+        "Busca da verdade e essência das coisas",
+        "Ontologia une arché e physis",
+        "Mito é verdade, não realidade concreta",
+        "Simbolismo metafórico revela realidade escondida",
+        "Deuses explicavam agricultura; poesia e logos racionalizam"
+      ]
+    },
+    {
+      "title": "Escola Jônica",
+      "points": [
+        "Empiristas concretos buscam arché/physis",
+        "Tales: água; Heráclito: fogo",
+        "Anaxímenes: ar; Xenófanes: terra",
+        "Anaximandro: apeiron"
+      ]
+    },
+    {
+      "title": "Heráclito",
+      "points": [
+        "Jônico empirista unicista e dogmático ontológico",
+        "Mobilidade: devir objetos, vir a ser humanos",
+        "Fogo, chama móvel, é arché/physis",
+        "Polarismo opõe dia-noite e homem-mulher",
+        "“Ninguém entra duas vezes no mesmo rio”"
+      ]
+    },
+    {
+      "title": "Escola Itálica",
+      "points": [
+        "Racionalistas buscam verdade pela abstração",
+        "Visam arché e physis",
+        "Parmênides: ser",
+        "Pitágoras: matemática",
+        "Zenão de Eleia: constância"
+      ]
+    },
+    {
+      "title": "Ser e Não Ser",
+      "points": [
+        "Parmênides: dogmatista determinista, racionalista dualista",
+        "Divide realidade: verdade versus ilusão",
+        "Ser é verdade, tudo que existe",
+        "Não ser e resto: ilusão",
+        "Cavalo alado/musa: compreender findaria ilusão/existência"
+      ]
+    },
+    {
+      "title": "Escola Pluralista",
+      "points": [
+        "Preocupa-se com quantidade, não origem essencial",
+        "Empédocles: água, fogo, terra, ar",
+        "Elementos unidos por amor/ódio",
+        "Demócrito e Leucipo: átomos originam tudo",
+        "Anaxágoras: homeomerias, formas/moldes universais"
+      ]
+    },
+    {
+      "title": "Síntese para Prova",
+      "points": [
+        "Jônicos empiristas; itálicos racionalistas",
+        "Pluralistas atentos à quantidade",
+        "Heráclito: tudo se move",
+        "Parmênides: só ser é verdade",
+        "Oposição situa cada filósofo"
+      ]
+    }
+  ]
+}

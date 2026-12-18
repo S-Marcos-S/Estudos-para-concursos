@@ -1,0 +1,62 @@
+{
+  "center": "República Populista",
+  "branches": [
+    {
+      "title": "Dutra (1946-1951)",
+      "points": [
+        "Candidatura apoiada por Vargas",
+        "Proposta de nova Constituição",
+        "Rompeu com URSS; aproximou-se dos EUA",
+        "Plano SALTE (1947) pouco eficaz",
+        "Vargas senador pelo Rio Grande do Sul"
+      ]
+    },
+    {
+      "title": "Vargas (1951-1954)",
+      "points": [
+        "Nacionalismo, populismo e indústrias de base",
+        "Menor dependência de capital estrangeiro",
+        "Petróleo estatal: Petrobrás e BNDE",
+        "Toneleros 1954: atentado a Lacerda, morreu Rubens Vaz",
+        "Suicídio de Vargas; assumiu Café Filho"
+      ]
+    },
+    {
+      "title": "JK (1956-1961)",
+      "points": [
+        "Nacional-desenvolvimentismo: industrialização e modernização",
+        "Slogan \"50 anos em 5\"",
+        "Aumento da dívida externa",
+        "Classe média grande beneficiada"
+      ]
+    },
+    {
+      "title": "Jânio Quadros (1961)",
+      "points": [
+        "Símbolo de campanha: a vassoura",
+        "Condecorou Che Guevara: Cruzeiro do Sul",
+        "Anti-inflação: congelou salários, restringiu crédito, reduziu gastos",
+        "Renunciou após fortes pressões",
+        "Parlamentarismo: poder no primeiro-ministro"
+      ]
+    },
+    {
+      "title": "Goulart (1961-1964)",
+      "points": [
+        "Principal problema: controle da inflação",
+        "Principal opositor: Carlos Lacerda",
+        "Reformas agrária, trabalhista rural e nacionalizações",
+        "Acusado de ligação com comunismo internacional",
+        "Plebiscito 1963: presidencialismo venceu parlamentarismo"
+      ]
+    },
+    {
+      "title": "Golpe Civil-Militar",
+      "points": [
+        "Antecedido por renúncia, parlamentarismo e plebiscito",
+        "Começou com a Revolta de Marinheiros",
+        "Setores: classe média, empresários, latifundiários"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "center": "Vocabulário por sentido",
+  "branches": [
+    {
+      "title": "Objetivo do estudo",
+      "points": [
+        "Interpretar textos sem travar em palavras pouco usuais",
+        "Ligar cada termo a sinônimo simples e exemplo"
+      ]
+    },
+    {
+      "title": "Conflito e poder",
+      "points": [
+        "Armistício: trégua temporária entre países em guerra",
+        "Usurpação: tomar, pegar para si",
+        "Ingerência: intervenção"
+      ]
+    },
+    {
+      "title": "Justiça e normas",
+      "points": [
+        "Pleito: demanda, questão judicial ou ponto de vista",
+        "Litigioso: conflituoso, briga na justiça; ex.: Israel",
+        "Preceitos: normas, leis, mandamentos religiosos ou legais"
+      ]
+    },
+    {
+      "title": "Oposição e mudança",
+      "points": [
+        "Subverter: modificar; subversão: ir contra regras, revoltar",
+        "Rechaçava: oposição, resistência a algo",
+        "Iconoclasta: destruir símbolos, ex.: queimar bandeira do Brasil"
+      ]
+    },
+    {
+      "title": "Estimular e reduzir",
+      "points": [
+        "Exortação: encorajar, estimular",
+        "Fomentar: estimular, aumentar",
+        "Aplacado: reduzir, diminuir, atenuar"
+      ]
+    },
+    {
+      "title": "Qualidades e diferenças",
+      "points": [
+        "Idílico: pastoril, bucólico ou utópico",
+        "Resignado: conformado",
+        "Díspares: diversos, diferentes; ex.: culturas do Nordeste brasileiro",
+        "Insólita: inusitado",
+        "Ecumênico: evento que junta pessoas de diferentes religiões"
+      ]
+    },
+    {
+      "title": "Luz e distinções",
+      "points": [
+        "Eclipses: propagação retilínea dos raios de luz",
+        "Subverter ≠ subversão; exortação/fomentar = estimular",
+        "Distinções evitam trocar sentidos na leitura"
+      ]
+    }
+  ]
+}

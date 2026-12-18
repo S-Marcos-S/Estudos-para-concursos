@@ -1,0 +1,72 @@
+{
+  "center": "América, África e Roma",
+  "branches": [
+    {
+      "title": "Povos e conquista",
+      "points": [
+        "Muitos caçadores-coletores; destaque para incas e astecas",
+        "Incas/astecas: politeístas, urbanizados, hierarquia social",
+        "Incas/astecas: agricultura complexa, mineração desenvolvida",
+        "Maias: cidades-Estado decadentes na chegada de Colombo",
+        "Espanhóis vistos como míticos, a cavalo, com armas"
+      ]
+    },
+    {
+      "title": "Governo espanhol",
+      "points": [
+        "Adelantados: iniciativa privada para conquistar; nobreza da Coroa",
+        "Vice-reinos mais importantes/ricos; capitanias menos importantes",
+        "Chapetonnes, espanhóis legítimos, comandavam vice-reinos/capitanias",
+        "Cabildos: câmaras municipais; filhos de espanhóis americanos",
+        "Conselho das Índias fiscalizava; Igreja, universidades (PUC), Inquisição"
+      ]
+    },
+    {
+      "title": "Trabalho e economia",
+      "points": [
+        "Sobretudo mineradora; mita compulsória nas minas",
+        "Mita: sorteado trabalhava em revezamento por 3 meses",
+        "Plantation: latifúndio, monocultura e exportação",
+        "Plantation de cana/tabaco com escravos africanos",
+        "Encomienda: trabalho condicionado à catequese"
+      ]
+    },
+    {
+      "title": "Sul, Norte e Centro",
+      "points": [
+        "Sul: plantation exportadora, latifúndio e monocultura",
+        "Sul: algodão/tabaco, escravos africanos, forte intervenção estatal",
+        "Norte/New England: manufatura têxtil, agricultura de subsistência",
+        "Norte: servos por contrato, assalariados livres, self government",
+        "Centrais: padrão do norte, tardias; norte, pouca intervenção"
+      ]
+    },
+    {
+      "title": "Comércio triangular",
+      "points": [
+        "América do Norte → Europa: tabaco e algodão",
+        "Europa → África: rum e manufaturados",
+        "África → América: escravos"
+      ]
+    },
+    {
+      "title": "África e Timbukto",
+      "points": [
+        "Meio-norte: Egito antigo, Etiópia cristã medieval, rio Nilo",
+        "Sudão ocidental, costa do ouro: Gana, Mali, Songhai (Níger/Senegal)",
+        "Comércio transaariano pelo Saara: Sudão ocidental ↔ norte africano",
+        "Timbukto: partida transaariana; centro comercial/intelectual, universidades (SP)",
+        "Angola/Nzinga: batismos por medo/interesse; depois tráfico escravista português"
+      ]
+    },
+    {
+      "title": "República Romana",
+      "points": [
+        "Guerras Púnicas: Roma venceu Cartago",
+        "Expansão pelo Mediterrâneo: mare nostrum",
+        "Consequências: mais escravos e êxodo rural",
+        "Concentração fundiária: pequenos vendiam terras aos grandes"
+      ]
+    }
+  ]
+}

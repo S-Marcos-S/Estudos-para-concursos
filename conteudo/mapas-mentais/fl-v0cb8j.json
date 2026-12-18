@@ -1,0 +1,57 @@
+{
+  "center": "Física Moderna",
+  "branches": [
+    {
+      "title": "Relatividade Restrita",
+      "points": [
+        "Proposta por Albert Einstein",
+        "Leis iguais: observadores em velocidade linear constante",
+        "Velocidade da luz invariável em sistema inercial",
+        "Impossível ultrapassar a velocidade da luz",
+        "Dilatação do tempo: relógios atrasam; paradoxo dos gêmeos"
+      ]
+    },
+    {
+      "title": "Quantização e Corpo Negro",
+      "points": [
+        "Quantum: energia emitida em pequenas porções",
+        "Planck: h = 6,63 × 10⁻³⁴ J·s",
+        "Fóton: E = h·v (v = frequência)",
+        "Radiador ideal: radiação depende unicamente da temperatura",
+        "Corpo superaquecido emite radiação visível"
+      ]
+    },
+    {
+      "title": "Efeitos Fotoelétrico e Compton",
+      "points": [
+        "Fotoelétrico: absorve fótons e libera elétrons",
+        "Energia dos fotoelétrons independe da intensidade luminosa",
+        "Compton: fóton X/gama tem energia diminuída na matéria"
+      ]
+    },
+    {
+      "title": "Dualidade e Incerteza",
+      "points": [
+        "Conforme circunstâncias: partícula ou onda, não simultaneamente",
+        "Heisenberg: impossível determinar posição e velocidade simultaneamente"
+      ]
+    },
+    {
+      "title": "Modelo Atômico Atual",
+      "points": [
+        "Órbitas de Rutherford-Bohr substituídas por nuvens eletrônicas",
+        "Nuvem: maior probabilidade de encontrar elétron",
+        "Prótons e nêutrons formados por quarks"
+      ]
+    },
+    {
+      "title": "Partículas Subatômicas",
+      "points": [
+        "Agrupam-se em léptons e hádrons",
+        "Léptons: elétrons, neutrinos; interações fracas",
+        "Hádrons: constituídos por quarks; interações fortes",
+        "Hádrons subdividem-se em mésons e bárions"
+      ]
+    }
+  ]
+}

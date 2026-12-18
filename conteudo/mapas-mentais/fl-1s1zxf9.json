@@ -1,0 +1,35 @@
+{
+  "center": "Termologia: Pontos de Equivalência",
+  "branches": [
+    {
+      "title": "Pontos de Equivalência",
+      "points": [
+        "Relacionam Celsius, Kelvin e Fahrenheit",
+        "Referências essenciais entre as escalas",
+        "Evitam confundir os valores correspondentes"
+      ]
+    },
+    {
+      "title": "Escala Kelvin",
+      "points": [
+        "-273 °C corresponde a 0 K",
+        "0 °C corresponde a 273 K"
+      ]
+    },
+    {
+      "title": "Escala Fahrenheit",
+      "points": [
+        "0 °C corresponde a 32 °F",
+        "100 °C corresponde a 212 °F"
+      ]
+    },
+    {
+      "title": "Para Memorizar",
+      "points": [
+        "0 °C: 273 K e 32 °F",
+        "Guarde: 100 °C equivalem a 212 °F",
+        "-273 °C equivale a 0 K"
+      ]
+    }
+  ]
+}

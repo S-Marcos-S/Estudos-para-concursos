@@ -1,0 +1,73 @@
+{
+  "center": "Sujeito e verbos impessoais",
+  "branches": [
+    {
+      "title": "Conceito e identificação",
+      "points": [
+        "Termo do qual se declara algo na oração",
+        "Predicado: o que se declara sobre ele",
+        "Teste: Quem/O que + forma verbal?",
+        "Resposta indica determinado, indeterminado ou inexistente"
+      ]
+    },
+    {
+      "title": "Determinado e indeterminado",
+      "points": [
+        "Núcleo: palavra principal; demais ligadas a ela",
+        "Simples: um núcleo — O professor cumprimentou",
+        "Composto: dois núcleos — professor e coordenador",
+        "Oculto/implícito: desinência revela — Cumprimentamos = nós",
+        "Indeterminado: existe, não identificável — Quebraram vidraça; Vive-se lá"
+      ]
+    },
+    {
+      "title": "Sujeito inexistente",
+      "points": [
+        "Verbos impessoais: sem pessoa, sujeito nem plural",
+        "Ficam na 3ª pessoa do singular",
+        "Fenômenos da natureza: Choveu bastante; Amanheceu repentinamente",
+        "Haver = existir/ocorrer/acontecer: Havia muitas questões difíceis",
+        "Não pluraliza: Soluções para a crise haverá"
+      ]
+    },
+    {
+      "title": "Tempo e condições naturais",
+      "points": [
+        "Fazer/haver tempo decorrido: Faz dez meses; há anos",
+        "Ser/estar/parecer/ficar/fazer/passar de: tempo/condições naturais",
+        "Exemplos: Fez frio; Passou de meia-noite; Já é tarde",
+        "Parecia noite; Ficou escuro; Estava muito quente",
+        "Há sujeito: candidatos ficaram; João/Patrícia fazem dez anos"
+      ]
+    },
+    {
+      "title": "Sentido conotativo",
+      "points": [
+        "Fenômeno natural figurado não é impessoal",
+        "Nesses casos, há sujeito na oração",
+        "Choveu dinheiro na conta: sujeito = dinheiro",
+        "Várias ideias relampejaram: sujeito = ideias"
+      ]
+    },
+    {
+      "title": "Auxiliar 'por tabela'",
+      "points": [
+        "Principal impessoal ⇒ auxiliar também na 3ª singular",
+        "Deve fazer dez anos (não devem)",
+        "Deve haver quadros na parede",
+        "Vai fazer dez anos; Haverá de haver saídas",
+        "Muitos problemas tem havido: objeto direto, não sujeito"
+      ]
+    },
+    {
+      "title": "Verbos que concordam",
+      "points": [
+        "Existir/ocorrer são normais: concordam com sujeito",
+        "Devem existir saídas; muitos problemas têm ocorrido",
+        "Haver auxiliar de verbo normal também concorda",
+        "Haverão de existir saídas; alunos haviam estudado",
+        "Antes de pluralizar: sentido? sujeito ou objeto direto?"
+      ]
+    }
+  ]
+}

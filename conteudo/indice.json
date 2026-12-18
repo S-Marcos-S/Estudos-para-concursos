@@ -1,0 +1,1862 @@
+{
+  "contagens": {
+    "aulas_flashcards": 256,
+    "aulas_em_voz": 7,
+    "mapas_mentais": 233,
+    "concursos_disponiveis": 32,
+    "frases": 10,
+    "aulas_com_questoes": 4
+  },
+  "aulas_flashcards": [
+    {
+      "id": "fl-103zal9",
+      "grupo": "ENEM · Biologia",
+      "tema": "01 - Origem da Vida",
+      "titulo": "01 - Origem da Vida",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-103zal9-01-origem-da-vida.md"
+    },
+    {
+      "id": "fl-5ly0u1",
+      "grupo": "ENEM · Biologia",
+      "tema": "02 - Ecologia",
+      "titulo": "02 - Ecologia",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-5ly0u1-02-ecologia.md"
+    },
+    {
+      "id": "fl-fsa7g",
+      "grupo": "ENEM · Biologia",
+      "tema": "03 - Água, Sais minerais, Glicídios e Lipídios",
+      "titulo": "03 - Água, Sais minerais, Glicídios e Lipídios",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-fsa7g-03-agua-sais-minerais-glicidios-e-lipidios.md"
+    },
+    {
+      "id": "fl-1yj178o",
+      "grupo": "ENEM · Biologia",
+      "tema": "05 - Citologia",
+      "titulo": "05 - Citologia",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-1yj178o-05-citologia.md"
+    },
+    {
+      "id": "fl-1jc9bwe",
+      "grupo": "ENEM · Biologia",
+      "tema": "06 - Metabolismo celular",
+      "titulo": "06 - Metabolismo celular",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-1jc9bwe-06-metabolismo-celular.md"
+    },
+    {
+      "id": "fl-5d046f",
+      "grupo": "ENEM · Biologia",
+      "tema": "07 - Ciclo celular",
+      "titulo": "07 - Ciclo celular",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-5d046f-07-ciclo-celular.md"
+    },
+    {
+      "id": "fl-yo2cyu",
+      "grupo": "ENEM · Biologia",
+      "tema": "08 - Embriologia",
+      "titulo": "08 - Embriologia",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-yo2cyu-08-embriologia.md"
+    },
+    {
+      "id": "fl-13qnhzy",
+      "grupo": "ENEM · Biologia",
+      "tema": "09 - Introdução à histologia e tecido epitelial",
+      "titulo": "09 - Introdução à histologia e tecido epitelial",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-13qnhzy-09-introducao-a-histologia-e-tecido-epitelial.md"
+    },
+    {
+      "id": "fl-19uafie",
+      "grupo": "ENEM · Biologia",
+      "tema": "10 - Tecido conjuntivo",
+      "titulo": "10 - Tecido conjuntivo",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-19uafie-10-tecido-conjuntivo.md"
+    },
+    {
+      "id": "fl-1dwq7e1",
+      "grupo": "ENEM · Biologia",
+      "tema": "11 - Tecido Muscular e Nervoso",
+      "titulo": "11 - Tecido Muscular e Nervoso",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-1dwq7e1-11-tecido-muscular-e-nervoso.md"
+    },
+    {
+      "id": "fl-c3eorv",
+      "grupo": "ENEM · Biologia",
+      "tema": "12 - Sistema circulatório",
+      "titulo": "12 - Sistema circulatório",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-c3eorv-12-sistema-circulatorio.md"
+    },
+    {
+      "id": "fl-1xnucdh",
+      "grupo": "ENEM · Biologia",
+      "tema": "13 - Sistema respiratório",
+      "titulo": "13 - Sistema respiratório",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-1xnucdh-13-sistema-respiratorio.md"
+    },
+    {
+      "id": "fl-ein0ic",
+      "grupo": "ENEM · Biologia",
+      "tema": "14 - Sistema endócrino",
+      "titulo": "14 - Sistema endócrino",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-ein0ic-14-sistema-endocrino.md"
+    },
+    {
+      "id": "fl-ykny2h",
+      "grupo": "ENEM · Biologia",
+      "tema": "15 - Sistema urinário",
+      "titulo": "15 - Sistema urinário",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-ykny2h-15-sistema-urinario.md"
+    },
+    {
+      "id": "fl-h0if9b",
+      "grupo": "ENEM · Biologia",
+      "tema": "16 - Sistema reprodutor e métodos contraceptivos",
+      "titulo": "16 - Sistema reprodutor e métodos contraceptivos",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-h0if9b-16-sistema-reprodutor-e-metodos-contraceptivos.md"
+    },
+    {
+      "id": "fl-1lxsgs6",
+      "grupo": "ENEM · Biologia",
+      "tema": "17 - Genética",
+      "titulo": "17 - Genética",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-1lxsgs6-17-genetica.md"
+    },
+    {
+      "id": "fl-jvqj70",
+      "grupo": "ENEM · Biologia",
+      "tema": "18 - Vírus",
+      "titulo": "18 - Vírus",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-jvqj70-18-virus.md"
+    },
+    {
+      "id": "fl-td4c2n",
+      "grupo": "ENEM · Biologia",
+      "tema": "19 - Reino Monera",
+      "titulo": "19 - Reino Monera",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-td4c2n-19-reino-monera.md"
+    },
+    {
+      "id": "fl-e4nj6l",
+      "grupo": "ENEM · Biologia",
+      "tema": "20 - Reino Protista",
+      "titulo": "20 - Reino Protista",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-e4nj6l-20-reino-protista.md"
+    },
+    {
+      "id": "fl-l26ag3",
+      "grupo": "ENEM · Biologia",
+      "tema": "21 - Reino Fungi",
+      "titulo": "21 - Reino Fungi",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-l26ag3-21-reino-fungi.md"
+    },
+    {
+      "id": "fl-1rba7jg",
+      "grupo": "ENEM · Biologia",
+      "tema": "22 - Reino Plantae",
+      "titulo": "22 - Reino Plantae",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-1rba7jg-22-reino-plantae.md"
+    },
+    {
+      "id": "fl-19ebxya",
+      "grupo": "ENEM · Biologia",
+      "tema": "23 - Reino Animalia - De Poríferos a Cordados Agnatos",
+      "titulo": "23 - Reino Animalia - De Poríferos a Cordados Agnatos",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-19ebxya-23-reino-animalia-de-poriferos-a-cordados-agnatos.md"
+    },
+    {
+      "id": "fl-jhtx4w",
+      "grupo": "ENEM · Biologia",
+      "tema": "24 - Reino Animalia - Cordados Gnatostomados",
+      "titulo": "24 - Reino Animalia - Cordados Gnatostomados",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-jhtx4w-24-reino-animalia-cordados-gnatostomados.md"
+    },
+    {
+      "id": "fl-mfjby0",
+      "grupo": "ENEM · Biologia",
+      "tema": "4 - Proteínas e vitaminas",
+      "titulo": "4 - Proteínas e vitaminas",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-mfjby0-4-proteinas-e-vitaminas.md"
+    },
+    {
+      "id": "fl-171tueh",
+      "grupo": "ENEM · Biologia",
+      "tema": "EVOLUÇÃO",
+      "titulo": "EVOLUÇÃO",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-171tueh-evolucao.md"
+    },
+    {
+      "id": "fl-gtjkq9",
+      "grupo": "ENEM · Biologia",
+      "tema": "GENÉTICA",
+      "titulo": "GENÉTICA",
+      "arquivo": "conteudo/aulas-flashcards/enem-biologia/fl-gtjkq9-genetica.md"
+    },
+    {
+      "id": "fl-zdlgb4",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "1 - Filosofia Pré-Socrática e Clássica",
+      "titulo": "1 - Filosofia Pré-Socrática e Clássica",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-zdlgb4-1-filosofia-pre-socratica-e-classica.md"
+    },
+    {
+      "id": "fl-npoue1",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "1 - Teoria Sociológica",
+      "titulo": "1 - Teoria Sociológica",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-npoue1-1-teoria-sociologica.md"
+    },
+    {
+      "id": "fl-1ofvmop",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "2 - Cultura e Instituições Sociais",
+      "titulo": "2 - Cultura e Instituições Sociais",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-1ofvmop-2-cultura-e-instituicoes-sociais.md"
+    },
+    {
+      "id": "fl-36k8wr",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "2 - Teoria do Conhecimento e Filosofia Helenística",
+      "titulo": "2 - Teoria do Conhecimento e Filosofia Helenística",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-36k8wr-2-teoria-do-conhecimento-e-filosofia-helenistica.md"
+    },
+    {
+      "id": "fl-r5m4tg",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "3 - Filosofia Medieval",
+      "titulo": "3 - Filosofia Medieval",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-r5m4tg-3-filosofia-medieval.md"
+    },
+    {
+      "id": "fl-16a47rh",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "3 - Relações Sociais no Capitalismo",
+      "titulo": "3 - Relações Sociais no Capitalismo",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-16a47rh-3-relacoes-sociais-no-capitalismo.md"
+    },
+    {
+      "id": "fl-86bpxu",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "4 - Filosofia Moderna",
+      "titulo": "4 - Filosofia Moderna",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-86bpxu-4-filosofia-moderna.md"
+    },
+    {
+      "id": "fl-52igeb",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "4 - Política",
+      "titulo": "4 - Política",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-52igeb-4-politica.md"
+    },
+    {
+      "id": "fl-zoi3jj",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "5 - Iluminismo",
+      "titulo": "5 - Iluminismo",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-zoi3jj-5-iluminismo.md"
+    },
+    {
+      "id": "fl-p6hafl",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "5 - Sociedade Brasileira e Movimentos Sociais",
+      "titulo": "5 - Sociedade Brasileira e Movimentos Sociais",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-p6hafl-5-sociedade-brasileira-e-movimentos-sociais.md"
+    },
+    {
+      "id": "fl-18sw6tn",
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "tema": "6 - Filosofia Contemporânea",
+      "titulo": "6 - Filosofia Contemporânea",
+      "arquivo": "conteudo/aulas-flashcards/enem-filosofia-e-sociologia/fl-18sw6tn-6-filosofia-contemporanea.md"
+    },
+    {
+      "id": "fl-8dtals",
+      "grupo": "ENEM · Física",
+      "tema": "01 - Introdução à Mecânica",
+      "titulo": "01 - Introdução à Mecânica",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-8dtals-01-introducao-a-mecanica.md"
+    },
+    {
+      "id": "fl-1c3149w",
+      "grupo": "ENEM · Física",
+      "tema": "02 - Dinâmica Teoria",
+      "titulo": "02 - Dinâmica Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1c3149w-02-dinamica-teoria.md"
+    },
+    {
+      "id": "fl-1vfl5tt",
+      "grupo": "ENEM · Física",
+      "tema": "03 - Hidrostática Teoria",
+      "titulo": "03 - Hidrostática Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1vfl5tt-03-hidrostatica-teoria.md"
+    },
+    {
+      "id": "fl-1s1zxf9",
+      "grupo": "ENEM · Física",
+      "tema": "04 - Termologia Fórmulas",
+      "titulo": "04 - Termologia Fórmulas",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1s1zxf9-04-termologia-formulas.md"
+    },
+    {
+      "id": "fl-rw3mrg",
+      "grupo": "ENEM · Física",
+      "tema": "04 - Termometria Teoria",
+      "titulo": "04 - Termometria Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-rw3mrg-04-termometria-teoria.md"
+    },
+    {
+      "id": "fl-ahy6z2",
+      "grupo": "ENEM · Física",
+      "tema": "05 - Calorimetria e Gases Teoria",
+      "titulo": "05 - Calorimetria e Gases Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-ahy6z2-05-calorimetria-e-gases-teoria.md"
+    },
+    {
+      "id": "fl-oo0enm",
+      "grupo": "ENEM · Física",
+      "tema": "07 - Dilatação e Propagação de Calor Teoria",
+      "titulo": "07 - Dilatação e Propagação de Calor Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-oo0enm-07-dilatacao-e-propagacao-de-calor-teoria.md"
+    },
+    {
+      "id": "fl-1vtb1fb",
+      "grupo": "ENEM · Física",
+      "tema": "08 - Gravitação Universal",
+      "titulo": "08 - Gravitação Universal",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1vtb1fb-08-gravitacao-universal.md"
+    },
+    {
+      "id": "fl-1s6brko",
+      "grupo": "ENEM · Física",
+      "tema": "10 - Termologia - Termodinâmica",
+      "titulo": "10 - Termologia - Termodinâmica",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1s6brko-10-termologia-termodinamica.md"
+    },
+    {
+      "id": "fl-nnnu4p",
+      "grupo": "ENEM · Física",
+      "tema": "11 - Eletrostática Teoria",
+      "titulo": "11 - Eletrostática Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-nnnu4p-11-eletrostatica-teoria.md"
+    },
+    {
+      "id": "fl-1smwl7q",
+      "grupo": "ENEM · Física",
+      "tema": "12 - Óptica Teoria",
+      "titulo": "12 - Óptica Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1smwl7q-12-optica-teoria.md"
+    },
+    {
+      "id": "fl-1c2vtry",
+      "grupo": "ENEM · Física",
+      "tema": "14 - Eletrodinâmica Teoria",
+      "titulo": "14 - Eletrodinâmica Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1c2vtry-14-eletrodinamica-teoria.md"
+    },
+    {
+      "id": "fl-1jv4ovo",
+      "grupo": "ENEM · Física",
+      "tema": "15 - Eletromagnetismo Teoria",
+      "titulo": "15 - Eletromagnetismo Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1jv4ovo-15-eletromagnetismo-teoria.md"
+    },
+    {
+      "id": "fl-v0cb8j",
+      "grupo": "ENEM · Física",
+      "tema": "16 - Física Moderna Teoria",
+      "titulo": "16 - Física Moderna Teoria",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-v0cb8j-16-fisica-moderna-teoria.md"
+    },
+    {
+      "id": "fl-5ckl57",
+      "grupo": "ENEM · Física",
+      "tema": "CALOR",
+      "titulo": "CALOR",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-5ckl57-calor.md"
+    },
+    {
+      "id": "fl-15yt2qv",
+      "grupo": "ENEM · Física",
+      "tema": "ELETROMAGNETISMO",
+      "titulo": "ELETROMAGNETISMO",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-15yt2qv-eletromagnetismo.md"
+    },
+    {
+      "id": "fl-1cgirwm",
+      "grupo": "ENEM · Física",
+      "tema": "ELETROSTÁTICA",
+      "titulo": "ELETROSTÁTICA",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1cgirwm-eletrostatica.md"
+    },
+    {
+      "id": "fl-1mx12d6",
+      "grupo": "ENEM · Física",
+      "tema": "ONDULATÓRIA",
+      "titulo": "ONDULATÓRIA",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1mx12d6-ondulatoria.md"
+    },
+    {
+      "id": "fl-1rkb1n1",
+      "grupo": "ENEM · Física",
+      "tema": "REFRAÇÃO",
+      "titulo": "REFRAÇÃO",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-1rkb1n1-refracao.md"
+    },
+    {
+      "id": "fl-pgqka0",
+      "grupo": "ENEM · Física",
+      "tema": "TERMODINÂMICA",
+      "titulo": "TERMODINÂMICA",
+      "arquivo": "conteudo/aulas-flashcards/enem-fisica/fl-pgqka0-termodinamica.md"
+    },
+    {
+      "id": "fl-nurg00",
+      "grupo": "ENEM · Geografia",
+      "tema": "1 - Capitalismo e Processo de Industrialização",
+      "titulo": "1 - Capitalismo e Processo de Industrialização",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-nurg00-1-capitalismo-e-processo-de-industrializacao.md"
+    },
+    {
+      "id": "fl-d7u2hs",
+      "grupo": "ENEM · Geografia",
+      "tema": "10 - Estrutura Terrestre - Atmosfera",
+      "titulo": "10 - Estrutura Terrestre - Atmosfera",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-d7u2hs-10-estrutura-terrestre-atmosfera.md"
+    },
+    {
+      "id": "fl-4hl1mp",
+      "grupo": "ENEM · Geografia",
+      "tema": "11 - Problemas Ambientais",
+      "titulo": "11 - Problemas Ambientais",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-4hl1mp-11-problemas-ambientais.md"
+    },
+    {
+      "id": "fl-1anwhyh",
+      "grupo": "ENEM · Geografia",
+      "tema": "12 - Regiões Brasileiras - Centro-Oeste e Nordeste",
+      "titulo": "12 - Regiões Brasileiras - Centro-Oeste e Nordeste",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-1anwhyh-12-regioes-brasileiras-centro-oeste-e-nordeste.md"
+    },
+    {
+      "id": "fl-cnqf9t",
+      "grupo": "ENEM · Geografia",
+      "tema": "13 - Regiões Brasileiras - Norte, Sudeste e Sul",
+      "titulo": "13 - Regiões Brasileiras - Norte, Sudeste e Sul",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-cnqf9t-13-regioes-brasileiras-norte-sudeste-e-sul.md"
+    },
+    {
+      "id": "fl-ipbir1",
+      "grupo": "ENEM · Geografia",
+      "tema": "2 - Processos Migratórios e de Urbanização",
+      "titulo": "2 - Processos Migratórios e de Urbanização",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-ipbir1-2-processos-migratorios-e-de-urbanizacao.md"
+    },
+    {
+      "id": "fl-11ethnr",
+      "grupo": "ENEM · Geografia",
+      "tema": "3 - Globalização e Geopolítica",
+      "titulo": "3 - Globalização e Geopolítica",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-11ethnr-3-globalizacao-e-geopolitica.md"
+    },
+    {
+      "id": "fl-11tc53l",
+      "grupo": "ENEM · Geografia",
+      "tema": "4 - O Meio Ambiente Brasileiro - Aspectos Introdutórios e Relevo",
+      "titulo": "4 - O Meio Ambiente Brasileiro - Aspectos Introdutórios e Relevo",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-11tc53l-4-o-meio-ambiente-brasileiro-aspectos-introdutorios-e-relevo.md"
+    },
+    {
+      "id": "fl-3sgq11",
+      "grupo": "ENEM · Geografia",
+      "tema": "5 - O Meio Ambiente Brasileiro - Vegetação e Clima",
+      "titulo": "5 - O Meio Ambiente Brasileiro - Vegetação e Clima",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-3sgq11-5-o-meio-ambiente-brasileiro-vegetacao-e-clima.md"
+    },
+    {
+      "id": "fl-1r7jxb4",
+      "grupo": "ENEM · Geografia",
+      "tema": "6 - Meio Ambiente do Mundo",
+      "titulo": "6 - Meio Ambiente do Mundo",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-1r7jxb4-6-meio-ambiente-do-mundo.md"
+    },
+    {
+      "id": "fl-10ndktg",
+      "grupo": "ENEM · Geografia",
+      "tema": "8 - Estrutura Terrestre - Litosfera",
+      "titulo": "8 - Estrutura Terrestre - Litosfera",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-10ndktg-8-estrutura-terrestre-litosfera.md"
+    },
+    {
+      "id": "fl-qzwpkj",
+      "grupo": "ENEM · Geografia",
+      "tema": "9 - Estrutura Terrestre - Hidrosfera",
+      "titulo": "9 - Estrutura Terrestre - Hidrosfera",
+      "arquivo": "conteudo/aulas-flashcards/enem-geografia/fl-qzwpkj-9-estrutura-terrestre-hidrosfera.md"
+    },
+    {
+      "id": "fl-f0ghas",
+      "grupo": "ENEM · História",
+      "tema": "01 - Mundo Antigo ao Feudalismo",
+      "titulo": "01 - Mundo Antigo ao Feudalismo",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-f0ghas-01-mundo-antigo-ao-feudalismo.md"
+    },
+    {
+      "id": "fl-1jxo3lj",
+      "grupo": "ENEM · História",
+      "tema": "02 - Renascimento e Reforma Protestante",
+      "titulo": "02 - Renascimento e Reforma Protestante",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-1jxo3lj-02-renascimento-e-reforma-protestante.md"
+    },
+    {
+      "id": "fl-1p66q93",
+      "grupo": "ENEM · História",
+      "tema": "03 - Absolutismo, Mercantilismo e Expansão Marítima",
+      "titulo": "03 - Absolutismo, Mercantilismo e Expansão Marítima",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-1p66q93-03-absolutismo-mercantilismo-e-expansao-maritima.md"
+    },
+    {
+      "id": "fl-q7lee8",
+      "grupo": "ENEM · História",
+      "tema": "04 - Revolução Inglesa",
+      "titulo": "04 - Revolução Inglesa",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-q7lee8-04-revolucao-inglesa.md"
+    },
+    {
+      "id": "fl-lfqxag",
+      "grupo": "ENEM · História",
+      "tema": "05 - Iluminismo e Independência dos EUA",
+      "titulo": "05 - Iluminismo e Independência dos EUA",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-lfqxag-05-iluminismo-e-independencia-dos-eua.md"
+    },
+    {
+      "id": "fl-uq59pw",
+      "grupo": "ENEM · História",
+      "tema": "06 - Revolução Francesa",
+      "titulo": "06 - Revolução Francesa",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-uq59pw-06-revolucao-francesa.md"
+    },
+    {
+      "id": "fl-ilofad",
+      "grupo": "ENEM · História",
+      "tema": "07 - América Colonial",
+      "titulo": "07 - América Colonial",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-ilofad-07-america-colonial.md"
+    },
+    {
+      "id": "fl-4rieju",
+      "grupo": "ENEM · História",
+      "tema": "08 - Mineração e Movimentos Separatistas",
+      "titulo": "08 - Mineração e Movimentos Separatistas",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-4rieju-08-mineracao-e-movimentos-separatistas.md"
+    },
+    {
+      "id": "fl-wnts84",
+      "grupo": "ENEM · História",
+      "tema": "09 - O Processo de Independência",
+      "titulo": "09 - O Processo de Independência",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-wnts84-09-o-processo-de-independencia.md"
+    },
+    {
+      "id": "fl-2fetw6",
+      "grupo": "ENEM · História",
+      "tema": "10 - Primeiro Reinado e Período Regencial",
+      "titulo": "10 - Primeiro Reinado e Período Regencial",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-2fetw6-10-primeiro-reinado-e-periodo-regencial.md"
+    },
+    {
+      "id": "fl-1pqq1a",
+      "grupo": "ENEM · História",
+      "tema": "11 - Segundo Reinado",
+      "titulo": "11 - Segundo Reinado",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-1pqq1a-11-segundo-reinado.md"
+    },
+    {
+      "id": "fl-1tkzlhs",
+      "grupo": "ENEM · História",
+      "tema": "12 - República Velha",
+      "titulo": "12 - República Velha",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-1tkzlhs-12-republica-velha.md"
+    },
+    {
+      "id": "fl-kcsre8",
+      "grupo": "ENEM · História",
+      "tema": "13 - A Era Vargas",
+      "titulo": "13 - A Era Vargas",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-kcsre8-13-a-era-vargas.md"
+    },
+    {
+      "id": "fl-8gm1ly",
+      "grupo": "ENEM · História",
+      "tema": "14 - Primeira Guerra Mundial e Revolução Russa",
+      "titulo": "14 - Primeira Guerra Mundial e Revolução Russa",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-8gm1ly-14-primeira-guerra-mundial-e-revolucao-russa.md"
+    },
+    {
+      "id": "fl-dxlesg",
+      "grupo": "ENEM · História",
+      "tema": "15 - Regimes Totalitários e Segunda Guerra Mundial",
+      "titulo": "15 - Regimes Totalitários e Segunda Guerra Mundial",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-dxlesg-15-regimes-totalitarios-e-segunda-guerra-mundial.md"
+    },
+    {
+      "id": "fl-1ao2ikr",
+      "grupo": "ENEM · História",
+      "tema": "16 - Mundo Pós Guerra",
+      "titulo": "16 - Mundo Pós Guerra",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-1ao2ikr-16-mundo-pos-guerra.md"
+    },
+    {
+      "id": "fl-lk0lca",
+      "grupo": "ENEM · História",
+      "tema": "17 - República Populista",
+      "titulo": "17 - República Populista",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-lk0lca-17-republica-populista.md"
+    },
+    {
+      "id": "fl-ig31lw",
+      "grupo": "ENEM · História",
+      "tema": "18 - Período Militar",
+      "titulo": "18 - Período Militar",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-ig31lw-18-periodo-militar.md"
+    },
+    {
+      "id": "fl-yia16x",
+      "grupo": "ENEM · História",
+      "tema": "19 - Nova República",
+      "titulo": "19 - Nova República",
+      "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-yia16x-19-nova-republica.md"
+    },
+    {
+      "id": "fl-wypcce",
+      "grupo": "ENEM · Matemática",
+      "tema": "1 - Conjuntos e Funções de 1º e 2º grau",
+      "titulo": "1 - Conjuntos e Funções de 1º e 2º grau",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-wypcce-1-conjuntos-e-funcoes-de-1o-e-2o-grau.md"
+    },
+    {
+      "id": "fl-1lwrvx3",
+      "grupo": "ENEM · Matemática",
+      "tema": "10 - Matrizes e Sistemas Lineares",
+      "titulo": "10 - Matrizes e Sistemas Lineares",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-1lwrvx3-10-matrizes-e-sistemas-lineares.md"
+    },
+    {
+      "id": "fl-oe83wp",
+      "grupo": "ENEM · Matemática",
+      "tema": "10 - Trigonometria",
+      "titulo": "10 - Trigonometria",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-oe83wp-10-trigonometria.md"
+    },
+    {
+      "id": "fl-1bf7hbb",
+      "grupo": "ENEM · Matemática",
+      "tema": "2 - Progressão Aritmética e Geométrica",
+      "titulo": "2 - Progressão Aritmética e Geométrica",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-1bf7hbb-2-progressao-aritmetica-e-geometrica.md"
+    },
+    {
+      "id": "fl-1p7al1s",
+      "grupo": "ENEM · Matemática",
+      "tema": "3 - Análise Combinatória, Probabilidade e Proporcionalidade",
+      "titulo": "3 - Análise Combinatória, Probabilidade e Proporcionalidade",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-1p7al1s-3-analise-combinatoria-probabilidade-e-proporcionalidade.md"
+    },
+    {
+      "id": "fl-1ylfhau",
+      "grupo": "ENEM · Matemática",
+      "tema": "4 - Porcentagem e Matemática Financeira",
+      "titulo": "4 - Porcentagem e Matemática Financeira",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-1ylfhau-4-porcentagem-e-matematica-financeira.md"
+    },
+    {
+      "id": "fl-1gtaxct",
+      "grupo": "ENEM · Matemática",
+      "tema": "5 - Estatística",
+      "titulo": "5 - Estatística",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-1gtaxct-5-estatistica.md"
+    },
+    {
+      "id": "fl-f7e16k",
+      "grupo": "ENEM · Matemática",
+      "tema": "5 - Gráficos e Estatística",
+      "titulo": "5 - Gráficos e Estatística",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-f7e16k-5-graficos-e-estatistica.md"
+    },
+    {
+      "id": "fl-1saef52",
+      "grupo": "ENEM · Matemática",
+      "tema": "6 - Logaritmo",
+      "titulo": "6 - Logaritmo",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-1saef52-6-logaritmo.md"
+    },
+    {
+      "id": "fl-5qdcr3",
+      "grupo": "ENEM · Matemática",
+      "tema": "6 - Logaritmos",
+      "titulo": "6 - Logaritmos",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-5qdcr3-6-logaritmos.md"
+    },
+    {
+      "id": "fl-1it1j98",
+      "grupo": "ENEM · Matemática",
+      "tema": "7 - Geometria Plana",
+      "titulo": "7 - Geometria Plana",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-1it1j98-7-geometria-plana.md"
+    },
+    {
+      "id": "fl-a7gwbl",
+      "grupo": "ENEM · Matemática",
+      "tema": "7 - Geometria Plana e Analítica",
+      "titulo": "7 - Geometria Plana e Analítica",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-a7gwbl-7-geometria-plana-e-analitica.md"
+    },
+    {
+      "id": "fl-16uohsp",
+      "grupo": "ENEM · Matemática",
+      "tema": "8 - Geometria Analítica",
+      "titulo": "8 - Geometria Analítica",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-16uohsp-8-geometria-analitica.md"
+    },
+    {
+      "id": "fl-v4aqkz",
+      "grupo": "ENEM · Matemática",
+      "tema": "8 - Geometria Espacial",
+      "titulo": "8 - Geometria Espacial",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-v4aqkz-8-geometria-espacial.md"
+    },
+    {
+      "id": "fl-yyiyx2",
+      "grupo": "ENEM · Matemática",
+      "tema": "9 - Geometria Espacial",
+      "titulo": "9 - Geometria Espacial",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-yyiyx2-9-geometria-espacial.md"
+    },
+    {
+      "id": "fl-itskmx",
+      "grupo": "ENEM · Matemática",
+      "tema": "9 - Trigonometria",
+      "titulo": "9 - Trigonometria",
+      "arquivo": "conteudo/aulas-flashcards/enem-matematica/fl-itskmx-9-trigonometria.md"
+    },
+    {
+      "id": "fl-1mwg767",
+      "grupo": "ENEM · Química",
+      "tema": "1 - Aspectos macroscópicos",
+      "titulo": "1 - Aspectos macroscópicos",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1mwg767-1-aspectos-macroscopicos.md"
+    },
+    {
+      "id": "fl-1qbxwbb",
+      "grupo": "ENEM · Química",
+      "tema": "1 - Cinética química",
+      "titulo": "1 - Cinética química",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1qbxwbb-1-cinetica-quimica.md"
+    },
+    {
+      "id": "fl-1stt8a4",
+      "grupo": "ENEM · Química",
+      "tema": "10 - Radioatividade",
+      "titulo": "10 - Radioatividade",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1stt8a4-10-radioatividade.md"
+    },
+    {
+      "id": "fl-v3g5di",
+      "grupo": "ENEM · Química",
+      "tema": "11 - Química Orgânica I",
+      "titulo": "11 - Química Orgânica I",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-v3g5di-11-quimica-organica-i.md"
+    },
+    {
+      "id": "fl-depec0",
+      "grupo": "ENEM · Química",
+      "tema": "12 - Química Orgânica II",
+      "titulo": "12 - Química Orgânica II",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-depec0-12-quimica-organica-ii.md"
+    },
+    {
+      "id": "fl-lhenj0",
+      "grupo": "ENEM · Química",
+      "tema": "2 - Atomística e Eletrosfera",
+      "titulo": "2 - Atomística e Eletrosfera",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-lhenj0-2-atomistica-e-eletrosfera.md"
+    },
+    {
+      "id": "fl-7xykvn",
+      "grupo": "ENEM · Química",
+      "tema": "2 - Equilíbrio químico",
+      "titulo": "2 - Equilíbrio químico",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-7xykvn-2-equilibrio-quimico.md"
+    },
+    {
+      "id": "fl-17j3gkj",
+      "grupo": "ENEM · Química",
+      "tema": "3 - Classificação e Propriedades periódicas",
+      "titulo": "3 - Classificação e Propriedades periódicas",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-17j3gkj-3-classificacao-e-propriedades-periodicas.md"
+    },
+    {
+      "id": "fl-1u01y9j",
+      "grupo": "ENEM · Química",
+      "tema": "3 - Estequiometria",
+      "titulo": "3 - Estequiometria",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1u01y9j-3-estequiometria.md"
+    },
+    {
+      "id": "fl-3wz5ag",
+      "grupo": "ENEM · Química",
+      "tema": "4 - Ligações químicas",
+      "titulo": "4 - Ligações químicas",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-3wz5ag-4-ligacoes-quimicas.md"
+    },
+    {
+      "id": "fl-1u5yvmb",
+      "grupo": "ENEM · Química",
+      "tema": "4 - Radioatividade",
+      "titulo": "4 - Radioatividade",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1u5yvmb-4-radioatividade.md"
+    },
+    {
+      "id": "fl-d41lt4",
+      "grupo": "ENEM · Química",
+      "tema": "5 - Funções inorgânicas",
+      "titulo": "5 - Funções inorgânicas",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-d41lt4-5-funcoes-inorganicas.md"
+    },
+    {
+      "id": "fl-xhve2z",
+      "grupo": "ENEM · Química",
+      "tema": "5 - Soluções",
+      "titulo": "5 - Soluções",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-xhve2z-5-solucoes.md"
+    },
+    {
+      "id": "fl-1yizyy",
+      "grupo": "ENEM · Química",
+      "tema": "6 - Reações Químicas e Balanceamento",
+      "titulo": "6 - Reações Químicas e Balanceamento",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1yizyy-6-reacoes-quimicas-e-balanceamento.md"
+    },
+    {
+      "id": "fl-xffng6",
+      "grupo": "ENEM · Química",
+      "tema": "7 - Termoquímica e Cinética Química",
+      "titulo": "7 - Termoquímica e Cinética Química",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-xffng6-7-termoquimica-e-cinetica-quimica.md"
+    },
+    {
+      "id": "fl-16tl7l8",
+      "grupo": "ENEM · Química",
+      "tema": "8 - Equilíbrio Químico e Iônico",
+      "titulo": "8 - Equilíbrio Químico e Iônico",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-16tl7l8-8-equilibrio-quimico-e-ionico.md"
+    },
+    {
+      "id": "fl-1k11o3g",
+      "grupo": "ENEM · Química",
+      "tema": "9 - Eletroquímica",
+      "titulo": "9 - Eletroquímica",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1k11o3g-9-eletroquimica.md"
+    },
+    {
+      "id": "fl-1j8fhkz",
+      "grupo": "ENEM · Química",
+      "tema": "CINÉTICA QUÍMICA",
+      "titulo": "CINÉTICA QUÍMICA",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1j8fhkz-cinetica-quimica.md"
+    },
+    {
+      "id": "fl-194qi97",
+      "grupo": "ENEM · Química",
+      "tema": "ISOMERIA",
+      "titulo": "ISOMERIA",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-194qi97-isomeria.md"
+    },
+    {
+      "id": "fl-1nuz3rm",
+      "grupo": "ENEM · Química",
+      "tema": "POLÍMEROS",
+      "titulo": "POLÍMEROS",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1nuz3rm-polimeros.md"
+    },
+    {
+      "id": "fl-14wvjsm",
+      "grupo": "ENEM · Química",
+      "tema": "PROPRIEDADES COLIGATIVAS",
+      "titulo": "PROPRIEDADES COLIGATIVAS",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-14wvjsm-propriedades-coligativas.md"
+    },
+    {
+      "id": "fl-1xfj1o4",
+      "grupo": "ENEM · Química",
+      "tema": "REAÇÕES ORGÂNICAS",
+      "titulo": "REAÇÕES ORGÂNICAS",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1xfj1o4-reacoes-organicas.md"
+    },
+    {
+      "id": "fl-1swbs3w",
+      "grupo": "ENEM · Química",
+      "tema": "SEPARAÇÃO DE MISTURAS",
+      "titulo": "SEPARAÇÃO DE MISTURAS",
+      "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1swbs3w-separacao-de-misturas.md"
+    },
+    {
+      "id": "fl-76d95e",
+      "grupo": "Português · Questões",
+      "tema": "02.02.1 - Acentuação Exercícios",
+      "titulo": "02.02.1 - Acentuação Exercícios",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-76d95e-02-02-1-acentuacao-exercicios.md"
+    },
+    {
+      "id": "fl-59whbi",
+      "grupo": "Português · Questões",
+      "tema": "02.2 – Acentuação Gráfica",
+      "titulo": "02.2 – Acentuação Gráfica",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-59whbi-02-2-acentuacao-grafica.md"
+    },
+    {
+      "id": "fl-10oo88c",
+      "grupo": "Português · Questões",
+      "tema": "02.3 – Ortografia",
+      "titulo": "02.3 – Ortografia",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-10oo88c-02-3-ortografia.md"
+    },
+    {
+      "id": "fl-1voee6x",
+      "grupo": "Português · Questões",
+      "tema": "02.4 – Emprego do Hífen",
+      "titulo": "02.4 – Emprego do Hífen",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-1voee6x-02-4-emprego-do-hifen.md"
+    },
+    {
+      "id": "fl-2kl3fc",
+      "grupo": "Português · Questões",
+      "tema": "02.4.1 - Emprego do Hífen Exercícios",
+      "titulo": "02.4.1 - Emprego do Hífen Exercícios",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-2kl3fc-02-4-1-emprego-do-hifen-exercicios.md"
+    },
+    {
+      "id": "fl-2da1nr",
+      "grupo": "Português · Questões",
+      "tema": "05.3 – Formas Nominais",
+      "titulo": "05.3 – Formas Nominais",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-2da1nr-05-3-formas-nominais.md"
+    },
+    {
+      "id": "fl-1g6ixib",
+      "grupo": "Português · Questões",
+      "tema": "05.5.2.2 – Tempos Primitivos e Derivados",
+      "titulo": "05.5.2.2 – Tempos Primitivos e Derivados",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-1g6ixib-05-5-2-2-tempos-primitivos-e-derivados.md"
+    },
+    {
+      "id": "fl-p7d9ex",
+      "grupo": "Português · Questões",
+      "tema": "05.5.2.2 – Tempos Primitivos e Derivados, Perguntas Inversas",
+      "titulo": "05.5.2.2 – Tempos Primitivos e Derivados, Perguntas Inversas",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-p7d9ex-05-5-2-2-tempos-primitivos-e-derivados-perguntas-inversas.md"
+    },
+    {
+      "id": "fl-lr5h55",
+      "grupo": "Português · Questões",
+      "tema": "05.5.2.3 – Tempos Compostos",
+      "titulo": "05.5.2.3 – Tempos Compostos",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-lr5h55-05-5-2-3-tempos-compostos.md"
+    },
+    {
+      "id": "fl-k0see1",
+      "grupo": "Português · Questões",
+      "tema": "05.5.2.4 – Emprego dos Modos e Tempos Verbais",
+      "titulo": "05.5.2.4 – Emprego dos Modos e Tempos Verbais",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-k0see1-05-5-2-4-emprego-dos-modos-e-tempos-verbais.md"
+    },
+    {
+      "id": "fl-6ul0jp",
+      "grupo": "Português · Questões",
+      "tema": "05.5.2.4 – Emprego dos Modos e Tempos Verbais, Perg. Inver.",
+      "titulo": "05.5.2.4 – Emprego dos Modos e Tempos Verbais, Perg. Inver.",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-6ul0jp-05-5-2-4-emprego-dos-modos-e-tempos-verbais-perg-inver.md"
+    },
+    {
+      "id": "fl-9ceu7b",
+      "grupo": "Português · Questões",
+      "tema": "05.5.2.5 – Correlação dos Tempos Verbais",
+      "titulo": "05.5.2.5 – Correlação dos Tempos Verbais",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-9ceu7b-05-5-2-5-correlacao-dos-tempos-verbais.md"
+    },
+    {
+      "id": "fl-haal43",
+      "grupo": "Português · Questões",
+      "tema": "05.5.2.6 – Verbos Notáveis",
+      "titulo": "05.5.2.6 – Verbos Notáveis",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-haal43-05-5-2-6-verbos-notaveis.md"
+    },
+    {
+      "id": "fl-xta0db",
+      "grupo": "Português · Questões",
+      "tema": "05.5.3 – Vozes Verbais",
+      "titulo": "05.5.3 – Vozes Verbais",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-xta0db-05-5-3-vozes-verbais.md"
+    },
+    {
+      "id": "fl-dwvbh1",
+      "grupo": "Português · Questões",
+      "tema": "06.2 - Sintaxe da Oração",
+      "titulo": "06.2 - Sintaxe da Oração",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-dwvbh1-06-2-sintaxe-da-oracao.md"
+    },
+    {
+      "id": "fl-1ss8mir",
+      "grupo": "Português · Questões",
+      "tema": "06.3 - Sujeito",
+      "titulo": "06.3 - Sujeito",
+      "arquivo": "conteudo/aulas-flashcards/portugues-questoes/fl-1ss8mir-06-3-sujeito.md"
+    },
+    {
+      "id": "fl-qf0jcp",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Agricultura",
+      "titulo": "Agricultura",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-qf0jcp-agricultura.md"
+    },
+    {
+      "id": "fl-1bhswo0",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "América",
+      "titulo": "América",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1bhswo0-america.md"
+    },
+    {
+      "id": "fl-fpx821",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Biomas",
+      "titulo": "Biomas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-fpx821-biomas.md"
+    },
+    {
+      "id": "fl-1ec2p48",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Brasil Império",
+      "titulo": "Brasil Império",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1ec2p48-brasil-imperio.md"
+    },
+    {
+      "id": "fl-82vr8",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Clima",
+      "titulo": "Clima",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-82vr8-clima.md"
+    },
+    {
+      "id": "fl-16pghmv",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Conceitos Básicos",
+      "titulo": "Conceitos Básicos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-16pghmv-conceitos-basicos.md"
+    },
+    {
+      "id": "fl-1ykjmxy",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Cultura",
+      "titulo": "Cultura",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1ykjmxy-cultura.md"
+    },
+    {
+      "id": "fl-aodyl9",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Ditadura Militar e Nova República",
+      "titulo": "Ditadura Militar e Nova República",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-aodyl9-ditadura-militar-e-nova-republica.md"
+    },
+    {
+      "id": "fl-1wwdev3",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Energia",
+      "titulo": "Energia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1wwdev3-energia.md"
+    },
+    {
+      "id": "fl-kjc24",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Era Vargas",
+      "titulo": "Era Vargas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-kjc24-era-vargas.md"
+    },
+    {
+      "id": "fl-1fdw6rz",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Escola Helênica",
+      "titulo": "Escola Helênica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1fdw6rz-escola-helenica.md"
+    },
+    {
+      "id": "fl-148l1xe",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Filosofia",
+      "titulo": "Filosofia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-148l1xe-filosofia.md"
+    },
+    {
+      "id": "fl-1jxsy1b",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Filosofia Contemporânea",
+      "titulo": "Filosofia Contemporânea",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1jxsy1b-filosofia-contemporanea.md"
+    },
+    {
+      "id": "fl-1g40w35",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Filosofia Medieval",
+      "titulo": "Filosofia Medieval",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1g40w35-filosofia-medieval.md"
+    },
+    {
+      "id": "fl-95alew",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Filosofia Moderna",
+      "titulo": "Filosofia Moderna",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-95alew-filosofia-moderna.md"
+    },
+    {
+      "id": "fl-14ppvfd",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Fuso Horário",
+      "titulo": "Fuso Horário",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-14ppvfd-fuso-horario.md"
+    },
+    {
+      "id": "fl-txtlfp",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Geografia",
+      "titulo": "Geografia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-txtlfp-geografia.md"
+    },
+    {
+      "id": "fl-jyljwx",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Geografia de Populações",
+      "titulo": "Geografia de Populações",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-jyljwx-geografia-de-populacoes.md"
+    },
+    {
+      "id": "fl-172bpgj",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Geologia",
+      "titulo": "Geologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-172bpgj-geologia.md"
+    },
+    {
+      "id": "fl-1f7hx0s",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Geopolítica",
+      "titulo": "Geopolítica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1f7hx0s-geopolitica.md"
+    },
+    {
+      "id": "fl-qbyenq",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Globalização",
+      "titulo": "Globalização",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-qbyenq-globalizacao.md"
+    },
+    {
+      "id": "fl-8ugic1",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Grécia E Roma",
+      "titulo": "Grécia E Roma",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-8ugic1-grecia-e-roma.md"
+    },
+    {
+      "id": "fl-15tnm86",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Hidrografia",
+      "titulo": "Hidrografia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-15tnm86-hidrografia.md"
+    },
+    {
+      "id": "fl-8ozobb",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "História",
+      "titulo": "História",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-8ozobb-historia.md"
+    },
+    {
+      "id": "fl-kmz9il",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "História Do Brasil",
+      "titulo": "História Do Brasil",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-kmz9il-historia-do-brasil.md"
+    },
+    {
+      "id": "fl-1ykxft",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Idade Moderna",
+      "titulo": "Idade Moderna",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1ykxft-idade-moderna.md"
+    },
+    {
+      "id": "fl-1chhbo7",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Idade Média",
+      "titulo": "Idade Média",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1chhbo7-idade-media.md"
+    },
+    {
+      "id": "fl-twl38l",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Imperialismo",
+      "titulo": "Imperialismo",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-twl38l-imperialismo.md"
+    },
+    {
+      "id": "fl-1xjo6sa",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Industrialização",
+      "titulo": "Industrialização",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1xjo6sa-industrializacao.md"
+    },
+    {
+      "id": "fl-t89va5",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Período Colonial",
+      "titulo": "Período Colonial",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-t89va5-periodo-colonial.md"
+    },
+    {
+      "id": "fl-satbef",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Política, Democracia, Cidadania, etc.",
+      "titulo": "Política, Democracia, Cidadania, etc.",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-satbef-politica-democracia-cidadania-etc.md"
+    },
+    {
+      "id": "fl-1ccdgy0",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Pre-Socraticos",
+      "titulo": "Pre-Socraticos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1ccdgy0-pre-socraticos.md"
+    },
+    {
+      "id": "fl-awjcns",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "REPERTORIO REDAÇÃO",
+      "titulo": "REPERTORIO REDAÇÃO",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-awjcns-repertorio-redacao.md"
+    },
+    {
+      "id": "fl-1pkl18o",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Regionalização",
+      "titulo": "Regionalização",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1pkl18o-regionalizacao.md"
+    },
+    {
+      "id": "fl-13ra85h",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Relevo",
+      "titulo": "Relevo",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-13ra85h-relevo.md"
+    },
+    {
+      "id": "fl-1j9l5h0",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Religião",
+      "titulo": "Religião",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1j9l5h0-religiao.md"
+    },
+    {
+      "id": "fl-9a3a7y",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "República até Ditadura",
+      "titulo": "República até Ditadura",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-9a3a7y-republica-ate-ditadura.md"
+    },
+    {
+      "id": "fl-zbxjnj",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Revolução Industrial",
+      "titulo": "Revolução Industrial",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-zbxjnj-revolucao-industrial.md"
+    },
+    {
+      "id": "fl-nqvq9f",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Sec XVIII (rev francesa, etc)",
+      "titulo": "Sec XVIII (rev francesa, etc)",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-nqvq9f-sec-xviii-rev-francesa-etc.md"
+    },
+    {
+      "id": "fl-wqvuvh",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Sociologia",
+      "titulo": "Sociologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-wqvuvh-sociologia.md"
+    },
+    {
+      "id": "fl-189nn3l",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Sociologia:Sociologia Contemporânea",
+      "titulo": "Sociologia:Sociologia Contemporânea",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-189nn3l-sociologia-sociologia-contemporanea.md"
+    },
+    {
+      "id": "fl-1sc9gy5",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Sofistas, Socrates, Platão e Aristoteles",
+      "titulo": "Sofistas, Socrates, Platão e Aristoteles",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1sc9gy5-sofistas-socrates-platao-e-aristoteles.md"
+    },
+    {
+      "id": "fl-1k19f9w",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Solos",
+      "titulo": "Solos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1k19f9w-solos.md"
+    },
+    {
+      "id": "fl-1wofdpg",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Século XIX",
+      "titulo": "Século XIX",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1wofdpg-seculo-xix.md"
+    },
+    {
+      "id": "fl-9ot8f6",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Século XX (MT IMPORTANTE)",
+      "titulo": "Século XX (MT IMPORTANTE)",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-9ot8f6-seculo-xx-mt-importante.md"
+    },
+    {
+      "id": "fl-13ouph5",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Transportes",
+      "titulo": "Transportes",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-13ouph5-transportes.md"
+    },
+    {
+      "id": "fl-1mhs63t",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "Urbanização",
+      "titulo": "Urbanização",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-1mhs63t-urbanizacao.md"
+    },
+    {
+      "id": "fl-19yssi9",
+      "grupo": "Vestibular · Ciências Humanas",
+      "tema": "VOCABULÁRIO",
+      "titulo": "VOCABULÁRIO",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-humanas/fl-19yssi9-vocabulario.md"
+    },
+    {
+      "id": "fl-oitvy3",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Acidez dos Compostos Orgânicos",
+      "titulo": "Acidez dos Compostos Orgânicos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-oitvy3-acidez-dos-compostos-organicos.md"
+    },
+    {
+      "id": "fl-1kbg0ue",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Animais",
+      "titulo": "Animais",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1kbg0ue-animais.md"
+    },
+    {
+      "id": "fl-ioldex",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Bases, Sais e Óxidos",
+      "titulo": "Bases, Sais e Óxidos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-ioldex-bases-sais-e-oxidos.md"
+    },
+    {
+      "id": "fl-1fej6hk",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Biologia",
+      "titulo": "Biologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1fej6hk-biologia.md"
+    },
+    {
+      "id": "fl-1uipyer",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Bioquímica",
+      "titulo": "Bioquímica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1uipyer-bioquimica.md"
+    },
+    {
+      "id": "fl-1vwz7t5",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Biotecnologia",
+      "titulo": "Biotecnologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1vwz7t5-biotecnologia.md"
+    },
+    {
+      "id": "fl-7kkkpm",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Botânica",
+      "titulo": "Botânica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-7kkkpm-botanica.md"
+    },
+    {
+      "id": "fl-1h02g1n",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Calorimetria + Dilatação",
+      "titulo": "Calorimetria + Dilatação",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1h02g1n-calorimetria-dilatacao.md"
+    },
+    {
+      "id": "fl-sy6yge",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Cinemática",
+      "titulo": "Cinemática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-sy6yge-cinematica.md"
+    },
+    {
+      "id": "fl-hem3ez",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Cinética Química",
+      "titulo": "Cinética Química",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-hem3ez-cinetica-quimica.md"
+    },
+    {
+      "id": "fl-14062rt",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Citologia",
+      "titulo": "Citologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-14062rt-citologia.md"
+    },
+    {
+      "id": "fl-13l7a4m",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Cálculos químicos",
+      "titulo": "Cálculos químicos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-13l7a4m-calculos-quimicos.md"
+    },
+    {
+      "id": "fl-1hx10ko",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Decorebas",
+      "titulo": "Decorebas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1hx10ko-decorebas.md"
+    },
+    {
+      "id": "fl-1hi1okf",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Dinâmica",
+      "titulo": "Dinâmica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1hi1okf-dinamica.md"
+    },
+    {
+      "id": "fl-9gocbr",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Distribuição eletronica e prop periódicas",
+      "titulo": "Distribuição eletronica e prop periódicas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-9gocbr-distribuicao-eletronica-e-prop-periodicas.md"
+    },
+    {
+      "id": "fl-f4fmup",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Doenças",
+      "titulo": "Doenças",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-f4fmup-doencas.md"
+    },
+    {
+      "id": "fl-22nxk5",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Ecologia",
+      "titulo": "Ecologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-22nxk5-ecologia.md"
+    },
+    {
+      "id": "fl-2d1jt8",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Eletrodinâmica",
+      "titulo": "Eletrodinâmica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-2d1jt8-eletrodinamica.md"
+    },
+    {
+      "id": "fl-1kj0g5n",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Eletromagnetismo",
+      "titulo": "Eletromagnetismo",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1kj0g5n-eletromagnetismo.md"
+    },
+    {
+      "id": "fl-1kezv14",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Eletroquímica",
+      "titulo": "Eletroquímica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1kezv14-eletroquimica.md"
+    },
+    {
+      "id": "fl-pds6lm",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Eletrostática",
+      "titulo": "Eletrostática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-pds6lm-eletrostatica.md"
+    },
+    {
+      "id": "fl-1ewlfeg",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Equilíbrio Químico",
+      "titulo": "Equilíbrio Químico",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1ewlfeg-equilibrio-quimico.md"
+    },
+    {
+      "id": "fl-pu5j5o",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Evolução",
+      "titulo": "Evolução",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-pu5j5o-evolucao.md"
+    },
+    {
+      "id": "fl-1xqjuzk",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Funções Orgânica",
+      "titulo": "Funções Orgânica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1xqjuzk-funcoes-organica.md"
+    },
+    {
+      "id": "fl-1guvupj",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Física",
+      "titulo": "Física",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1guvupj-fisica.md"
+    },
+    {
+      "id": "fl-yznj7l",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Física Moderna",
+      "titulo": "Física Moderna",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-yznj7l-fisica-moderna.md"
+    },
+    {
+      "id": "fl-umma2n",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Gases",
+      "titulo": "Gases",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-umma2n-gases.md"
+    },
+    {
+      "id": "fl-r5eeo",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Genética",
+      "titulo": "Genética",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-r5eeo-genetica.md"
+    },
+    {
+      "id": "fl-11ao1dn",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Gravitação",
+      "titulo": "Gravitação",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-11ao1dn-gravitacao.md"
+    },
+    {
+      "id": "fl-1gfc9vi",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Hidrocarbonetos",
+      "titulo": "Hidrocarbonetos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1gfc9vi-hidrocarbonetos.md"
+    },
+    {
+      "id": "fl-1mra5sd",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Hidrostática",
+      "titulo": "Hidrostática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1mra5sd-hidrostatica.md"
+    },
+    {
+      "id": "fl-z1mc2d",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Histologia",
+      "titulo": "Histologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-z1mc2d-histologia.md"
+    },
+    {
+      "id": "fl-1u24dvn",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Isomeria",
+      "titulo": "Isomeria",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1u24dvn-isomeria.md"
+    },
+    {
+      "id": "fl-1vbjdd3",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Ligações Químicas (A7,8,9)",
+      "titulo": "Ligações Químicas (A7,8,9)",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1vbjdd3-ligacoes-quimicas-a7-8-9.md"
+    },
+    {
+      "id": "fl-c2vax0",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Microbiologia",
+      "titulo": "Microbiologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-c2vax0-microbiologia.md"
+    },
+    {
+      "id": "fl-xc30fz",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Modelos Atômicos",
+      "titulo": "Modelos Atômicos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-xc30fz-modelos-atomicos.md"
+    },
+    {
+      "id": "fl-3bl14z",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Núcleo Celular",
+      "titulo": "Núcleo Celular",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-3bl14z-nucleo-celular.md"
+    },
+    {
+      "id": "fl-17jj9s1",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Ondas",
+      "titulo": "Ondas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-17jj9s1-ondas.md"
+    },
+    {
+      "id": "fl-13wzwcq",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Polímeros",
+      "titulo": "Polímeros",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-13wzwcq-polimeros.md"
+    },
+    {
+      "id": "fl-eiex45",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Propriedade dos Compostos Orgânicos [TOP PRIORITY]",
+      "titulo": "Propriedade dos Compostos Orgânicos [TOP PRIORITY]",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-eiex45-propriedade-dos-compostos-organicos-top-priority.md"
+    },
+    {
+      "id": "fl-6sux1u",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Questões Erradas CN",
+      "titulo": "Questões Erradas CN",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-6sux1u-questoes-erradas-cn.md"
+    },
+    {
+      "id": "fl-11t82vl",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Química",
+      "titulo": "Química",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-11t82vl-quimica.md"
+    },
+    {
+      "id": "fl-1p4pjwo",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Química Aplicada ao Cotidiano",
+      "titulo": "Química Aplicada ao Cotidiano",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1p4pjwo-quimica-aplicada-ao-cotidiano.md"
+    },
+    {
+      "id": "fl-61cpme",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Radioatividade",
+      "titulo": "Radioatividade",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-61cpme-radioatividade.md"
+    },
+    {
+      "id": "fl-od71m1",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Reações Inorgânicas",
+      "titulo": "Reações Inorgânicas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-od71m1-reacoes-inorganicas.md"
+    },
+    {
+      "id": "fl-1g67aq4",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Reações Orgânicas",
+      "titulo": "Reações Orgânicas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1g67aq4-reacoes-organicas.md"
+    },
+    {
+      "id": "fl-1p3ii5g",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Separação de misturas",
+      "titulo": "Separação de misturas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1p3ii5g-separacao-de-misturas.md"
+    },
+    {
+      "id": "fl-1q60948",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Sistemas Humanos",
+      "titulo": "Sistemas Humanos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1q60948-sistemas-humanos.md"
+    },
+    {
+      "id": "fl-1o0d58z",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Soluções",
+      "titulo": "Soluções",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1o0d58z-solucoes.md"
+    },
+    {
+      "id": "fl-17y5vuk",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Termodinâmica",
+      "titulo": "Termodinâmica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-17y5vuk-termodinamica.md"
+    },
+    {
+      "id": "fl-s17n7k",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Termologia + Calorimetria",
+      "titulo": "Termologia + Calorimetria",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-s17n7k-termologia-calorimetria.md"
+    },
+    {
+      "id": "fl-5ufauk",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Termoquimica",
+      "titulo": "Termoquimica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-5ufauk-termoquimica.md"
+    },
+    {
+      "id": "fl-1axwkx9",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Trabalho, Potência e Energia",
+      "titulo": "Trabalho, Potência e Energia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1axwkx9-trabalho-potencia-e-energia.md"
+    },
+    {
+      "id": "fl-mflslx",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Transformações, misturas, etc (INICIO FRENTE B)",
+      "titulo": "Transformações, misturas, etc (INICIO FRENTE B)",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-mflslx-transformacoes-misturas-etc-inicio-frente-b.md"
+    },
+    {
+      "id": "fl-13iauh2",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Zoologia",
+      "titulo": "Zoologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-13iauh2-zoologia.md"
+    },
+    {
+      "id": "fl-1eo5e69",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Ácidos",
+      "titulo": "Ácidos",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-1eo5e69-acidos.md"
+    },
+    {
+      "id": "fl-28tlky",
+      "grupo": "Vestibular · Ciências da Natureza",
+      "tema": "Óptica",
+      "titulo": "Óptica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-28tlky-optica.md"
+    },
+    {
+      "id": "fl-p4weev",
+      "grupo": "Vestibular · Matemática",
+      "tema": "1 - MAT",
+      "titulo": "1 - MAT",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-p4weev-1-mat.md"
+    },
+    {
+      "id": "fl-1ezasxk",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Análise Combinatória",
+      "titulo": "Análise Combinatória",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-1ezasxk-analise-combinatoria.md"
+    },
+    {
+      "id": "fl-a1jtfg",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Aritmética",
+      "titulo": "Aritmética",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-a1jtfg-aritmetica.md"
+    },
+    {
+      "id": "fl-9kbr0n",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Estatística",
+      "titulo": "Estatística",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-9kbr0n-estatistica.md"
+    },
+    {
+      "id": "fl-azxd2x",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Funções até quadrática",
+      "titulo": "Funções até quadrática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-azxd2x-funcoes-ate-quadratica.md"
+    },
+    {
+      "id": "fl-gr92g2",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Geometria",
+      "titulo": "Geometria",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-gr92g2-geometria.md"
+    },
+    {
+      "id": "fl-osikw4",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Geometria Analítica",
+      "titulo": "Geometria Analítica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-osikw4-geometria-analitica.md"
+    },
+    {
+      "id": "fl-13m2a9k",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Geometria Espacial",
+      "titulo": "Geometria Espacial",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-13m2a9k-geometria-espacial.md"
+    }
+  ],
+  "aulas_em_voz": [
+    {
+      "id": "voz-da-1",
+      "materia": "Direito Administrativo",
+      "tema": "Atos administrativos: requisitos, atributos e extinção",
+      "titulo": "Atos administrativos: requisitos, atributos e extinção",
+      "status": "ready",
+      "arquivo": "conteudo/aulas-em-voz/voz-da-1-atos-administrativos-requisitos-atributos-e-extincao.md"
+    },
+    {
+      "id": "voz-dc-1",
+      "materia": "Direito Constitucional",
+      "tema": "Direitos e garantias fundamentais (art. 5º da CF)",
+      "titulo": "Direitos e garantias fundamentais no artigo quinto",
+      "status": "ready",
+      "arquivo": "conteudo/aulas-em-voz/voz-dc-1-direitos-e-garantias-fundamentais-art-5o-da-cf.md"
+    },
+    {
+      "id": "voz-fl-wypcce",
+      "materia": "ENEM · Matemática",
+      "tema": "1 - Conjuntos e Funções de 1º e 2º grau",
+      "titulo": "Conjuntos e funções de primeiro e segundo grau",
+      "status": "error",
+      "arquivo": "conteudo/aulas-em-voz/voz-fl-wypcce-1-conjuntos-e-funcoes-de-1o-e-2o-grau.md"
+    },
+    {
+      "id": "voz-inf-1",
+      "materia": "Informática",
+      "tema": "Sistemas operacionais e arquivos",
+      "titulo": "Sistemas operacionais e arquivos",
+      "status": "ready",
+      "arquivo": "conteudo/aulas-em-voz/voz-inf-1-sistemas-operacionais-e-arquivos.md"
+    },
+    {
+      "id": "voz-mt-1",
+      "materia": "Matemática",
+      "tema": "Porcentagem e frações",
+      "titulo": "Porcentagem e frações no Censo Agro",
+      "status": "ready",
+      "arquivo": "conteudo/aulas-em-voz/voz-mt-1-porcentagem-e-fracoes.md"
+    },
+    {
+      "id": "voz-pt-1",
+      "materia": "Português",
+      "tema": "Interpretação de texto: ideia central e inferência",
+      "titulo": "Interpretação de texto: ideia central e inferência",
+      "status": "ready",
+      "arquivo": "conteudo/aulas-em-voz/voz-pt-1-interpretacao-de-texto-ideia-central-e-inferencia.md"
+    },
+    {
+      "id": "voz-lg-1",
+      "materia": "Raciocínio Lógico",
+      "tema": "Proposições e conectivos lógicos",
+      "titulo": "Proposições e conectivos lógicos",
+      "status": "ready",
+      "arquivo": "conteudo/aulas-em-voz/voz-lg-1-proposicoes-e-conectivos-logicos.md"
+    }
+  ]
+}

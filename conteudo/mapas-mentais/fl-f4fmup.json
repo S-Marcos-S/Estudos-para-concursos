@@ -1,0 +1,45 @@
+{
+  "center": "Doenças",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula, vamos revisar as principais doenças cobradas no vestibular, organizadas por ag",
+        "Agente etiológico: causador da doença — vírus, bactéria, protozoário, entre outros.",
+        "Surto: aumento repentino de casos em uma região específica.",
+        "Epidemia: surto espalhado por diversas regiões, em nível municipal, estadual ou nacional.",
+        "Pandemia: epidemia espalhada por diversas regiões do planeta."
+      ]
+    },
+    {
+      "title": "Viroses, bacterioses e vacinas",
+      "points": [
+        "Viroses — VAPORA SARUCACA: Varíola, Poliomielite, Raiva/hidrofobia, Sarampo, Rubéola, Cata",
+        "Bacterioses — TULEDILEP COGOSICOME FEGABOTE: Tuberculose, Lepra/Hanseníase, Difteria, Lept",
+        "Febre tifoide e febre maculosa são bacterianas.",
+        "Influenza: vírus de RNA negativo, muito mutável; por isso, a vacinação contra a gripe é an",
+        "Rubéola: pode atravessar a placenta e causar má formação e microcefalia no feto."
+      ]
+    },
+    {
+      "title": "Parasitoses: protozoários e vermes",
+      "points": [
+        "Malária: o primeiro órgão atacado é o fígado, no ciclo pré-eritrocítico.",
+        "Na malária, o humano é o hospedeiro intermediário (reprodução assexuada do Plasmodium); o ",
+        "Giardíase: a Giardia causa atapetamento no intestino delgado, impede a absorção de nutrien",
+        "Toxoplasmose: felinos são os hospedeiros definitivos do Toxoplasma gondii; nas fezes dos g",
+        "Leishmaniose: o mosquito-palha põe ovos em matéria orgânica em decomposição, não na água; "
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Surto, epidemia, pandemia e endemia: surto é local e repentino; epidemia se espalha por re",
+        "Malária: primeiro o fígado (ciclo pré-eritrocítico); humano é hospedeiro intermediário e o",
+        "Teníase x cisticercose: teníase é comer carne com cisticerco; cisticercose é ingerir o ovo",
+        "Esquistossomose: platelminto Schistosoma mansoni; cercárias penetram ativamente na pele; p",
+        "Vacinas: Sabin tem vírus atenuados e erro de 1/1,5 milhão; Salk tem vírus inativados e err"
+      ]
+    }
+  ]
+}

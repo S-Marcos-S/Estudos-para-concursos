@@ -1,0 +1,72 @@
+{
+  "center": "Filosofia Contemporânea",
+  "branches": [
+    {
+      "title": "Visão Geral",
+      "points": [
+        "Séculos XVIII a XXI",
+        "Incertezas e contradições em discussão",
+        "Crise do homem contemporâneo: questão principal",
+        "Correntes: positivismo, marxismo e niilismo"
+      ]
+    },
+    {
+      "title": "Positivismo",
+      "points": [
+        "França, século XIX; adotado como religião",
+        "Orientações científica e psicológica",
+        "Comte: altruísmo; evolução humana inevitável",
+        "Três Estados em sequência necessária",
+        "Cada estado, pensamento predominante: teológico, metafísico, positivo"
+      ]
+    },
+    {
+      "title": "Correntes do Século XIX",
+      "points": [
+        "Utilitarismo: Jeremy Bentham e John Stuart Mill",
+        "Socialismo utópico busca sociedade ideal",
+        "Sem necessidade de luta de classes"
+      ]
+    },
+    {
+      "title": "Marxismo",
+      "points": [
+        "1848: Karl Marx e Friedrich Engels",
+        "O Capital (1867): Marx, edição de Engels",
+        "Mais-valia: produção do trabalho menos salário",
+        "Luta de classes contra exploração capitalista",
+        "Após revolução armada, somem capitalismo e classes"
+      ]
+    },
+    {
+      "title": "Estado e Correntes",
+      "points": [
+        "Surgiu junto à propriedade privada",
+        "Burocracia, divisão territorial, monopólio da violência",
+        "Ditadura do proletariado: poder da classe trabalhadora",
+        "Termo de Weydemeyer; Marx e Engels adotaram",
+        "Social-democrata hoje no Ocidente; bolchevismo extinto após queda URSS"
+      ]
+    },
+    {
+      "title": "Cultura e Niilismo",
+      "points": [
+        "Indústria cultural: Theodor Adorno, Max Horkheimer",
+        "Dialética do Esclarecimento: Fragmentos Filosóficos",
+        "Comunicação reproduz interesses da classe dominante",
+        "Ceticismo como base; ativo ou passivo",
+        "Friedrich Hegel, Nietzsche e Martin Heidegger"
+      ]
+    },
+    {
+      "title": "Nietzsche, Liberdade e Referências",
+      "points": [
+        "Niilismo expresso em aforismos",
+        "Vontade de potência; ausência de sentido",
+        "Existencialismo nasce da liberdade de escolha",
+        "Bauman: sociedade desconsidera comprometimento nas relações",
+        "Foucault, Microfísica do Poder; Beauvoir, O Segundo Sexo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "center": "Cinemática: Estudo do Movimento",
+  "branches": [
+    {
+      "title": "Fundamentos",
+      "points": [
+        "Posição é vetorial: direção e sentido",
+        "Deslocamento é ΔS, independe da trajetória",
+        "Distância percorrida é comprimento total do caminho",
+        "Velocidade escalar média é d/t",
+        "Velocidade vetorial média é ΔS/t"
+      ]
+    },
+    {
+      "title": "MRU e MRUV",
+      "points": [
+        "MRU: S = So + vt",
+        "MRUV: S = So + Vo.t + a.t²/2",
+        "Vm = (Vo + V)/2, exclusiva do MUV",
+        "Acelerado: v e a no mesmo sentido",
+        "Retardado: v e a em sentidos opostos"
+      ]
+    },
+    {
+      "title": "Gráficos e Encontros",
+      "points": [
+        "Em v × t, área é distância percorrida",
+        "Em s × t, parábola sorrindo é aceleração positiva",
+        "Parábola triste indica aceleração negativa",
+        "Iguale as posições dos corpos",
+        "Vetor resultante liga início ao final"
+      ]
+    },
+    {
+      "title": "Lançamentos",
+      "points": [
+        "Movimentos perpendiculares são independentes (Galileu)",
+        "Horizontal é MRU; vertical é MRUV, g=10 m/s²",
+        "Use tempo total; metade, multiplique por 2",
+        "Na subida, gravidade é negativa",
+        "Alcance máximo 45°; complementares 30° e 60° iguais"
+      ]
+    },
+    {
+      "title": "Queda Livre",
+      "points": [
+        "Corpo lançado para cima volta com mesma velocidade",
+        "Ao tocar o solo, velocidade é resultante vetorial",
+        "Parábola incompleta: use S = So + Vo.t + a.t²/2"
+      ]
+    },
+    {
+      "title": "Movimento Circular",
+      "points": [
+        "T é tempo de uma volta; f, voltas/tempo; T=1/f",
+        "Velocidade angular é Δângulo/Δtempo; V=ω.R",
+        "V = 2π.r.f e Ac = V²/R = ω².R",
+        "Ac é perpendicular à velocidade, para o centro",
+        "Tangencial é paralela; V constante, é nula, só centrípeta"
+      ]
+    },
+    {
+      "title": "Acoplamentos e Aplicações",
+      "points": [
+        "Eixo solidário: T, f, ω iguais; V, Ac ∝ raio",
+        "Contato: V igual, sentidos opostos; correia, mesmo sentido",
+        "Bicicleta: coroa e catraca têm mesma V linear",
+        "Rodas rolando: separe rotação e translação; centro, 80 km/h",
+        "No balanço, Fcentrípeta = Tensão − Peso"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "center": "Regiões: Centro-Oeste e Nordeste",
+  "branches": [
+    {
+      "title": "Centro-Oeste e DF",
+      "points": [
+        "Interiorano, único sem mar; Brasil, cinco regiões",
+        "DF: território autônomo, sede em Brasília",
+        "DF: maior PIB per capita do país",
+        "DF: baixa umidade relativa do ar"
+      ]
+    },
+    {
+      "title": "Goiás e MS",
+      "points": [
+        "Goiás: Cerrado e clima tropical semiúmido",
+        "Goiás: crescimento demográfico acima da média nacional",
+        "MS: clima tropical de altitude; geadas ao sul",
+        "MS: economia principal no Planalto da bacia do Paraná",
+        "MS e Mato Grosso já foram estado único"
+      ]
+    },
+    {
+      "title": "Nordeste e sub-regiões",
+      "points": [
+        "Maior costa litorânea do Brasil",
+        "Mata Atlântica desmatada para cacau e cana-de-açúcar",
+        "Agreste paralelo à Zona da Mata",
+        "Sertão semiárido, com Caatinga"
+      ]
+    },
+    {
+      "title": "Meio-Norte: MA e PI",
+      "points": [
+        "Reúne Maranhão e Piauí; soja alavancou economia",
+        "MA: único nordestino com Floresta Amazônica; Porto de Itaqui",
+        "MA: tropical superúmido de monção, chuvas outono/verão",
+        "PI: capital Teresina; rio principal Parnaíba",
+        "PI: sítios arqueológicos no sul; serviços, indústria, agropecuária"
+      ]
+    },
+    {
+      "title": "Ceará e RN",
+      "points": [
+        "CE: capital Fortaleza; clima semiárido",
+        "CE: maior reserva de urânio do Brasil",
+        "CE: economia: turismo, pecuária e mineração",
+        "RN: clima semiárido quente",
+        "RN: principal reserva biológica, Atol das Rocas"
+      ]
+    },
+    {
+      "title": "Paraíba e Sergipe",
+      "points": [
+        "PB: economia: agricultura, indústria, pecuária, turismo",
+        "SE: capital Aracaju; principal rio São Francisco",
+        "SE: quase metade no polígono das secas"
+      ]
+    },
+    {
+      "title": "Bahia",
+      "points": [
+        "Relevo com planícies e planaltos",
+        "Importante polo petroquímico",
+        "Setores: agropecuária, mineração, turismo e indústria"
+      ]
+    }
+  ]
+}

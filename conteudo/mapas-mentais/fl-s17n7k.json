@@ -1,0 +1,38 @@
+{
+  "center": "Termologia e Calorimetria",
+  "branches": [
+    {
+      "title": "Foco da Aula",
+      "points": [
+        "Converter Celsius para outra unidade",
+        "Prever comportamento de placas bimetálicas",
+        "Comparar tamanhos e coeficientes",
+        "Sem decorar atalhos confusos"
+      ]
+    },
+    {
+      "title": "Conversão de Celsius",
+      "points": [
+        "Importam os tamanhos dos segmentos da reta",
+        "Não comparar apenas valores isolados",
+        "Primeiro determinar quanto mede o segmento"
+      ]
+    },
+    {
+      "title": "Tamanho da Reta",
+      "points": [
+        "Subtrair os extremos do segmento",
+        "Exemplo: 35 − 15 = 20",
+        "Usar esse tamanho na conversão"
+      ]
+    },
+    {
+      "title": "Placas Bimetálicas",
+      "points": [
+        "Aquecimento: fora, maior coeficiente de dilatação linear",
+        "Resfriamento: fora, menor coeficiente de dilatação linear",
+        "Observar aquecimento versus resfriamento"
+      ]
+    }
+  ]
+}

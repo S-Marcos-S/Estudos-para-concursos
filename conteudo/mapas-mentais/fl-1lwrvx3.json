@@ -1,0 +1,71 @@
+{
+  "center": "Matrizes e Sistemas Lineares",
+  "branches": [
+    {
+      "title": "Matrizes e formas especiais",
+      "points": [
+        "Aij: i é linha, j é coluna",
+        "Quadrada: linhas = colunas; tem diagonais principal e secundária",
+        "Identidade: 1 na diagonal principal; diagonal: fora dela, zeros",
+        "Linha: uma linha; coluna: uma coluna; nula também é especial",
+        "Oposta troca sinais; transposta (t) troca linhas por colunas"
+      ]
+    },
+    {
+      "title": "Operações com matrizes",
+      "points": [
+        "Adição/subtração: mesmas dimensões; operar elementos correspondentes",
+        "Número real × matriz: multiplicar cada elemento por ele",
+        "Multiplicação: linhas de uma = colunas da outra",
+        "Multiplicar elementos da linha pelos da coluna da outra",
+        "Divisão de matrizes não é definida"
+      ]
+    },
+    {
+      "title": "Determinantes",
+      "points": [
+        "Matriz quadrada associada a um número real",
+        "Primeira ordem: determinante é o elemento único",
+        "Determinante zero: matriz não possui inversa",
+        "Aplicações: sistemas lineares e área de triângulo"
+      ]
+    },
+    {
+      "title": "Sarrus e Laplace",
+      "points": [
+        "Sarrus: multiplicar diagonal principal e diagonais à direita",
+        "Repetir com diagonal secundária e subtrair seu produto",
+        "Cofator de Laplace: Aij = (-1)^(i+j) · Dij",
+        "Dij: eliminar linha i e coluna j, calcular determinante"
+      ]
+    },
+    {
+      "title": "Sistemas lineares",
+      "points": [
+        "Sinalizados por chaves { no lado esquerdo",
+        "Coeficientes reais; após igualdade, termos independentes",
+        "Normal: nº de coeficientes = nº de incógnitas",
+        "Homogêneo: termo independente igual a zero",
+        "Resultado dado pelo resultado de cada equação"
+      ]
+    },
+    {
+      "title": "Classificação dos sistemas",
+      "points": [
+        "Possível e determinado: apenas uma solução; determinante zero",
+        "Possível e indeterminado: infinitas soluções",
+        "Impossível: determinante principal igual a zero",
+        "Impossível: um ou mais determinantes secundários iguais a zero"
+      ]
+    },
+    {
+      "title": "Para não confundir",
+      "points": [
+        "Identidade: 1 na diagonal principal, não secundária",
+        "Adição: mesmas dimensões; multiplicação: linhas = colunas da outra",
+        "Determinante zero: matriz sem inversa",
+        "Determinado: uma solução; indeterminado: infinitas soluções"
+      ]
+    }
+  ]
+}

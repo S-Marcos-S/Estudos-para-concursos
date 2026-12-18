@@ -1,0 +1,75 @@
+{
+  "center": "Transformações, misturas e fases",
+  "branches": [
+    {
+      "title": "Matéria, densidade e átomo",
+      "points": [
+        "Gerais independem composição: inércia, massa, volume, extensão, impenetrabilidade",
+        "Compressibilidade, elasticidade, divisibilidade, descontinuidade, indestrutibilidade",
+        "D=m/v em g/mL; densímetro boia mais se aumenta",
+        "Agitação depende da temperatura, não do estado físico",
+        "Contra Thomson: alfa ricocheteia, há núcleo e vazio"
+      ]
+    },
+    {
+      "title": "Evaporação, secagem e aquecimento",
+      "points": [
+        "Superfície, energia cinética>escape; independe vento/umidade/pressão",
+        "Secagem quando evaporação supera condensação; vento/umidade afetam condensação",
+        "Curva aquecimento: energia interna sempre aumenta",
+        "Fases sobem cinética; patamares potencial, temperatura constante",
+        "Calefação endotérmica instantânea: gota na misteira quente"
+      ]
+    },
+    {
+      "title": "Diagrama de fases",
+      "points": [
+        "Área 1 sólido, 2 líquido, 3 vapor",
+        "Curva líquido-vapor: acima vapor, abaixo líquido, sobre equilíbrio",
+        "Vapor comprimido antes do crítico vira líquido",
+        "Gás pós-crítico: fluido supercrítico, densidades iguais, uma fase",
+        "Água anômala: gelo hexagonal, menos denso que líquido"
+      ]
+    },
+    {
+      "title": "Ebulição e PMV",
+      "points": [
+        "Ferve quando pressão de vapor iguala atmosférica",
+        "Maior pressão atmosférica, maior temperatura de ebulição",
+        "La Paz 4000m ferve mais fácil que Rio",
+        "Panela pressão fervendo: prefira fogo baixo, perde menos água",
+        "PMV: só equilíbrio, sobe com T, ignora superfície"
+      ]
+    },
+    {
+      "title": "Propriedades coligativas",
+      "points": [
+        "Soluto não volátil: TE sobe, TF desce",
+        "Soluto não volátil: PMV desce, pressão osmótica sobe",
+        "Maior concentração, menor PMV, menos vapor formado",
+        "Pressão osmótica π=c·R·T, T em kelvin",
+        "Crioscopia: iceberg/chup-chup, parte doce congela dentro"
+      ]
+    },
+    {
+      "title": "Misturas, transformações e coloides",
+      "points": [
+        "EUFU ZEBU: eutética fusão, azeotrópica ebulição constantes",
+        "Dissolução efervescente química; não efervescente, física",
+        "Pouco estáveis, partículas grandes, interações fracas",
+        "Sob ddp, partículas grandes movem-se muito lentamente; pouca eletricidade",
+        "Efeito Tyndall: luz espalhada, feixe visível"
+      ]
+    },
+    {
+      "title": "Coloides em movimento",
+      "points": [
+        "Movimento browniano: constante, lento e aleatório",
+        "Browniano dificulta a decantação",
+        "Liofoba: sem interações favoráveis, exige estabilizador/emulsificante",
+        "Maionese: lecitina emulsifica vinagre e azeite",
+        "Liofila: interações favoráveis, exemplo gelatina"
+      ]
+    }
+  ]
+}

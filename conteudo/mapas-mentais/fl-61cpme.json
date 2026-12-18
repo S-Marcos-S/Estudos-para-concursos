@@ -1,0 +1,41 @@
+{
+  "center": "Radioatividade",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "A radioatividade envolve núcleos instáveis que emitem radiações e podem se transformar em "
+      ]
+    },
+    {
+      "title": "Estabilidade nuclear e radiações",
+      "points": [
+        "A estabilidade nuclear está relacionada com a razão nêutrons/prótons.",
+        "Transmutação radioativa: um átomo vira outro elemento químico — o rádio emite uma partícul",
+        "Carbono 14: não serve para datar qualquer fóssil, apenas fósseis de até 50 mil anos.",
+        "Pósitron (Beta +): antipartícula do elétron, com carga positiva, usado em PET CT e MRI; oc",
+        "Alfa: possui 2 nêutrons e 2 prótons, baixo poder penetrante, alto poder ionizante e viaja "
+      ]
+    },
+    {
+      "title": "Fissão, fusão e usinas nucleares",
+      "points": [
+        "Fissão nuclear: ruptura de um núcleo maior em núcleos menores, liberando muita energia; um",
+        "Fusão nuclear: união de núcleos pequenos instáveis para formar um núcleo maior e estável; ",
+        "Formação do hélio: deutério (H com massa 2) + trítio (H com massa 3) = He + 1 nêutron.",
+        "Enriquecimento do urânio: processos físicos e químicos que aumentam o percentual de U-235,",
+        "Vantagens das usinas nucleares: produz muita energia, a área construída é pequena, não pol"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Alfa tem 2 prótons e 2 nêutrons, baixo poder penetrante e alto ionizante; beta é um elétro",
+        "Estabilidade depende da razão nêutrons/prótons: 1 até 20 prótons, 1 a 1,53 de 21 a 83 prót",
+        "Fissão divide núcleos maiores em reação em cadeia; fusão une núcleos pequenos, como deutér",
+        "Enriquecimento aumenta a proporção de U-235 retirando U-238, sem criar U-235.",
+        "Carbono 14 data apenas fósseis de até 50 mil anos; a poluição térmica ocorre ao condensar "
+      ]
+    }
+  ]
+}

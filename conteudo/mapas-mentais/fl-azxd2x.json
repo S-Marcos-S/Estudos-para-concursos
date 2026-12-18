@@ -1,0 +1,73 @@
+{
+  "center": "Funções até quadrática",
+  "branches": [
+    {
+      "title": "Conceito, domínio e imagem",
+      "points": [
+        "f(x)=y; x abscissas, y ordenadas",
+        "Cada elemento do domínio: única imagem",
+        "Domínio/imagem no gráfico: projeções em x/y",
+        "1/x: sem 0; √x: x≥0",
+        "fof(4): aplicar f ao resultado f(4)"
+      ]
+    },
+    {
+      "title": "Função afim",
+      "points": [
+        "f(x)=ax+b; a angular >0 sobe, <0 desce",
+        "b linear: corta y quando x=0",
+        "Raiz: f(x)=0, toca eixo x",
+        "a = cateto oposto / cateto adjacente",
+        "Dois pontos: sistema em f(x)=ax+b"
+      ]
+    },
+    {
+      "title": "Quadrática e gráfico",
+      "points": [
+        "f(x)=ax²+bx+c; f(0)=c corta y",
+        "a>0 parábola para cima; a<0 para baixo",
+        "Corta y subindo: b>0; descendo: b<0",
+        "Raízes: f(x)=0, interseções com x",
+        "Domínio ℝ; imagem do vértice ao infinito"
+      ]
+    },
+    {
+      "title": "Vértice e forma fatorada",
+      "points": [
+        "xv=-b/(2a); yv=-Δ/(4a) — atenção denominadores",
+        "xv também é média aritmética das raízes",
+        "f(x)=a(x-x')(x-x'') com raízes x', x''",
+        "Achar a: substituir coordenadas do vértice",
+        "Igrejinha: raízes 0 e 10, altura yv"
+      ]
+    },
+    {
+      "title": "Inequações e sinais",
+      "points": [
+        "2º grau: sempre estudo dos sinais",
+        "x²-4>0: x<-2 ou x>2",
+        "Multiplicar por -1 inverte a desigualdade"
+      ]
+    },
+    {
+      "title": "Modelagem: máximo pelo vértice",
+      "points": [
+        "Lucro = receita - custo",
+        "Peças do lucro máximo: xv=-b/(2a)",
+        "Retângulo no triângulo equilátero: área máxima yv",
+        "Vagas: maior faturamento pelo yv",
+        "Avião 200 lugares: desenvolver R(x), achar xv"
+      ]
+    },
+    {
+      "title": "Modelagem: aumentos e arrecadação",
+      "points": [
+        "Modelar pela quantidade de aumentos",
+        "Produto R$8, 80 unidades: -1 por +R$0,40",
+        "Padaria: q=400-100p",
+        "Arrecadação = preço × quantidade",
+        "Arrecadação≥300: raízes delimitam; escolher maior quantidade"
+      ]
+    }
+  ]
+}

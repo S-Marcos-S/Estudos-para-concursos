@@ -1,0 +1,47 @@
+{
+  "center": "Cinética Química",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "A Cinética Química estuda a velocidade das reações e os fatores que a alteram."
+      ]
+    },
+    {
+      "title": "Velocidade média e instantânea",
+      "points": [
+        "A velocidade média é a variação da concentração dividida pelo intervalo de tempo."
+      ]
+    },
+    {
+      "title": "Colisões efetivas, energia de ativação e etapas da reação",
+      "points": [
+        "Uma colisão efetiva exige energia mínima e orientação adequada: para formar Cl₂, Cl precis",
+        "A energia de ativação é a energia cinética mínima para vencer a repulsão das nuvens eletrô",
+        "O complexo ativado é o estado de transição, intermediário e instável, em que ligações são ",
+        "A etapa mais lenta tem maior Ea e determina a velocidade e a lei da velocidade: se os reag",
+        "A molecularidade é o número de moléculas que colidem: em 2HI+H₂→H₂+I₂, são 2 HI e 1 H₂, lo"
+      ]
+    },
+    {
+      "title": "Fatores que alteram a velocidade, catalisadores e lei da vel",
+      "points": [
+        "Concentração: mais reagentes aquosos ou gasosos aumentam a frequência de colisões e as col",
+        "Superfície de contato: maior superfície de sólidos aumenta as colisões; o ENO em pó eferve",
+        "Temperatura: maior temperatura aumenta a energia cinética média e as colisões efetivas, se",
+        "Pressão: reduzir o volume de gases reagentes aumenta as colisões; gás inerte eleva a press",
+        "Estado físico: líquidos e gases reagem mais rápido que sólidos, pois suas partículas se mo"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Velocidade média = variação da concentração ÷ tempo; a velocidade da reação é a Vm dividid",
+        "Uma colisão efetiva exige energia ≥ Ea e orientação adequada; o complexo ativado é instáve",
+        "Temperatura, concentração, superfície de contato, pressão e estado físico alteram a veloci",
+        "Catalisador reduz a Ea, é consumido e depois formado e não altera ΔH nem a constante de eq",
+        "Em reações elementares, a ordem é o coeficiente estequiométrico; sólidos e líquidos têm or"
+      ]
+    }
+  ]
+}

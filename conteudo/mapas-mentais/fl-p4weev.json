@@ -1,0 +1,36 @@
+{
+  "center": "Litro e Unidades Cúbicas",
+  "branches": [
+    {
+      "title": "Objetivo da Aula",
+      "points": [
+        "Fixar equivalência entre litro e volume cúbico",
+        "Reconhecer rapidamente quanto vale 1 L",
+        "Expressar 1 L em dm³ e cm³"
+      ]
+    },
+    {
+      "title": "Litro e dm³",
+      "points": [
+        "1 L = 1 dm³",
+        "Valor numérico permanece o mesmo",
+        "Converter sem alterar o número"
+      ]
+    },
+    {
+      "title": "Litro e cm³",
+      "points": [
+        "1 L = 1000 cm³",
+        "Um litro equivale a mil centímetros cúbicos"
+      ]
+    },
+    {
+      "title": "Resumo para Memorizar",
+      "points": [
+        "1 L = 1 dm³",
+        "1 L = 1000 cm³",
+        "Logo, 1 dm³ = 1000 cm³"
+      ]
+    }
+  ]
+}

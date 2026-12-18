@@ -1,0 +1,72 @@
+{
+  "center": "Filosofia Medieval",
+  "branches": [
+    {
+      "title": "Visão geral",
+      "points": [
+        "Justificar racionalmente verdades reveladas do cristianismo e islamismo",
+        "Três vertentes: patrística, escolástica e Renascimento"
+      ]
+    },
+    {
+      "title": "Patrística e Agostinho",
+      "points": [
+        "Criação doutrinal das verdades de fé cristãs",
+        "Principal filósofo: Agostinho de Hipona, Santo Agostinho",
+        "Influências: maniqueísmo e neoplatonismo",
+        "Ajudou a formular doutrina do pecado original",
+        "Fé e razão não são antagônicas"
+      ]
+    },
+    {
+      "title": "Plotino e neoplatonismo",
+      "points": [
+        "Deus em três hipóstases: Uno, Nous e Alma",
+        "Nous: inteligência ou pensamento estável",
+        "Alma: atividades contemplativa e plástica",
+        "Conhecimentos sensorial, racional (essência) e intelectual (autoconhecimento)",
+        "Fim: fechamento da escola de Atenas"
+      ]
+    },
+    {
+      "title": "Escolástica",
+      "points": [
+        "Aprofundamento filosófico com influência cristã e judaica",
+        "Buscou conciliar fé e razão",
+        "Disciplinas divididas em Trivium e Quadrivium",
+        "Pré e pós-tomistas; destaque Guilherme de Ockaham",
+        "Tomás de Aquino influenciado por Platão e Aristóteles"
+      ]
+    },
+    {
+      "title": "Renascimento",
+      "points": [
+        "Descoberta de obras de Platão e Aristóteles",
+        "Filósofos e artistas patrocinados por mecenas",
+        "Linhas: neoplatonismo, hermetismo, pensamentos florentinos, antropocentrismo",
+        "Hermetismo: filosofia oculta e magia de Hermes Trismegisto",
+        "Escritos: Corpus Hermeticum e Tábua de Esmeralda"
+      ]
+    },
+    {
+      "title": "Antropocentrismo e Galileu",
+      "points": [
+        "Pensadores antropocêntricos eram os humanistas",
+        "Discriminava tradições orientais; resultou no eurocentrismo",
+        "Galileu e Copérnico: mesma posição da Terra no sistema solar",
+        "Galileu refutou Aristóteles na queda dos corpos matematicamente",
+        "Igreja católica reprimiu afirmações de Galileu"
+      ]
+    },
+    {
+      "title": "Maquiavel",
+      "points": [
+        "Nicolau Maquiavel, pai da ciência política moderna",
+        "Principal obra: O Príncipe",
+        "Política não atrelada à moral",
+        "Grandeza dos estados pelos interesses coletivos",
+        "Fortuna: sorte; virtù reconhece circunstâncias para governante agir"
+      ]
+    }
+  ]
+}

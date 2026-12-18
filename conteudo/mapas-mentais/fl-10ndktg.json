@@ -1,0 +1,70 @@
+{
+  "center": "Estrutura Terrestre: Litosfera",
+  "branches": [
+    {
+      "title": "Crosta: sial e sima",
+      "points": [
+        "Silício presente no sial e no sima",
+        "Sial é a porção mais externa da crosta",
+        "Composição do sial reúne basalto e granito",
+        "Basalto compõe o oceano; sima, rochas basálticas",
+        "Granito compõe o continente"
+      ]
+    },
+    {
+      "title": "Manto, núcleo, astenosfera",
+      "points": [
+        "Manto (magma): cerca de 83% do volume terrestre",
+        "Núcleo (Nife) tem temperaturas elevadas",
+        "Núcleo divide-se em externo e interno sólido",
+        "Astenosfera plástica, com rochas difundidas",
+        "Astenosfera possibilita movimentação das placas tectônicas"
+      ]
+    },
+    {
+      "title": "Placas tectônicas e movimentos",
+      "points": [
+        "Litosfera dividida em placas que se movimentam",
+        "Divergente separa: oceânica-oceânica ou continental-oceânica",
+        "Convergente: continental-continental, continental-oceânica, oceânica-oceânica",
+        "Transformante: continental-continental e oceânica-oceânica"
+      ]
+    },
+    {
+      "title": "Tipos de rocha",
+      "points": [
+        "Por origem: magmáticas, sedimentares e metamórficas",
+        "Magmáticas têm formação antiga",
+        "Extrusivas ou vulcânicas; exemplo: basalto",
+        "Metamórficas: transformação sob temperatura e pressão"
+      ]
+    },
+    {
+      "title": "Domínios rochosos",
+      "points": [
+        "Crátons: escudos cristalinos e plataformas",
+        "Escudos cristalinos formados por rochas magmáticas",
+        "Plataformas: blocos baixos recobertos por sedimentos",
+        "Bacias sedimentares: acúmulo de sedimentos; rochas sedimentares",
+        "Dobramentos modernos: cadeias como Alpes e Andes"
+      ]
+    },
+    {
+      "title": "Vulcões e terremotos",
+      "points": [
+        "Vulcão: cone, cratera, chaminé, nuvem de gás, câmara magmática",
+        "Hipocentro é o foco do terremoto",
+        "Epicentro: ponto superficial onde abalo é sentido",
+        "Intensidade medida por sismógrafo",
+        "Escala Richter define a intensidade"
+      ]
+    },
+    {
+      "title": "Estalactites e estalagmites",
+      "points": [
+        "Estalactites: adesão a partir do teto",
+        "Estalagmites: originadas a partir do gotejamento"
+      ]
+    }
+  ]
+}

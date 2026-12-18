@@ -1,0 +1,71 @@
+{
+  "center": "Geometria",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Geometria se resolve reconhecendo a figura e escolhendo a relação certa, sem pular etapas."
+      ]
+    },
+    {
+      "title": "Polígonos: ângulos, diagonais e apótema",
+      "points": [
+        "Soma dos ângulos internos de um polígono convexo: (n - 2) · 180°, sendo n o número de lado",
+        "Soma dos ângulos externos de um polígono regular: sempre 360°, independentemente do número",
+        "Número de diagonais de um polígono convexo: D = n · (n - 3) / 2.",
+        "Apótema é a distância do centro ao lado e só ocorre em polígonos regulares; no triângulo e",
+        "O hexágono é o único polígono regular formado por triângulos equiláteros."
+      ]
+    },
+    {
+      "title": "Áreas que precisam estar na ponta da língua",
+      "points": [
+        "Triângulo: base · altura / 2. Escreva sempre a fórmula para não esquecer de dividir por 2.",
+        "Triângulo equilátero: lado² · √3 / 4.",
+        "Com seno: metade de um lado · outro lado · seno do ângulo formado.",
+        "Trapézio: base média · h.",
+        "Losango: D · d / 2."
+      ]
+    },
+    {
+      "title": "Triângulos: semelhança e pontos notáveis",
+      "points": [
+        "Triângulos semelhantes têm os três ângulos iguais e os lados proporcionais.",
+        "A razão entre as áreas é a razão de semelhança elevada ao quadrado.",
+        "No exemplo das alturas, triângulos opostos pelo vértice são semelhantes na proporção de 5 ",
+        "Ângulo externo = soma dos dois ângulos internos não adjacentes a ele.",
+        "O lado oposto ao maior ângulo é o maior lado do triângulo."
+      ]
+    },
+    {
+      "title": "Triângulo retângulo e lei dos cossenos",
+      "points": [
+        "Se a questão pede a altura de um triângulo retângulo, geralmente indica o uso das relações",
+        "Triângulos retângulos notáveis: 3-4-5; 6-8-10; 5-12-13; 8-15-17; 7-24-25; 20-21-29.",
+        "Um triângulo 6-8-? só será 6-8-10 se o 10 for a hipotenusa; em outro exemplo, os lados são",
+        "Lei dos cossenos: a² = b² + c² - 2 · b · c · cos Â, em que a é o lado procurado e Â é o ân",
+        "Use essa lei quando tiver dois lados e um ângulo."
+      ]
+    },
+    {
+      "title": "Circunferência: ângulos e secantes",
+      "points": [
+        "Ângulo inscrito na borda vale metade do arco: α = arco AB / 2; o ângulo central é o dobro ",
+        "No pentágono, 360° / 5 = 72°; como o ângulo AMB é suplemento desse arco, ele vale 108°.",
+        "Com duas tangentes, β é suplemento de α: α + β = 180°.",
+        "Um quadrilátero é inscritível numa circunferência quando seus ângulos opostos são suplemen",
+        "Entre duas secantes: PA · PB = PC · PD, ou seja, segmento grande · parte externa = segment"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Polígono convexo: ângulos internos somam (n - 2) · 180°; ângulos externos de um regular so",
+        "Semelhança: ângulos iguais, lados proporcionais e razão das áreas igual à razão de semelha",
+        "Áreas: triângulo = base · altura/2; equilátero = lado²√3/4; trapézio = base média · h; los",
+        "Lei dos cossenos: a² = b² + c² - 2bc · cos Â, com atenção ao cosseno negativo entre 90° e ",
+        "Circunferência: ângulo inscrito é metade do arco; suplementos somam 180°; nas secantes, co"
+      ]
+    }
+  ]
+}

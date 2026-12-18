@@ -1,0 +1,56 @@
+{
+  "center": "Polímeros e Monômeros",
+  "branches": [
+    {
+      "title": "Conceito Geral",
+      "points": [
+        "Formados a partir de monômeros",
+        "Obtidos por adição ou condensação",
+        "Cada monômero gera polímero com usos diferentes"
+      ]
+    },
+    {
+      "title": "Adição: Critério",
+      "points": [
+        "Monômero precisa ter ligação dupla ou tripla",
+        "Formação ocorre por reação de adição"
+      ]
+    },
+    {
+      "title": "Adição: Exemplos",
+      "points": [
+        "Polietileno vem do etileno, alceno que vira alcano",
+        "Polipropileno do propeno, resistente para cadeiras e para-choques",
+        "PVC do cloroeteno, usado em canos e plástico filme",
+        "Poliestireno do estireno, usado em isopor e espumas",
+        "Teflon vem do tetrafluoretileno, CF2=CF2"
+      ]
+    },
+    {
+      "title": "Condensação: Critério",
+      "points": [
+        "Monômeros devem ser difuncionais, com duas funções",
+        "Com uma só função, não formariam mais ligações"
+      ]
+    },
+    {
+      "title": "Condensação: Exemplos",
+      "points": [
+        "Poliéster: diálcool e diácido carboxílico por esterificações de Fischer",
+        "PET é o poliéster mais icônico",
+        "Poliamida: diácido carboxílico e diamina",
+        "Nylon é a principal poliamida",
+        "Nylon 6,6: números indicam carbonos, ácido antes da amina"
+      ]
+    },
+    {
+      "title": "Vulcanização da Borracha Natural",
+      "points": [
+        "Fica mole com o aumento da temperatura",
+        "Fica quebradiça com a redução da temperatura",
+        "Enxofre forma ligações dissulfeto covalentes",
+        "Assim, fica bem mais resistente"
+      ]
+    }
+  ]
+}

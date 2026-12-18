@@ -1,0 +1,207 @@
+[
+  {
+    "aula": "es-1",
+    "base": [
+      {
+        "q": "Ao montar uma linha do tempo, um estudante precisa ordenar cinco marcos mencionados na aula: a coleta do 12º Censo, a fundação do IBGE, o ano de referência do 12º Censo, o primeiro Censo Agropecuário e as edições do século XXI. Qual ordenação está correta?",
+        "options": [
+          "Primeiro Censo Agropecuário → edições de 2007 e 2017 → fundação do IBGE → ano de referência do 12º Censo → coleta do 12º Censo",
+          "Fundação do IBGE → primeiro Censo Agropecuário → edições de 2007 e 2017 → ano de referência do 12º Censo → coleta do 12º Censo",
+          "Primeiro Censo Agropecuário → fundação do IBGE → edições de 2007 e 2017 → coleta do 12º Censo → ano de referência do 12º Censo",
+          "Primeiro Censo Agropecuário → fundação do IBGE → edições de 2007 e 2017 → ano de referência do 12º Censo → coleta do 12º Censo"
+        ],
+        "answer": 3,
+        "explain": "O primeiro Censo ocorreu em 1920, antes da fundação do IBGE, em 1936; depois vieram as edições de 2007 e 2017, o ano de referência de 2026 e a coleta em 2027. A alternativa que coloca a fundação do IBGE antes do primeiro Censo erra ao supor que o órgão já existia quando essa primeira edição foi realizada.",
+        "topic": "Histórico e cronologia do Censo"
+      },
+      {
+        "q": "Para dimensionar a operação do 12º Censo, um gestor precisa distinguir a rede do IBGE dos números previstos para essa operação. Qual conjunto faz essa distinção conforme a aula?",
+        "options": [
+          "Rede: 27 superintendências estaduais e 566 agências; operação: cerca de 5,1 milhões de estabelecimentos e 36 mil temporários contratados.",
+          "Rede: 27 superintendências estaduais e 566 agências; operação: cerca de 5,6 milhões de estabelecimentos e 36 mil temporários contratados.",
+          "Rede: 27 superintendências estaduais e 656 agências; operação: cerca de 5,1 milhões de estabelecimentos e 36 mil temporários contratados.",
+          "Rede: 27 superintendências estaduais e 566 agências; operação: cerca de 5,1 milhões de estabelecimentos e 63 mil temporários contratados."
+        ],
+        "answer": 0,
+        "explain": "A rede do IBGE reúne 27 superintendências estaduais e 566 agências, enquanto a operação do 12º Censo prevê cerca de 5,1 milhões de estabelecimentos e 36 mil temporários contratados. Valores como 656 agências, 5,6 milhões de estabelecimentos ou 63 mil temporários apenas rearranjam algarismos de outros dados da aula.",
+        "topic": "Rede do IBGE e dimensão do 12º Censo"
+      },
+      {
+        "q": "Em um quadro comparativo, uma equipe precisa diferenciar o papel institucional do IBGE do objeto investigado pelo Censo Agropecuário, Florestal e Aquícola. Qual formulação mantém essa diferenciação conforme a aula?",
+        "options": [
+          "O IBGE é o órgão coordenador e produtor da estrutura e da produção agropecuária; o Censo é a principal e mais completa investigação sobre as informações estatísticas e geográficas.",
+          "O IBGE é o órgão coordenador, mas não produtor, das informações estatísticas e geográficas; o Censo é a principal e mais completa investigação sobre a estrutura e a produção agropecuária.",
+          "O Censo é o órgão coordenador e produtor das informações estatísticas e geográficas; o IBGE é a principal e mais completa investigação sobre a estrutura e a produção agropecuária.",
+          "O IBGE é o órgão coordenador e produtor das informações estatísticas e geográficas; o Censo é a principal e mais completa investigação sobre a estrutura e a produção agropecuária."
+        ],
+        "answer": 3,
+        "explain": "O IBGE é o órgão coordenador e produtor das informações estatísticas e geográficas, ao passo que o Censo é a principal e mais completa investigação sobre a estrutura e a produção agropecuária. A formulação que faz do IBGE produtor da estrutura e da produção agropecuária troca o objeto institucional do órgão pelo objeto investigado pelo Censo.",
+        "topic": "Papel do IBGE e objeto do Censo"
+      }
+    ],
+    "extras": []
+  },
+  {
+    "aula": "es-2",
+    "base": [
+      {
+        "q": "Na divisão apresentada na aula entre estrutura permanente e estrutura temporária criada para a operação, qual conjunto reúne apenas componentes citados como pertencentes à estrutura permanente?",
+        "options": [
+          "Sede, diretorias e Superintendências Estaduais, como estrutura permanente.",
+          "Sede, diretorias e Postos Censitários, como estrutura permanente.",
+          "Diretorias, Superintendências Estaduais e CNQ, como estrutura permanente.",
+          "Sede, Superintendências Estaduais e CEQ, como estrutura permanente."
+        ],
+        "answer": 0,
+        "explain": "A estrutura permanente citada na aula é formada por Sede, diretorias e Superintendências Estaduais. A alternativa com o CEQ é tentadora pela referência estadual, mas o CEQ monitora a qualidade dos dados nesse âmbito e não integra aquela relação; o mesmo ocorre com o CNQ, de âmbito nacional.",
+        "topic": "Estrutura permanente e temporária"
+      },
+      {
+        "q": "Um padrão de inconsistências surge nos dados coletados em todo o país e, ao mesmo tempo, é preciso acionar os agentes que supervisionam a qualidade nos âmbitos nacional e estadual. Qual combinação atende, respectivamente, a essas duas frentes?",
+        "options": [
+          "CEQ, pelo monitoramento nacional, e ACQ, pela supervisão da qualidade.",
+          "CNQ, pelo monitoramento nacional, e ACQ, pela supervisão da qualidade.",
+          "CNQ, pelo monitoramento nacional, e ACS, pela supervisão da qualidade.",
+          "CEQ, pelo monitoramento nacional, e ACS, pela supervisão da qualidade."
+        ],
+        "answer": 1,
+        "explain": "O CNQ monitora os dados em nível nacional, enquanto os ACQ supervisionam a qualidade nos níveis nacional e estadual. Trocar o ACQ pelo ACS é o erro mais provável: o ACS supervisiona recenseadores no posto, não a qualidade dos dados.",
+        "topic": "Monitoramento da qualidade"
+      },
+      {
+        "q": "Em um Posto Censitário, surgem simultaneamente: (I) uma falha de informática; (II) uma pendência administrativa; e (III) cobertura desigual entre equipes, com prazos e produtividade comprometidos. Conforme as atribuições específicas da aula, o encaminhamento correto, respectivamente, é para:",
+        "options": [
+          "ACI para a informática, AOR para o administrativo e ACR para cobertura, prazos e produtividade.",
+          "ACA para a informática, ACI para o administrativo e ACR para cobertura, prazos e produtividade.",
+          "ACI para a informática, ACA para o administrativo e ACR para cobertura, prazos e produtividade.",
+          "ACI para a informática, ACA para o administrativo e ACS para cobertura, prazos e produtividade."
+        ],
+        "answer": 2,
+        "explain": "No posto, o ACI responde pela informática, o ACA pela parte administrativa e o ACR pela coordenação de equipes, cobertura, prazos e produtividade. O ACS é o distrator mais tentador no terceiro item, mas sua função é supervisionar recenseadores, não gerenciar cobertura e produtividade.",
+        "topic": "Postos Censitários e atribuições"
+      }
+    ],
+    "extras": [
+      {
+        "q": "Durante a coleta presencial, um recenseador precisa de orientação imediata e do repasse da questão a quem gerencia o Posto Censitário. Respeitando a hierarquia prática descrita na aula, qual caminho ele deve seguir?",
+        "options": [
+          "Procurar diretamente o AOR, pois, ao responder pela gestão do posto, ele supervisiona cada recenseador e faz a ligação com as equipes de coleta presencial.",
+          "Procurar diretamente o ACR, pois, ao coordenar equipes e cobertura no posto, ele supervisiona cada recenseador e faz a ligação com quem gerencia o posto.",
+          "Procurar o ACQ, pois, ao supervisionar a qualidade em âmbito estadual, ele acompanha cada recenseador e faz a ligação com quem gerencia o posto.",
+          "Procurar o ACS, pois ele supervisiona os recenseadores no posto e funciona como elo entre quem realiza a coleta presencial e quem gerencia o posto."
+        ],
+        "answer": 3,
+        "explain": "A correta é a do ACS: ele supervisiona os recenseadores e é o elo entre a coleta presencial e quem gerencia o posto. A alternativa do ACR é tentadora porque ele coordena equipes e cobertura, mas essa coordenação não substitui a supervisão atribuída ao ACS.",
+        "topic": "Hierarquia prática do Recenseador"
+      },
+      {
+        "q": "Em um Posto Censitário, duas frentes precisam de responsáveis distintos: primeiro, a gestão do posto; depois, o gerenciamento específico de cobertura, prazos e produtividade. Segundo a aula, os responsáveis, respectivamente, são:",
+        "options": [
+          "AOR, pela gestão do posto; e ACR, porque coordena equipes e gerencia cobertura, prazos e produtividade do posto.",
+          "ACS, pela supervisão dos recenseadores; e ACR, porque coordena equipes e gerencia cobertura, prazos e produtividade do posto.",
+          "ACR, pela coordenação de equipes e cobertura; e AOR, porque a gestão do posto abrange especificamente cobertura, prazos e produtividade.",
+          "AOR, pela gestão do posto; e ACS, porque, ao supervisionar recenseadores, gerencia cobertura, prazos e produtividade do posto."
+        ],
+        "answer": 0,
+        "explain": "A correta atribui a gestão do posto ao AOR e o gerenciamento de cobertura, prazos e produtividade ao ACR, que também coordena equipes. A inversão é tentadora pela semelhança entre “gestão” e “gerenciamento”, mas a aula reserva a segunda frente, especificamente, ao ACR.",
+        "topic": "Gestão e cobertura no Posto Censitário"
+      },
+      {
+        "q": "Para organizar o fluxo de trabalho em um estado, é preciso separar três elementos: o componente estadual da estrutura permanente, o monitoramento estadual dos dados coletados e a supervisão dos recenseadores na base municipal. Qual separação reproduz as atribuições da aula sem trocar agentes ou âmbitos?",
+        "options": [
+          "Superintendência Estadual monitora os dados coletados no estado; CEQ integra a estrutura permanente; no Posto municipal, o ACS supervisiona os recenseadores.",
+          "Superintendência Estadual integra a estrutura permanente; CEQ monitora os dados coletados no estado; no Posto municipal, o ACQ supervisiona os recenseadores.",
+          "Superintendência Estadual integra a estrutura permanente; CEQ monitora os dados coletados no estado; no Posto municipal, o ACS supervisiona os recenseadores.",
+          "Superintendência Estadual integra a estrutura permanente; CEQ monitora os dados coletados em âmbito nacional; no Posto municipal, o ACR supervisiona os recenseadores."
+        ],
+        "answer": 2,
+        "explain": "A correta mantém a Superintendência Estadual na estrutura permanente, atribui à CEQ o monitoramento estadual dos dados e ao ACS a supervisão dos recenseadores no Posto. A alternativa mais tentadora acerta os dois primeiros pontos, mas troca o ACS pelo ACQ, cuja supervisão é da qualidade em nível nacional e estadual, não dos recenseadores.",
+        "topic": "Estrutura permanente, CEQ e Posto municipal"
+      }
+    ]
+  },
+  {
+    "aula": "es-3",
+    "base": [
+      {
+        "q": "Ao percorrer o limite do seu setor, um Recenseador avista um estabelecimento situado imediatamente fora do perímetro e ausente da sua lista prévia. Ele já visitou todos os endereços do seu setor. Qual é a conduta compatível com as regras da aula?",
+        "options": [
+          "Não coletá-lo nem alterar o perímetro para abrangê-lo, pois a coleta deve ocorrer somente dentro do seu setor censitário.",
+          "Visitá-lo e incluí-lo na lista prévia, pois todos os endereços devem ser visitados, mesmo os que não constam da lista inicial.",
+          "Alterar o perímetro apenas naquele trecho para incluí-lo e coletá-lo, pois o setor é a menor unidade territorial de coleta.",
+          "Visitá-lo e coletá-lo sem incluí-lo na lista prévia, mantendo formalmente inalterado o perímetro do seu setor censitário."
+        ],
+        "answer": 0,
+        "explain": "A coleta deve restringir-se ao setor do Recenseador, sem coletar fora dele nem alterar seu perímetro. A alternativa de visitar e incluir o estabelecimento é tentadora porque invoca a regra de visitar endereços ausentes da lista prévia, mas essa regra não autoriza ultrapassar o limite do setor.",
+        "topic": "Setor censitário e limites de coleta"
+      },
+      {
+        "q": "Antes de iniciar a coleta, um Recenseador precisa, nesta ordem: consultar a descrição dos limites do seu setor; situar esse setor entre todos os setores do município; e acessar, em um tablet, mapa digital, lista prévia e questionários. Quais instrumentos correspondem, respectivamente, a essas três necessidades?",
+        "options": [
+          "Mapa Municipal Estatístico (MME), Mapa do Setor e Manual do Recenseador.",
+          "Descritivo do Setor, Mapa do Setor e DMC (tablet de coleta).",
+          "Mapa do Setor, DMC (tablet) e Mapa Municipal Estatístico (MME).",
+          "Mapa do Setor, Mapa Municipal Estatístico (MME) e DMC (tablet)."
+        ],
+        "answer": 3,
+        "explain": "A descrição dos limites consta no verso do Mapa do Setor, o MME reúne todos os setores do município e o DMC é o tablet com mapa digital, lista prévia e questionários. A alternativa iniciada pelo Descritivo do Setor é tentadora pelo nome, mas atribui ao Mapa do Setor a visão de conjunto dos setores, que a aula atribui ao MME.",
+        "topic": "Instrumentos de trabalho"
+      },
+      {
+        "q": "Ao atualizar a lista prévia em campo, um Recenseador excluiu um endereço existente que havia confirmado e manteve um endereço que não foi encontrado. No mesmo setor, ele visitou e incluiu um estabelecimento novo que não constava da lista inicial. Qual avaliação desse procedimento está correta?",
+        "options": [
+          "Está correto, pois o endereço confirmado deve sair da lista e o não encontrado deve permanecer para uma nova tentativa de localização.",
+          "Está incorreto apenas pela inclusão do estabelecimento novo, pois somente endereços da lista inicial devem ser visitados e registrados.",
+          "Está parcialmente correto, pois manter o endereço não encontrado está certo, mas o endereço existente confirmado não deveria ser excluído.",
+          "Está incorreto nos dois primeiros casos: não se exclui o existente confirmado, mas exclui-se o não encontrado; incluir o novo está correto."
+        ],
+        "answer": 3,
+        "explain": "A atualização da lista prévia em campo exige confirmar os endereços existentes, excluir os não encontrados e incluir os novos estabelecimentos encontrados. A alternativa que aprova o procedimento é tentadora por tratar a lista como registro de pendências, mas inverte as providências previstas para o endereço confirmado e para o não encontrado.",
+        "topic": "Atualização da lista prévia"
+      }
+    ],
+    "extras": []
+  },
+  {
+    "aula": "pt-1",
+    "base": [
+      {
+        "q": "Considere o trecho. Título: “Celulares em sala”. “O uso descontrolado de celulares reduz a atenção dos alunos durante as aulas. Em uma turma observada, vários estudantes consultaram mensagens no meio de uma explicação.” A combinação correta entre tema e ideia central é:",
+        "options": [
+          "Tema: consulta de mensagens em aula; ideia central: o uso de celulares deve ser sempre proibido nas escolas.",
+          "Tema: atenção dos alunos em aula; ideia central: vários estudantes consultaram mensagens durante uma explicação.",
+          "Tema: uso de celulares em sala de aula; ideia central: o uso descontrolado reduz a atenção dos alunos nas aulas.",
+          "Tema: redução da atenção dos alunos; ideia central: o uso de celulares em sala durante as atividades escolares."
+        ],
+        "answer": 2,
+        "explain": "O tema é o assunto, o uso de celulares em sala, e a ideia central é o que se afirma sobre ele: o uso descontrolado reduz a atenção dos alunos. A alternativa que inverte os papéis apresenta como ideia central apenas um assunto, sem afirmação, enquanto o episódio das mensagens é só um exemplo, ou seja, um detalhe.",
+        "topic": "Tema e ideia central"
+      },
+      {
+        "q": "Leia o trecho: “Depois que a escola criou um clube de leitura no intervalo, alunos que antes não retiravam livros passaram a frequentar a biblioteca.” Qual conclusão é uma inferência permitida pelo texto, sem ir além dele?",
+        "options": [
+          "O clube de leitura despertou interesse pela biblioteca em alunos que antes não retiravam livros da instituição.",
+          "Todos os alunos da escola passaram a retirar livros semanalmente após a criação do clube de leitura no intervalo.",
+          "O clube de leitura foi criado porque a direção considerava baixo o desempenho dos alunos em língua portuguesa.",
+          "O clube de leitura elevou as notas dos alunos que passaram a frequentar a biblioteca depois de sua criação."
+        ],
+        "answer": 0,
+        "explain": "A inferência correta nasce das pistas do texto: alunos que não retiravam livros passaram a frequentar a biblioteca, o que permite concluir o despertar de interesse por ela. A alternativa das notas é tentadora por parecer plausível no mundo real, mas o texto nada diz sobre notas, e na prova vale só o que o texto permite concluir.",
+        "topic": "Inferência a partir de pistas"
+      },
+      {
+        "q": "Um candidato, diante de um parágrafo novo, começa sublinhando um dado numérico do meio, toma esse dado como ideia central e só depois lê o título e o primeiro parágrafo para definir o tema. Segundo a aula, a avaliação mais precisa desse procedimento é que ele:",
+        "options": [
+          "inverteu a busca do tema e tomou um detalhe isolado como ideia central, que costuma ficar no início ou na conclusão do parágrafo.",
+          "confundiu tema com inferência, pois o dado numérico é o assunto geral e o título apenas sugere uma conclusão além do texto.",
+          "fez uma inferência válida, pois um dado isolado do meio permite concluir a ideia central sem conferir título, início ou conclusão.",
+          "seguiu a ordem indicada, pois o tema se define depois da ideia central e o dado numérico do meio costuma resumir todo o parágrafo."
+        ],
+        "answer": 0,
+        "explain": "A aula manda buscar o tema no título e no primeiro parágrafo e procurar a ideia central no início ou na conclusão de cada parágrafo, tratando dado isolado como detalhe. A alternativa da inferência válida é tentadora, mas inferir é concluir a partir das pistas do texto, não dispensar sua estrutura e promover um detalhe a ideia central.",
+        "topic": "Procedimento de leitura e detalhe"
+      }
+    ],
+    "extras": []
+  }
+]

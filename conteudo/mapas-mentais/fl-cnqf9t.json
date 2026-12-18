@@ -1,0 +1,62 @@
+{
+  "center": "Regiões Norte, Sudeste e Sul",
+  "branches": [
+    {
+      "title": "Norte: território e natureza",
+      "points": [
+        "Maior extensão territorial; sete estados; Pará mais povoado",
+        "Bacia Amazônica, maior do mundo, inclui hidrografia de Roraima",
+        "Acre: Rio Branco, GMT-5, mata intocável, transporte fluvial",
+        "Amazonas: acesso aéreo/fluvial; igapós, várzeas e baixos platôs",
+        "Rondônia: Porto Velho; maioria coberta por floresta amazônica"
+      ]
+    },
+    {
+      "title": "Norte: climas e fronteiras",
+      "points": [
+        "Amapá: clima equatorial superúmido",
+        "Roraima: climas equatorial e tropical úmido",
+        "Roraima: grande território indígena; já integrou o Amazonas",
+        "Fronteiras: Acre–Peru/Bolívia; Amapá–Guiana Francesa/Suriname",
+        "Amazonas: fronteiras com Venezuela, Peru e Colômbia"
+      ]
+    },
+    {
+      "title": "Norte: economia",
+      "points": [
+        "Amapá: baseado no extrativismo",
+        "Rondônia: agropecuária e extrativismo",
+        "Pará: exporta alumínio e minério de ferro",
+        "Amazonas: Zona Franca de Manaus, principal zona industrial"
+      ]
+    },
+    {
+      "title": "Sudeste: economia e clima",
+      "points": [
+        "Maior desenvolvimento econômico do Brasil",
+        "Litoral com clima tropical atlântico",
+        "Minas Gerais: terceiro estado mais rico",
+        "São Paulo: capital São Paulo; clima subtropical úmido",
+        "São Paulo: cana-de-açúcar, café e laranja na agricultura"
+      ]
+    },
+    {
+      "title": "Rio e Espírito Santo",
+      "points": [
+        "Rio de Janeiro: capital homônima; turismo, indústria, extrativismo mineral",
+        "Extração de petróleo entre principais formas de rendimento",
+        "Espírito Santo já foi anexado à Bahia",
+        "Vitória: capital e porto exportador de minério de ferro"
+      ]
+    },
+    {
+      "title": "Sul: população e capitais",
+      "points": [
+        "Santa Catarina: menor e menos populosa; não Paraná",
+        "Paraná: capital Curitiba; altos índices de IDH",
+        "PIB paranaense em desaquecimento, acompanhando ritmo nacional",
+        "Rio Grande do Sul: capital Porto Alegre"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "center": "Estrutura Terrestre: Atmosfera",
+  "branches": [
+    {
+      "title": "Troposfera e estratosfera",
+      "points": [
+        "Ordem: troposfera, estratosfera, mesosfera, termosfera e exosfera",
+        "Troposfera mais baixa: fenômenos meteorológicos, única respiração normal",
+        "Tropopausa entre troposfera/estratosfera; distância varia, pequenas variações climáticas",
+        "Estratosfera: pouco vapor d'água/nuvens, ar horizontal, aviões supersônicos"
+      ]
+    },
+    {
+      "title": "Mesosfera e termosfera",
+      "points": [
+        "Mesosfera concentra grandes quantidades de átomos de ferro",
+        "Mesopausa fica entre mesosfera e termosfera",
+        "Termosfera: hélio, nitrogênio e oxigênio; ocorrem auroras"
+      ]
+    },
+    {
+      "title": "Efeito estufa",
+      "points": [
+        "Retenção da irradiação solar, essencial à vida",
+        "Problema é seu agravamento, não sua existência",
+        "Gases: gás carbônico, metano e óxido nitroso",
+        "Digestão de gado/ruminantes emite metano",
+        "Degelo das calotas polares, nível oceânico sobe, ecossistemas alterados"
+      ]
+    },
+    {
+      "title": "Poluição e clima urbano",
+      "points": [
+        "CO₂: queima de carvão mineral, gás natural, óleos combustíveis",
+        "Poluição atmosférica vem da queima de combustíveis fósseis",
+        "Ilhas de calor: alta urbanização, regiões de baixa pressão",
+        "Causas: concreto, automóveis, verticalização, menos áreas verdes, vidros espelhados",
+        "Inversão: ar frio em baixas altitudes, quente nas elevadas"
+      ]
+    },
+    {
+      "title": "Fontes energéticas",
+      "points": [
+        "Principais: petróleo, álcool, termoelétrica, gás natural, carvão mineral, xisto",
+        "Petróleo não renovável; álcool renovável, menos poluente que ele",
+        "Gás natural finito, incolor e inodoro",
+        "Gás natural pode causar incêndios e asfixia",
+        "Gás natural: solução para possível crise petrolífera"
+      ]
+    },
+    {
+      "title": "Xisto brasileiro",
+      "points": [
+        "Brasil: segundo maior produtor mundial de xisto",
+        "Petrobras tem tecnologia de ponta na exploração/processamento",
+        "Unidade em São Mateus do Sul"
+      ]
+    },
+    {
+      "title": "OPEP e crises petrolíferas",
+      "points": [
+        "OPEP: Organização dos Países Exportadores de Petróleo",
+        "Primeira, 1973: países árabes produtores elevaram preço do barril",
+        "Segunda: revolução xiita desorganizou setor produtivo iraniano"
+      ]
+    }
+  ]
+}

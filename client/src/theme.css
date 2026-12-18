@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 11px; --text-xs--line-height: 15px;
+  --text-sm: 13px; --text-sm--line-height: 18px;
+  --text-base: 15px; --text-base--line-height: 22px;
+  --text-lg: 17px; --text-lg--line-height: 24px;
+  --text-xl: 20px; --text-xl--line-height: 26px;
+  --text-2xl: 24px; --text-2xl--line-height: 30px;
+  --text-3xl: 30px; --text-3xl--line-height: 36px;
+  --font-display: "Archivo", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #F7F8F9;
+  --surface: #FFFFFF;
+  --surface2: #EEF1F3;
+  --text: #0B1220;
+  --dim: #6B7787;
+  --border: #E2E6EA;
+  --accent: #0891B2;
+  --on-accent: #FFFFFF;
+  --accent-soft: #ECFEFF;
+  --accent-text: #FFFFFF;
+  --gold: #B45309;
+  --danger: #DC2626;
+  --success: #059669;
+  --radius: 10px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0A0E13; --surface: #11161D; --surface2: #1A212B;
+    --text: #E6EDF3; --dim: #8A99A8; --border: #1F2A36;
+    --accent: #22D3EE; --on-accent: #06202B; --accent-soft: #0E2A33; --accent-text: #06202B;
+    --gold: #F59E0B; --danger: #F87171; --success: #34D399;
+  }
+}
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+  h1, h2, h3, .font-display { font-family: var(--font-display); letter-spacing: -0.01em; }
+  body { -webkit-font-smoothing: antialiased; }
+}
+.font-mono-tech { font-family: var(--font-mono); }
+.flip-inner { transition: transform .4s cubic-bezier(.4,0,.2,1); transform-style: preserve-3d; position: relative; }
+.flip-flipped { transform: rotateY(180deg); }
+.flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip-back { transform: rotateY(180deg); position: absolute; inset: 0; }

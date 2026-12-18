@@ -1,0 +1,49 @@
+{
+  "center": "Estatística: média, mediana e desvio",
+  "branches": [
+    {
+      "title": "Média = dados/total",
+      "points": [
+        "Escreva a fórmula antes de montar a equação",
+        "Recuperar soma: multiplicar pelo total (1,8 × 20 = 36)",
+        "Exemplo: (36 − 0,2) / 20 = 1,79",
+        "Ao adicionar x dados, total também aumenta",
+        "Motorista rumo a 4,8: numerador (80+x)·5"
+      ]
+    },
+    {
+      "title": "Média ponderada",
+      "points": [
+        "Leia a unidade pedida no enunciado",
+        "Dose por radiografia: multiplicar doses pelas radiografias",
+        "Dividir pela quantidade de radiografias"
+      ]
+    },
+    {
+      "title": "Mediana",
+      "points": [
+        "Total ímpar: termo central",
+        "Total par: média dos dois centrais ordenados"
+      ]
+    },
+    {
+      "title": "Dados em faixas",
+      "points": [
+        "Dados contínuos, como faixas salariais",
+        "Média: usar o meio, 1600–2000 → 1800",
+        "Mediana: separar faixa do meio proporcionalmente",
+        "Valores iguais dos dois lados: 5 e 3",
+        "Resolver com regra de três"
+      ]
+    },
+    {
+      "title": "Desvio, variância e padrão",
+      "points": [
+        "Desvio = dado − média (73 − 70 = 3)",
+        "Variância: média dos quadrados dos desvios",
+        "Variância fica ao quadrado, como anos²",
+        "Desvio padrão = raiz quadrada da variância"
+      ]
+    }
+  ]
+}

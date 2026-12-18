@@ -1,0 +1,75 @@
+{
+  "center": "Sociologia e relações sociais",
+  "branches": [
+    {
+      "title": "Origem e Positivismo",
+      "points": [
+        "Nasce com Revolução Industrial e Iluminismo",
+        "Método científico estuda relações sociais",
+        "Comte: progresso exige ordem, razão, ciência",
+        "Três estados: teológico, metafísico, positivo",
+        "Bases: religião, razão e ciência, respectivamente"
+      ]
+    },
+    {
+      "title": "Durkheim e coesão",
+      "points": [
+        "Fato social externo, coercitivo, geral molda indivíduo",
+        "Consciência coletiva forma consciência individual",
+        "Funcionalismo: cada parte tem função social",
+        "Normal gera coesão; patológico gera anomia",
+        "Mecânica: pré-industrial; orgânica: industrial, maior divisão"
+      ]
+    },
+    {
+      "title": "Marx e exploração",
+      "points": [
+        "Materialismo: infraestrutura produtiva define superestrutura",
+        "Luta de classes move história pela exploração",
+        "Mais-valia: produção gerada menos salário",
+        "Alienação: não reconhecer-se no produto",
+        "Fetichismo: troca supera uso; ideologia naturaliza desigualdade"
+      ]
+    },
+    {
+      "title": "Weber e dominação",
+      "points": [
+        "Ações individuais determinam estrutura social",
+        "Racionalização espalha cálculo e planejamento",
+        "Tradicional e afetiva: ações espontâneas",
+        "Racional: por valores ou por fins",
+        "Dominação legítima: tradicional, carismática, racional-legal"
+      ]
+    },
+    {
+      "title": "Bourdieu e capitais",
+      "points": [
+        "Habitat: repertório adquirido de ação social",
+        "Econômico: bens/renda; cultural: saberes",
+        "Social: contatos; simbólico: prestígio",
+        "Violência simbólica naturaliza desigualdades culturais, raciais, gênero",
+        "Poder simbólico: homem/mulher, branco/negro"
+      ]
+    },
+    {
+      "title": "Bauman e Elias",
+      "points": [
+        "Modernidade líquida: mudanças contínuas, sem solidez",
+        "Sujeitos líquidos: imediatistas, superficiais, individualistas",
+        "Amor líquido: relações frágeis e voláteis",
+        "Elias: processo civilizador, sem padrões fixos",
+        "Teia de interdependência em constante transformação"
+      ]
+    },
+    {
+      "title": "Racismo e feminismo",
+      "points": [
+        "Darwinismo social e racismo científico hierarquizavam raças",
+        "Freyre: miscigenação gera democracia racial harmoniosa",
+        "Florestan: mito; racismo velado e estrutural persiste",
+        "Ondas: voto/trabalho, direitos amplos, terceira em 1990",
+        "Beauvoir: ser mulher é construção cultural"
+      ]
+    }
+  ]
+}

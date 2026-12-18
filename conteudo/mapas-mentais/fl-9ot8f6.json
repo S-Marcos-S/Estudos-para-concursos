@@ -1,0 +1,75 @@
+{
+  "center": "Século XX: Guerras e Bipolarização",
+  "branches": [
+    {
+      "title": "Primeira Guerra e Rússia",
+      "points": [
+        "Paz armada, imperialismo, revanchismo e nacionalismos rivais",
+        "Estopim: assassinato de Francisco Ferdinando",
+        "Tríplice Aliança contra Entente; EUA entram depois",
+        "Versalhes culpa Alemanha: indenizações, perdas e corredor polonês",
+        "Fim de impérios, hegemonia dos EUA; NEP russa"
+      ]
+    },
+    {
+      "title": "Crise de 1929",
+      "points": [
+        "Superprodução: produzia-se mais do que se vendia",
+        "Especulação forma bolha; quebra de Nova York",
+        "Desemprego, endividamento; só URSS escapa da crise",
+        "Crise favorece autoritarismos, sobretudo na Alemanha",
+        "New Deal: intervenção estatal keynesiana, não liberal"
+      ]
+    },
+    {
+      "title": "Fascismo e Nazismo",
+      "points": [
+        "Extrema direita totalitária: partido único, culto ao líder",
+        "Cresce da descrença democrática, antissocialismo e apoio empresarial",
+        "Hitler chanceler sem golpe; Nuremberg persegue judeus",
+        "Franco na Espanha, Salazar em Portugal, Guernica bombardeada",
+        "Espaço vital e apaziguamento: Renânia, Áustria, Sudetos"
+      ]
+    },
+    {
+      "title": "Segunda Guerra Mundial",
+      "points": [
+        "Eixo (Alemanha, Itália, Japão) contra Aliados",
+        "Barbarossa invade URSS; Japão ataca Pearl Harbor",
+        "Virada: Stalingrado soviética e Dia D na Normandia",
+        "Hiroshima e Nagasaki forçam rendição japonesa",
+        "60 milhões mortos; ONU, Nuremberg e Guerra Fria"
+      ]
+    },
+    {
+      "title": "Guerra Fria e Bipolarização",
+      "points": [
+        "EUA x URSS: destruição mútua evita guerra direta",
+        "Cortina de ferro divide Europa; Muro de Berlim",
+        "Truman contém socialismo; Marshall financia Europa capitalista",
+        "Kominform/Comecon e Varsóvia contra OTAN ocidental",
+        "Khrushchev denuncia Stalin, propõe coexistência; cai após Cuba"
+      ]
+    },
+    {
+      "title": "Descolonização Afro-Asiática",
+      "points": [
+        "Potências enfraquecidas; colônias ganham experiência de combate",
+        "ONU defende autodeterminação; Bandung impulsiona independências",
+        "Gandhi: desobediência civil pacífica e Marcha do Sal",
+        "Índia independente em 1947, fragmentada por religião",
+        "Em 1974, Cravos encerra salazarismo e guerras coloniais"
+      ]
+    },
+    {
+      "title": "Segregação e Pós-Guerra Fria",
+      "points": [
+        "Jim Crow segrega EUA; Rosa Parks resiste",
+        "King pacifista, Malcolm combativo; Black Power e Panteras",
+        "Klerk e Mandela encerram apartheid sul-africano",
+        "Glasnost (transparência) e Perestroika (reforma econômica) de Gorbachev",
+        "URSS cai em 1991; blocos econômicos, Bush antiterror"
+      ]
+    }
+  ]
+}

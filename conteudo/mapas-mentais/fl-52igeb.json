@@ -1,0 +1,74 @@
+{
+  "center": "Política: poder, Estado e cidadania",
+  "branches": [
+    {
+      "title": "Fundamentos e Estado",
+      "points": [
+        "Política cresceu sob grande influência de Aristóteles",
+        "Sociologia política: poder, Estado e dever político",
+        "Estado: forma máxima de organização humana",
+        "Responsável pela organização e pelo controle social",
+        "Estado e governo são conceitos diferentes"
+      ]
+    },
+    {
+      "title": "Soberania e Estado moderno",
+      "points": [
+        "Estados modernos: pós-dissolução do Império Romano; Maquiavel consolidou termo",
+        "Soberano: um governo, um povo, um território",
+        "Soberania começa na independência reconhecida; constituição escrita, lei máxima",
+        "Montevidéu, pouco aceita: povo permanente, território definido, governo, relações externas",
+        "Formas: absolutista, socialista, liberal, neoliberal, totalitarista, bem-estar social"
+      ]
+    },
+    {
+      "title": "Formas de governo",
+      "points": [
+        "Mais conhecidas: monarquia e república",
+        "Regimes principais: autocrático e democrático",
+        "Monarquia absolutista ou parlamentarista",
+        "Constitucional: Constituição regula rei; primeiro-ministro chefia governo",
+        "Parlamentarismo: governo do parlamento, não do monarca"
+      ]
+    },
+    {
+      "title": "República e Brasil",
+      "points": [
+        "Sistema presidencialista ou parlamentarista",
+        "Presidencialista pode não ser democrática: Nicolás Maduro, Venezuela",
+        "Brasil: República Federativa",
+        "Presidente eleito diretamente pelo povo",
+        "País dividido em unidades federativas"
+      ]
+    },
+    {
+      "title": "Estado Democrático de Direito",
+      "points": [
+        "Brasil assim definido após regime ditatorial",
+        "Garante direitos sociais, individuais e liberdade",
+        "Ninguém está acima da lei",
+        "Divisão igualitária: legislativo, executivo e judiciário"
+      ]
+    },
+    {
+      "title": "Três poderes",
+      "points": [
+        "Executivo executa leis: presidente, governadores, prefeitos",
+        "Legislativo propõe emendas e projetos de leis",
+        "Congresso Nacional, assembleias legislativas, câmara de vereadores",
+        "Judiciário: STF, STJ, TST e tribunais de justiça",
+        "Judiciário pode reprovar leis aprovadas por legislativo e executivo"
+      ]
+    },
+    {
+      "title": "Direitos e cidadania",
+      "points": [
+        "Políticos: participação nas decisões de governo; civis: liberdades individuais",
+        "Sociais: saúde, educação e justiça",
+        "Cidadania garante direitos políticos, civis e sociais",
+        "Declaração Universal dos Direitos Humanos proposta pela ONU em 1948",
+        "Liberdades acima dos poderes nacionais; Brasil: Constituição de 1988"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "center": "Normalidade das Soluções",
+  "branches": [
+    {
+      "title": "Foco da Aula",
+      "points": [
+        "Normalidade representada pelo símbolo N",
+        "Relaciona equivalente-grama ao volume",
+        "Identificar símbolos e montar cálculo"
+      ]
+    },
+    {
+      "title": "Fórmula da Normalidade",
+      "points": [
+        "N = eg/V",
+        "N resulta da divisão eg/V",
+        "Memorizar relação e posição dos símbolos"
+      ]
+    },
+    {
+      "title": "Significado dos Símbolos",
+      "points": [
+        "N — normalidade",
+        "eg — equivalente-grama",
+        "V — volume"
+      ]
+    },
+    {
+      "title": "Como Usar a Relação",
+      "points": [
+        "Substituir eg e V e dividir",
+        "Isolar a incógnita buscada",
+        "eg = N × V; V = eg/N",
+        "Uma fórmula para três grandezas"
+      ]
+    }
+  ]
+}

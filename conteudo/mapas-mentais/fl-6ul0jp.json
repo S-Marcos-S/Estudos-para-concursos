@@ -1,0 +1,72 @@
+{
+  "center": "Modos e Tempos Verbais",
+  "branches": [
+    {
+      "title": "Literal x Contexto",
+      "points": [
+        "Identifique forma; verifique uso básico ou deslocado",
+        "Acepção literal difere do sentido contextual",
+        "Exemplo: passado com valor de polidez"
+      ]
+    },
+    {
+      "title": "Presente do Indicativo",
+      "points": [
+        "Literal: ação no momento da fala",
+        "Hábito: 'Às quintas-feiras estudo Português'",
+        "Vivacidade histórica: 'Em 1492, Colombo descobre América'",
+        "Atemporal: definições, conceitos e fatos gerais",
+        "Futuro certo: 'Amanhã eu te ligo!'"
+      ]
+    },
+    {
+      "title": "Pretéritos do Indicativo",
+      "points": [
+        "Perfeito: ação concluída; composto perdura no presente",
+        "Imperfeito: passado durativo ou repetitivo, sem fim exato",
+        "Imperfeito imaginário: 'Era uma vez...'",
+        "Imperfeito polidez: 'Você podia me fazer favor?'",
+        "Mais-que-perfeito: passado do passado; desejo ('Quisera eu!')"
+      ]
+    },
+    {
+      "title": "Futuros e Imperativo",
+      "points": [
+        "Futuro presente: posterior à fala; pode ordenar",
+        "Futuro presente interrogativo: incerteza ou dúvida",
+        "Futuro pretérito: futuro em relação ao passado",
+        "Futuro pretérito: 'Seria falha humana...?' incerteza passada",
+        "Imperativo: ordem, pedido, conselho; pode indicar condição"
+      ]
+    },
+    {
+      "title": "Subjuntivo Presente e Composto",
+      "points": [
+        "Presente: possibilidades e desejos, frases optativas",
+        "'Que eu consiga aprovação!': que de realce",
+        "'É provável que compareça'; 'Bons ventos te levem!'",
+        "Composto: ter/haver no presente + particípio",
+        "Composto: já ocorrido ou encerrado antes de outro evento"
+      ]
+    },
+    {
+      "title": "Condição no Subjuntivo",
+      "points": [
+        "Imperfeito: condição passada não realizada/realizável",
+        "'Se estivesse aqui mais cedo, veria...'",
+        "Mais-que-perfeito composto = forma simples equivalente",
+        "'Tivessem prestado/respondido' = 'prestassem/respondessem'",
+        "Futuro: condição futura possível ('Quando for nomeado...')"
+      ]
+    },
+    {
+      "title": "Síntese: Não Confundir",
+      "points": [
+        "Desejo: presente subjuntivo; mais-que-perfeito indicativo",
+        "Incerteza: futuros presente (pergunta) e pretérito (passado)",
+        "Condição: futuro subjuntivo; 'Estude..., e resultados virão'",
+        "Presente deslocado: hábito, vivacidade, atemporalidade, certeza futura"
+      ]
+    }
+  ]
+}

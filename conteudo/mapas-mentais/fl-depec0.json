@@ -1,0 +1,72 @@
+{
+  "center": "Química Orgânica II",
+  "branches": [
+    {
+      "title": "Compostos Naturais",
+      "points": [
+        "Petróleo, carvão mineral, glicídios, lipídios, aminoácidos",
+        "Petróleo: predominantemente hidrocarbonetos; matéria-prima: plâncton",
+        "Carvão mineral: fossilização da madeira",
+        "Hulha é uma variedade do carvão mineral"
+      ]
+    },
+    {
+      "title": "Propriedades e Moléculas Naturais",
+      "points": [
+        "Hidrocarbonetos apolares: baixos pontos de fusão e ebulição",
+        "Hidrocarbonetos: predominam interações de Van der Waals",
+        "Éteres, ésteres, cetonas, aldeídos polares; anéis aromáticos: grande estabilidade",
+        "Glicídios: açúcares/hidratos de carbono; lipídios: ésteres de ácidos graxos",
+        "Lipídios insolúveis em água, solúveis em solventes orgânicos; aminoácidos: duas funções"
+      ]
+    },
+    {
+      "title": "Reações e Adição",
+      "points": [
+        "Adição, substituição, eliminação, redução, oxidação, polimerização",
+        "Adição normalmente quebra ligação pi (π)",
+        "Ocorre em alcenos, alcinos, cetonas e aldeídos",
+        "Em alcenos: hidrogenação, halogenação, hidrohalogenação, hidratação",
+        "Markownikoff (hidrohalogenação/hidratação): hidrogênio vai ao carbono mais hidrogenado"
+      ]
+    },
+    {
+      "title": "Substituição, Eliminação e Redução",
+      "points": [
+        "Substituição: troca de ligante em alcanos e aromáticos",
+        "Alcanos: halogenação (luz violeta, altas temperaturas), nitração, sulfonação",
+        "Eliminação: saída de ligantes sem substituição, forma ligação pi (π)",
+        "Saytzeff (desidratação de álcoois): hidrogênio sai do carbono menos hidrogenado",
+        "Redução: ocorre entrada de hidrogênio"
+      ]
+    },
+    {
+      "title": "Oxidação Branda e Ozonólise",
+      "points": [
+        "Pode ser energética, branda ou por ozonólise",
+        "Ozonólise: adição de ozônio, clivagem em dois fragmentos",
+        "Branda rompe uma ligação da dupla",
+        "Branda: solução diluída básica/neutra de KMnO4, reativo de Baeyer"
+      ]
+    },
+    {
+      "title": "Oxidação Energética",
+      "points": [
+        "Usa solução ácida concentrada de KMnO4",
+        "Alcenos: produto depende dos hidrogênios do carbono da dupla ligação",
+        "0 hidrogênios: cetona; 1 hidrogênio: ácido; 2 hidrogênios: gás carbônico",
+        "Álcoois e aldeídos: hidroxila convertida em carbonila",
+        "Posteriormente, carbonila convertida em carboxila"
+      ]
+    },
+    {
+      "title": "Polímeros",
+      "points": [
+        "Formados pela união de monômeros, moléculas menores",
+        "Tipos: de adição, de condensação, copolímeros",
+        "De adição: sequência de monômeros iguais",
+        "De condensação: monômeros iguais, liberação de água"
+      ]
+    }
+  ]
+}

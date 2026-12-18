@@ -1,0 +1,46 @@
+{
+  "center": "Isotermas e Temperatura Constante",
+  "branches": [
+    {
+      "title": "Gráficos de Temperatura",
+      "points": [
+        "Nem sempre é óbvio identificar o valor constante",
+        "Recurso visual liga pontos de igual temperatura",
+        "Aplicar o recurso e interpretar o resultado"
+      ]
+    },
+    {
+      "title": "O que são isotermas",
+      "points": [
+        "São hipérboles que indicam temperaturas iguais",
+        "Unem no gráfico pontos de mesmo valor",
+        "Ferramenta central dessa análise"
+      ]
+    },
+    {
+      "title": "Como Encontrar Pontos",
+      "points": [
+        "Desenhe as isotermas no gráfico",
+        "Procure pontos sobre a mesma isoterma",
+        "Pontos na mesma linha têm mesma temperatura",
+        "Conclua: esses pontos têm temperatura constante"
+      ]
+    },
+    {
+      "title": "Resultado no Exemplo",
+      "points": [
+        "Únicos pontos que se encontram são B e D",
+        "B e D têm a mesma temperatura"
+      ]
+    },
+    {
+      "title": "Pontos-Chave",
+      "points": [
+        "Isotermas: hipérboles de temperaturas iguais",
+        "Desenhe isotermas para achar temperatura constante",
+        "Mesma isoterma, mesma temperatura",
+        "No exemplo, únicos pontos são B e D"
+      ]
+    }
+  ]
+}

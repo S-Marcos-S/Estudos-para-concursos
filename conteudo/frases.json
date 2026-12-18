@@ -1,0 +1,262 @@
+[
+  {
+    "pack": 1,
+    "topic": "Classes gramaticais",
+    "phrase": "Aquela fila andava lentamente, mas ninguém reclamava do atendimento.",
+    "question": "Na frase, qual é a classe gramatical da palavra \"lentamente\"?",
+    "answer": 2,
+    "explanation": "Palavras terminadas em \"-mente\" frequentemente são advérbios de modo. O teste é perguntar \"como?\" ao verbo: andava como? Lentamente. Como modifica o verbo e permanece invariável, é advérbio, não adjetivo.",
+    "options": [
+      {
+        "text": "Adjetivo",
+        "why": "O adjetivo qualifica um substantivo e pode concordar com ele. \"Lentamente\" não qualifica \"fila\"; modifica o verbo \"andava\" e é invariável."
+      },
+      {
+        "text": "Substantivo",
+        "why": "O substantivo nomeia seres, coisas ou ideias. \"Lentamente\" não nomeia nada; indica o modo como a fila andava."
+      },
+      {
+        "text": "Advérbio de modo",
+        "why": "Correta: \"lentamente\" modifica o verbo \"andava\", indicando como a ação ocorria, função típica do advérbio de modo."
+      },
+      {
+        "text": "Preposição",
+        "why": "A preposição liga termos e estabelece relação entre eles. \"Lentamente\" não faz essa ligação; acrescenta uma circunstância ao verbo."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Verbo: tempo e modo",
+    "phrase": "Se tivéssemos mais tempo na agência, revisaríamos todos os relatórios com calma.",
+    "question": "A forma verbal \"tivéssemos\" está em que tempo e modo, e o que ela indica?",
+    "answer": 0,
+    "explanation": "Na estrutura \"se + pretérito imperfeito do subjuntivo\", apresenta-se uma condição hipotética, e a consequência costuma vir no futuro do pretérito do indicativo. É o padrão de \"se tivéssemos..., revisaríamos...\".",
+    "options": [
+      {
+        "text": "Pretérito imperfeito do subjuntivo; indica uma condição hipotética",
+        "why": "Correta: \"se tivéssemos\" apresenta uma hipótese contrária à situação atual, uso característico do pretérito imperfeito do subjuntivo."
+      },
+      {
+        "text": "Futuro do pretérito do indicativo; indica uma consequência hipotética",
+        "why": "Essa é a classificação de \"revisaríamos\", que expressa a consequência. \"Tivéssemos\" expressa a condição introduzida por \"se\"."
+      },
+      {
+        "text": "Pretérito perfeito do indicativo; indica um fato concluído e certo",
+        "why": "O pretérito perfeito de \"ter\" na primeira pessoa do plural é \"tivemos\", sem acento circunflexo. Além disso, a frase não afirma um fato certo."
+      },
+      {
+        "text": "Presente do subjuntivo; indica uma possibilidade atual",
+        "why": "O presente do subjuntivo de \"ter\" seria \"tenhamos\". A forma \"tivéssemos\" pertence ao pretérito imperfeito do subjuntivo."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Sujeito",
+    "phrase": "Entregaram os documentos na recepção durante a manhã.",
+    "question": "Qual é o sujeito da frase e como ele se classifica?",
+    "answer": 3,
+    "explanation": "Verbo na terceira pessoa do plural, sem sujeito expresso e sem referente anterior identificável, indica sujeito indeterminado. Difere do sujeito oculto, em que se sabe quem pratica a ação pelo contexto.",
+    "options": [
+      {
+        "text": "Sujeito simples: \"os documentos\"",
+        "why": "\"Os documentos\" é o objeto direto: entregaram o quê? Os documentos. Esse termo sofre a ação, não a pratica."
+      },
+      {
+        "text": "Sujeito oculto: \"eles\", recuperável pelo contexto",
+        "why": "No sujeito oculto, o referente pode ser identificado pelo contexto ou pela desinência. Aqui não há antecedente que revele quem entregou."
+      },
+      {
+        "text": "Sujeito inexistente, pois o verbo é impessoal",
+        "why": "\"Entregar\" é um verbo pessoal e admite sujeito. O problema não é a inexistência de sujeito, mas a impossibilidade de identificá-lo."
+      },
+      {
+        "text": "Sujeito indeterminado, pois não se sabe quem entregou",
+        "why": "Correta: o verbo está na terceira pessoa do plural, sem sujeito expresso nem referente recuperável, o que caracteriza o sujeito indeterminado."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Predicado",
+    "phrase": "A nova servidora chegou cansada à reunião de segunda-feira.",
+    "question": "Como se classifica o predicado da frase e quais são os seus núcleos?",
+    "answer": 1,
+    "explanation": "Há predicado verbo-nominal quando coexistem um verbo de ação e um predicativo do sujeito. Em \"chegou cansada\", a servidora pratica a ação de chegar e, ao mesmo tempo, recebe a característica de estar cansada.",
+    "options": [
+      {
+        "text": "Predicado verbal; núcleo: \"chegou\"",
+        "why": "Essa análise ignora \"cansada\", que atribui uma característica à servidora no momento da chegada e também integra o predicado."
+      },
+      {
+        "text": "Predicado verbo-nominal; núcleos: \"chegou\" e \"cansada\"",
+        "why": "Correta: \"chegou\" expressa a ação e \"cansada\" é predicativo do sujeito, formando um predicado com núcleo verbal e núcleo nominal."
+      },
+      {
+        "text": "Predicado nominal; núcleo: \"cansada\"",
+        "why": "No predicado nominal, o verbo é de ligação. \"Chegou\" não é verbo de ligação, pois expressa deslocamento, uma ação."
+      },
+      {
+        "text": "Predicado verbo-nominal; núcleos: \"chegou\" e \"reunião\"",
+        "why": "\"Reunião\" indica o destino da servidora e não lhe atribui característica. O núcleo nominal é \"cansada\", predicativo do sujeito."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Transitividade e complementos",
+    "phrase": "A bibliotecária emprestou o livro de história ao aluno durante o intervalo.",
+    "question": "Quanto à transitividade, como se classifica o verbo \"emprestou\" e quais são os seus complementos?",
+    "answer": 2,
+    "explanation": "Para classificar a transitividade, pergunte ao verbo: emprestou o quê? O livro de história, objeto direto. Emprestou a quem? Ao aluno, objeto indireto. Com os dois complementos, o verbo é transitivo direto e indireto.",
+    "options": [
+      {
+        "text": "Transitivo direto; objeto direto: \"ao aluno\"",
+        "why": "\"Ao aluno\" é introduzido pela preposição \"a\", portanto não pode ser objeto direto. O objeto direto é \"o livro de história\"."
+      },
+      {
+        "text": "Transitivo indireto; objeto indireto: \"o livro de história\"",
+        "why": "\"O livro de história\" não é precedido de preposição e funciona como objeto direto. Além dele, o verbo exige o destinatário \"ao aluno\"."
+      },
+      {
+        "text": "Transitivo direto e indireto; objeto direto: \"o livro de história\"; objeto indireto: \"ao aluno\"",
+        "why": "Correta: empresta-se alguma coisa a alguém. A coisa emprestada é o objeto direto, e o destinatário, precedido de preposição, é o objeto indireto."
+      },
+      {
+        "text": "Intransitivo; \"o livro de história\" e \"ao aluno\" são adjuntos adverbiais",
+        "why": "Esses termos não indicam circunstâncias como tempo ou lugar; são exigidos pelo sentido de \"emprestar\", logo são complementos verbais."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Adjuntos",
+    "phrase": "No pátio da escola, as crianças brincavam alegremente depois da aula.",
+    "question": "Na frase, qual é a função sintática de \"alegremente\" e que circunstância ele expressa?",
+    "answer": 0,
+    "explanation": "O adjunto adverbial modifica o verbo e indica uma circunstância da ação. Como \"alegremente\" responde à pergunta \"brincavam como?\", é adjunto adverbial de modo.",
+    "options": [
+      {
+        "text": "Adjunto adverbial de modo",
+        "why": "Correta: \"alegremente\" modifica o verbo \"brincavam\", indicando o modo como as crianças brincavam."
+      },
+      {
+        "text": "Adjunto adnominal",
+        "why": "O adjunto adnominal modifica um substantivo. \"Alegremente\" não se liga a \"crianças\" nem a \"pátio\", mas ao verbo \"brincavam\"."
+      },
+      {
+        "text": "Predicativo do sujeito",
+        "why": "O predicativo seria um adjetivo concordando com o sujeito, como em \"brincavam alegres\". \"Alegremente\" é advérbio invariável e indica o modo da ação."
+      },
+      {
+        "text": "Objeto direto",
+        "why": "\"Brincavam\" está usado intransitivamente e \"alegremente\" não responde à pergunta \"brincavam o quê?\"; expressa apenas uma circunstância."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Aposto e vocativo",
+    "phrase": "Mariana, a nova gerente da agência, apresentou a equipe aos visitantes.",
+    "question": "Qual é a função do trecho \"a nova gerente da agência\", destacado entre vírgulas?",
+    "answer": 1,
+    "explanation": "O aposto explicativo esclarece ou identifica um termo anterior, geralmente entre vírgulas, e pode ser retirado sem destruir a estrutura da oração. Já o vocativo serve para chamar o interlocutor.",
+    "options": [
+      {
+        "text": "Vocativo, pois chama a interlocutora",
+        "why": "O vocativo interpela diretamente quem ouve. O trecho não chama Mariana; apenas a descreve, referindo-se a ela na terceira pessoa."
+      },
+      {
+        "text": "Aposto explicativo, pois esclarece quem é Mariana",
+        "why": "Correta: o trecho retoma e explica o termo \"Mariana\", identificando sua função, sem ser indispensável à estrutura básica da frase."
+      },
+      {
+        "text": "Parte de um sujeito composto formado por \"Mariana\" e pelo trecho",
+        "why": "O sujeito é apenas \"Mariana\", com quem o verbo \"apresentou\", no singular, concorda. O trecho apenas explica esse sujeito."
+      },
+      {
+        "text": "Adjunto adverbial, pois indica uma circunstância da apresentação",
+        "why": "O trecho não indica tempo, lugar ou modo da ação de apresentar. Ele se refere ao substantivo \"Mariana\", explicando quem ela é."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Predicativo e agente da passiva",
+    "phrase": "A praça foi reformada pela prefeitura no mês passado.",
+    "question": "Na frase, qual é a função sintática de \"pela prefeitura\"?",
+    "answer": 3,
+    "explanation": "Na voz passiva analítica, o sujeito sofre a ação e o agente da passiva, introduzido por \"por\" ou \"de\", indica quem a pratica. Na voz ativa, a frase seria: \"A prefeitura reformou a praça\".",
+    "options": [
+      {
+        "text": "Sujeito",
+        "why": "O sujeito é \"a praça\", que recebe a ação de ser reformada. \"Pela prefeitura\" indica quem praticou essa ação."
+      },
+      {
+        "text": "Objeto indireto",
+        "why": "Na voz passiva analítica, o termo preposicionado que indica o autor da ação é o agente da passiva, e não um complemento do verbo."
+      },
+      {
+        "text": "Adjunto adverbial de lugar",
+        "why": "\"Pela prefeitura\" não informa onde a reforma ocorreu, mas quem a executou. A circunstância de tempo é \"no mês passado\"."
+      },
+      {
+        "text": "Agente da passiva",
+        "why": "Correta: a frase está na voz passiva analítica (\"foi reformada\") e \"pela prefeitura\" indica quem pratica a ação sofrida pelo sujeito."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Orações coordenadas",
+    "phrase": "A viagem foi longa, mas todos chegaram descansados ao destino.",
+    "question": "Como se classifica a oração introduzida por \"mas\"?",
+    "answer": 2,
+    "explanation": "As orações coordenadas sindéticas são classificadas pelo valor da conjunção que as introduz. \"Mas\", \"porém\" e \"contudo\" expressam oposição ou ressalva, caracterizando a coordenada adversativa.",
+    "options": [
+      {
+        "text": "Coordenada sindética aditiva",
+        "why": "A oração aditiva soma ideias de mesmo sentido, com conjunções como \"e\" e \"nem\". Aqui há contraste entre a viagem longa e a chegada descansada."
+      },
+      {
+        "text": "Coordenada sindética conclusiva",
+        "why": "A oração conclusiva apresenta uma conclusão, com conjunções como \"logo\" e \"portanto\". \"Mas\" não conclui; introduz uma oposição."
+      },
+      {
+        "text": "Coordenada sindética adversativa",
+        "why": "Correta: a conjunção \"mas\" contrapõe as duas orações, opondo a longa duração da viagem ao fato de todos chegarem descansados."
+      },
+      {
+        "text": "Coordenada sindética alternativa",
+        "why": "A oração alternativa apresenta opções ou alternância, com conjunções como \"ou\" e \"ora... ora\". Não há escolha entre possibilidades na frase."
+      }
+    ]
+  },
+  {
+    "pack": 1,
+    "topic": "Orações subordinadas substantivas",
+    "phrase": "O servidor tinha certeza de que o benefício seria liberado.",
+    "question": "Como se classifica a oração \"de que o benefício seria liberado\"?",
+    "answer": 1,
+    "explanation": "Quando a oração subordinada completa o sentido de um nome (substantivo, adjetivo ou advérbio) e vem introduzida por preposição exigida por ele, é completiva nominal. O teste é substituir: \"tinha certeza disso\".",
+    "options": [
+      {
+        "text": "Subordinada substantiva objetiva indireta",
+        "why": "A objetiva indireta completa um verbo com preposição. Aqui a oração completa o substantivo \"certeza\", e não o verbo \"tinha\", cujo objeto direto é \"certeza\"."
+      },
+      {
+        "text": "Subordinada substantiva completiva nominal",
+        "why": "Correta: a oração, introduzida pela preposição \"de\", completa o sentido do substantivo \"certeza\", que exige esse complemento."
+      },
+      {
+        "text": "Subordinada substantiva subjetiva",
+        "why": "A oração subjetiva exerce a função de sujeito. Nesta frase, o sujeito já é \"o servidor\", e a oração subordinada complementa \"certeza\"."
+      },
+      {
+        "text": "Subordinada substantiva apositiva",
+        "why": "A apositiva explica um termo anterior sem ser exigida pela regência dele. Aqui a preposição \"de\" mostra que a oração é complemento exigido por \"certeza\"."
+      }
+    ]
+  }
+]

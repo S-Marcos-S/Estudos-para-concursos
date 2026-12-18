@@ -1,0 +1,37 @@
+{
+  "center": "Radioatividade: quatro grandezas",
+  "branches": [
+    {
+      "title": "Velocidade de desintegração",
+      "points": [
+        "Fórmula: v = Δn/Δt",
+        "Δn: variação da quantidade de átomos",
+        "Δt: tempo decorrido"
+      ]
+    },
+    {
+      "title": "Meia-vida",
+      "points": [
+        "Fórmula: P = t/x",
+        "t representa o tempo",
+        "x: quantidade de meias-vidas sofridas"
+      ]
+    },
+    {
+      "title": "Constante radioativa",
+      "points": [
+        "Fórmula: C = Δn/n",
+        "Δn: variação do mol de átomos desintegrados",
+        "n: número final de mol de átomos"
+      ]
+    },
+    {
+      "title": "Vida média",
+      "points": [
+        "Fórmula: Vm = 1/C",
+        "Equivale ao inverso de C",
+        "C: constante radioativa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+CREATE TABLE fc_gen_job (
+  id INTEGER PRIMARY KEY NOT NULL,
+  status TEXT NOT NULL DEFAULT 'idle',
+  requested INTEGER NOT NULL DEFAULT 0,
+  baseline INTEGER NOT NULL DEFAULT 0,
+  task_id TEXT NOT NULL DEFAULT '',
+  message TEXT NOT NULL DEFAULT '',
+  started_at INTEGER NOT NULL,
+  updated_at INTEGER NOT NULL
+);

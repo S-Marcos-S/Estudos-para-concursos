@@ -1,0 +1,57 @@
+{
+  "center": "Química Aplicada ao Cotidiano",
+  "branches": [
+    {
+      "title": "Misturas do Cotidiano",
+      "points": [
+        "Liga metálica é mistura homogênea.",
+        "Água com gás é mistura heterogênea."
+      ]
+    },
+    {
+      "title": "Cecê e Desodorante",
+      "points": [
+        "Cecê é ácido carboxílico.",
+        "Desodorante é base fraca, como Mg(OH)₂.",
+        "Base fraca neutraliza o ácido do cecê.",
+        "Desodorante tem ação antitranspirante."
+      ]
+    },
+    {
+      "title": "Sabão e Detergente",
+      "points": [
+        "Sabão é básico: ácido carboxílico mais base forte.",
+        "Detergente sulfônico é neutro: ácido forte mais base forte.",
+        "Detergente reduz a tensão superficial da água.",
+        "Mosquito que pousar na água vai afundar."
+      ]
+    },
+    {
+      "title": "Óleo Cis e Trans",
+      "points": [
+        "Óleo cis é mais saudável que o trans.",
+        "Cis é mais fácil de ser metabolizado.",
+        "Aquecer o óleo várias vezes transforma cis em trans.",
+        "Hidrogênio muda de posição no aquecimento."
+      ]
+    },
+    {
+      "title": "Vinho e Oxidação",
+      "points": [
+        "Vinho estraga pela oxidação do etanol.",
+        "Etanol oxida em ácido acético pelo oxigênio.",
+        "Transfira para garrafa menor para reduzir O₂."
+      ]
+    },
+    {
+      "title": "Umidade e Cianeto",
+      "points": [
+        "Toda substância iônica absorve a umidade do ar.",
+        "Soda cáustica e sal de cozinha são higroscópicos.",
+        "Sal entope o saleiro com a umidade.",
+        "Deliquescência: NaOH e antimofos dissolvem-se na umidade.",
+        "Cianeto é o íon CN⁻."
+      ]
+    }
+  ]
+}

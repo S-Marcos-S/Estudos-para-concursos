@@ -1,0 +1,75 @@
+{
+  "center": "Idade Moderna",
+  "branches": [
+    {
+      "title": "Renascimento e humanismo",
+      "points": [
+        "Berço na península Itálica comercial e clássica",
+        "Mecenas financiavam artes, ciência e literatura",
+        "Interesse maior pelo entendimento do homem",
+        "Antropocentrismo: homem, maior criação de Deus",
+        "Sem rompimento total com medieval nem religião"
+      ]
+    },
+    {
+      "title": "Reforma e luteranismo",
+      "points": [
+        "Apoios: nobreza (terras), burguesia (lucro), religiosos (anticorrupção)",
+        "1517: Lutero fixa as 95 teses",
+        "Salvação pela fé; livre exame da Bíblia",
+        "Só batismo e eucaristia; sem hierarquia, celibato",
+        "1555: Paz de Augsburgo, Carlos V derrotado"
+      ]
+    },
+    {
+      "title": "Calvinismo, anglicanismo, Contrarreforma",
+      "points": [
+        "Predestinação: fé e riqueza indicam salvação",
+        "Grupos: puritanos, presbiterianos e huguenotes",
+        "Henrique VIII: rei chefia Igreja anglicana hierárquica",
+        "Reação católica mantém 7 sacramentos, celibato, hierarquia",
+        "Index, Inquisição e jesuítas defendem catolicismo"
+      ]
+    },
+    {
+      "title": "Mercantilismo",
+      "points": [
+        "Capitalismo comercial: Estado intervém, acumula metais",
+        "Protecionismo, colônias, navegações, manufatura, natalidade",
+        "Metalismo: Portugal ouro, Espanha prata, inflação",
+        "Inglaterra tecidos (comercialismo); França luxo (colbertismo)",
+        "Plantation exportadora; Holanda comercial, não produtiva"
+      ]
+    },
+    {
+      "title": "Absolutismo",
+      "points": [
+        "Poder concentrado no rei, apoiado pela nobreza",
+        "Luís XIV: “O Estado sou eu”",
+        "Direito divino: rei enviado por Deus",
+        "Hobbes: Estado garante ordem e segurança",
+        "Carta Magna: comunicar Parlamento sobre impostos"
+      ]
+    },
+    {
+      "title": "Inglaterra: revolução, cercamentos",
+      "points": [
+        "Revolução Puritana: Carlos I contra Parlamento",
+        "Parlamento: burguesia, gentry capitalista, yomens proprietários",
+        "1642: Cromwell venceu guerra civil",
+        "Resultado ligado ao surgimento do parlamentarismo",
+        "Séc. XIX: cercamentos expulsaram camponeses; ovelhas para lã"
+      ]
+    },
+    {
+      "title": "Iluminismo",
+      "points": [
+        "Razão contra absolutismo, mercantilismo, Igreja Católica",
+        "Voltaire: liberdade de expressão",
+        "Montesquieu: executivo, judiciário, legislativo; monarquia parlamentar",
+        "Adam Smith: liberalismo e mão invisível",
+        "Mercado sem Estado: oferta, demanda, livre concorrência"
+      ]
+    }
+  ]
+}

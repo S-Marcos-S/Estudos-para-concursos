@@ -1,0 +1,39 @@
+{
+  "center": "Cinética química",
+  "branches": [
+    {
+      "title": "Duas contas frequentes",
+      "points": [
+        "Variação de entalpia: ΔH",
+        "Energia de ativação: EAT",
+        "Segredo: respeitar ordem das subtrações"
+      ]
+    },
+    {
+      "title": "Variação de entalpia",
+      "points": [
+        "Representada por ΔH",
+        "ΔH = H final − H inicial",
+        "H final corresponde ao produto",
+        "H inicial corresponde ao reagente"
+      ]
+    },
+    {
+      "title": "Energia de ativação",
+      "points": [
+        "Representada por EAT",
+        "EAT = ECA − HR",
+        "ECA: energia do complexo ativado",
+        "HR: entalpia dos reagentes"
+      ]
+    },
+    {
+      "title": "Ponto de partida",
+      "points": [
+        "Observar bem a subtração",
+        "Em ΔH, partir do produto",
+        "Em EAT, partir do complexo ativado"
+      ]
+    }
+  ]
+}

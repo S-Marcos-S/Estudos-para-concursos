@@ -1,0 +1,75 @@
+{
+  "center": "Século XIX",
+  "branches": [
+    {
+      "title": "Napoleão",
+      "points": [
+        "Consulado estabiliza França: Banco da França e franco",
+        "Código Civil burguês: igualdade jurídica, propriedade, patrões protegidos, tutela marital",
+        "Império difunde valores revolucionários e abala absolutismo",
+        "Bloqueio Continental 1806 tenta enfraquecer Inglaterra; fracassa",
+        "Cem Dias terminam em Waterloo e exílio definitivo"
+      ]
+    },
+    {
+      "title": "Reação e revoluções europeias",
+      "points": [
+        "Congresso de Viena: legitimidade, restauração, equilíbrio de forças",
+        "Santa Aliança combate revoluções, como Espanha em 1820",
+        "Revoluções nacionalistas defendem liberalismo e igualdade jurídica",
+        "1830: cai Carlos X; Luís Filipe, Rei Burguês",
+        "1848, Primavera dos Povos: Segunda República, depois Império"
+      ]
+    },
+    {
+      "title": "Independências América Espanhola",
+      "points": [
+        "Iluminismo, EUA e Revolução Francesa inspiram ruptura",
+        "Inglaterra busca mercado; EUA lançam Doutrina Monroe",
+        "Criollos ricos discriminados aproveitam crise espanhola, juntas autônomas",
+        "Bolívar: pan-americanismo fracassa; caudilhos fragmentam região",
+        "Haiti, feito por escravos, inspira Conjuração Baiana"
+      ]
+    },
+    {
+      "title": "Expansão dos EUA",
+      "points": [
+        "Destino Manifesto: missão divina destrói comunidades nativas",
+        "Terras doadas após cinco anos; ferrovias incentivadas",
+        "Louisiana comprada; Oregon negociado com Inglaterra",
+        "México perde Califórnia, Utah e Texas",
+        "Principal destino europeu: fazer sucesso na América"
+      ]
+    },
+    {
+      "title": "Guerra de Secessão",
+      "points": [
+        "Norte protecionista, republicano, manufatureiro, minifundiário, abolicionista",
+        "Sul livre-cambista, democrata, agroexportador, latifundiário, escravista",
+        "Norte vence: unidade mantida, escravidão abolida",
+        "Segregação racial persiste; Lincoln é assassinado",
+        "Ásia/África: imperialismo XIX; Américas: colonialismo XV"
+      ]
+    },
+    {
+      "title": "Unificações alemã e italiana",
+      "points": [
+        "Prússia lidera Zollverein, liga aduaneira integradora",
+        "Prússia vence Dinamarca, Áustria e França (1864-1870)",
+        "II Reich formado em 1871; monarquia constitucional",
+        "Piemonte-Sardenha, aliado francês, aproveita guerras europeias",
+        "Questão romana: anexação pontifícia 1870, Vaticano em 1929"
+      ]
+    },
+    {
+      "title": "Socialismos, anarquismo e Comuna",
+      "points": [
+        "Utópico: falanstérios de Fourier, ateliers Louis Blanc",
+        "Cristão: Rerum Novarum busca harmonia patrão-empregado",
+        "Anarquistas: comunismo sem transição; sem Estado, classes, propriedade",
+        "Durante Guerra Franco-Prussiana, Paris socialista por 72 dias",
+        "Controle operário, igualdade gênero, educação secular compulsória"
+      ]
+    }
+  ]
+}

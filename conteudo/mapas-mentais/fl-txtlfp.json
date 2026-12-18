@@ -1,0 +1,51 @@
+{
+  "center": "Erosão e Cobertura Vegetal",
+  "branches": [
+    {
+      "title": "Intemperismo",
+      "points": [
+        "Processo físico, químico ou biológico",
+        "Desagrega (quebra) ou dissolve as rochas"
+      ]
+    },
+    {
+      "title": "Erosão pluvial",
+      "points": [
+        "Desgaste, remoção, transporte e deposição dos solos",
+        "Principal agente: escoamento superficial pluvial, a enxurrada"
+      ]
+    },
+    {
+      "title": "Cobertura vegetal",
+      "points": [
+        "Principal proteção contra a erosão pluvial",
+        "Amortece impacto da chuva e fixa solo pelas raízes",
+        "Aumenta infiltração, reduz escoamento superficial e erosão"
+      ]
+    },
+    {
+      "title": "Ravinas e voçorocas",
+      "points": [
+        "Sulco aberto por escoamento concentrado em vertentes/morros",
+        "Ao se alargar, vira perda acelerada do solo",
+        "Contenção possível com tela gabião"
+      ]
+    },
+    {
+      "title": "Assoreamento",
+      "points": [
+        "Sedimentos superam capacidade de transporte do rio",
+        "Formam bancos de areia e diminuem profundidade",
+        "Prejudica a navegação"
+      ]
+    },
+    {
+      "title": "Combate ao assoreamento",
+      "points": [
+        "Dragagem: retirada de sedimentos do rio",
+        "Recuperação da mata ciliar reduz erosão",
+        "Exemplos: Rio Doce e Rio São Francisco"
+      ]
+    }
+  ]
+}

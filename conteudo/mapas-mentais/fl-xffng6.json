@@ -1,0 +1,62 @@
+{
+  "center": "Termoquímica e Cinética Química",
+  "branches": [
+    {
+      "title": "Endotérmicos e Exotérmicos",
+      "points": [
+        "Endotérmico absorve calor; exotérmico libera calor",
+        "Combustão é exotérmica; fusão e vaporização, endotérmicas",
+        "Quebra de ligações absorve; formação libera calor",
+        "Endotérmica: produtos mais altos; exotérmica: reagentes mais altos"
+      ]
+    },
+    {
+      "title": "Variação de Entalpia",
+      "points": [
+        "ΔH: calor medido sob pressão constante",
+        "ΔH negativo indica reação exotérmica",
+        "Exemplo positivo: N₂+O₂→2NO, ΔH=+43 kcal",
+        "Energia proporcional à quantidade de reagentes; alótropos diferem",
+        "Fatores: temperatura, pressão, estado físico/alotrópico, dissolução, quantidade"
+      ]
+    },
+    {
+      "title": "Calores, Ligação e Hess",
+      "points": [
+        "Combustão total de 1 mol: ΔH°comb",
+        "Formação de 1 mol dos elementos; reagentes entalpia zero",
+        "Solução: dissolução completa de uma substância",
+        "Energia ligação gasosa: ΔH = Hquebra + Hformação",
+        "Hess: etapas não alteram ΔH; inverter inverte sinal"
+      ]
+    },
+    {
+      "title": "Cinética e Velocidade Média",
+      "points": [
+        "Estuda velocidade das reações e fatores influentes",
+        "V = variação da quantidade / intervalo de tempo",
+        "Reação elementar ocorre em única etapa",
+        "Complexo ativado: ponto de maior energia"
+      ]
+    },
+    {
+      "title": "Fatores da Velocidade",
+      "points": [
+        "Temperatura maior aumenta colisões e velocidade",
+        "Mais reagentes, maior velocidade da reação",
+        "Pressão só influencia reagentes gasosos",
+        "Superfície maior / partículas menores aumentam velocidade"
+      ]
+    },
+    {
+      "title": "Catalisadores e Inibidores",
+      "points": [
+        "Catalisador aumenta velocidade, diminui energia de ativação",
+        "Homogênea: catalisador liga-se ativamente aos reagentes",
+        "Heterogênea: catalisador forma fase distinta",
+        "Ativador age em sinergismo com catalisador",
+        "Inibidor reduz velocidade das reações"
+      ]
+    }
+  ]
+}

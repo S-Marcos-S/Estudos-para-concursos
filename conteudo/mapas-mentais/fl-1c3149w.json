@@ -1,0 +1,63 @@
+{
+  "center": "Dinâmica: força e movimento",
+  "branches": [
+    {
+      "title": "Campo e contato",
+      "points": [
+        "Dinâmica estuda a relação força–movimento",
+        "Campo: gravitacional, elétrica, magnética; dispensa contato",
+        "Contato: cessou o contato, força anulada"
+      ]
+    },
+    {
+      "title": "Características das forças",
+      "points": [
+        "Peso ao centro da Terra; Lua: menor, massa igual",
+        "Normal é a força de apoio",
+        "Tração aponta sempre para fora do corpo",
+        "Atrito atua contra a tendência de deslizamento",
+        "Em campo gravitacional, centros de gravidade/massa coincidem"
+      ]
+    },
+    {
+      "title": "Leis de Newton",
+      "points": [
+        "1ª inércia; 2ª princípio fundamental da dinâmica",
+        "3ª ação e reação em corpos diferentes",
+        "Forças elétricas entre cargas distintas: ação–reação",
+        "Newton (N), no SI: massa × aceleração",
+        "Dinamômetro mede a intensidade das forças"
+      ]
+    },
+    {
+      "title": "Equilíbrio e casos especiais",
+      "points": [
+        "Repouso ou MRU: somatório das forças zero",
+        "Equilíbrio estático: resultante nula, repouso no referencial",
+        "Hooke restauradora: comprimida empurra fora, esticada puxa dentro",
+        "Centrípeta da Terra na Lua mantém órbita circular",
+        "No MCU, força centrípeta tem valor constante"
+      ]
+    },
+    {
+      "title": "Trabalho e energia",
+      "points": [
+        "Energia: capacidade de gerar trabalho; joule (J)",
+        "Transferência de energia; sem deslocamento, não há trabalho",
+        "A favor do movimento: positivo; contra: negativo",
+        "Do peso: independe da trajetória; a favor, motor",
+        "Mesma escada em 5 ou 1 min: mesmo trabalho"
+      ]
+    },
+    {
+      "title": "Energia mecânica e potência",
+      "points": [
+        "Usina termoelétrica: vapor a alta pressão move turbinas",
+        "Mecânica = energia potencial + energia cinética",
+        "Cinética só em movimento: Ec = mv²/2",
+        "Teorema da cinética: W = Ecf − Eci = ΔEc",
+        "Elástico W = kx²/2; potência Pot = W/Δt"
+      ]
+    }
+  ]
+}

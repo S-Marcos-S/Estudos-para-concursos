@@ -1,0 +1,40 @@
+{
+  "center": "Transferência de Calor",
+  "branches": [
+    {
+      "title": "Condução x Convecção",
+      "points": [
+        "Diferença central: transporte de matéria",
+        "Critério que separa os dois processos"
+      ]
+    },
+    {
+      "title": "Calor no Vácuo",
+      "points": [
+        "Não ocorre condução nem convecção",
+        "Transferência ocorre por irradiação"
+      ]
+    },
+    {
+      "title": "Metais Condutores",
+      "points": [
+        "Bons na condução de calor",
+        "Motivo: presença de e- livres"
+      ]
+    },
+    {
+      "title": "Sistema Fechado",
+      "points": [
+        "Não troca massa com o meio",
+        "Associar “fechado” à massa"
+      ]
+    },
+    {
+      "title": "Termicamente Isolado",
+      "points": [
+        "Não troca calor com o meio",
+        "Associar “isolado” ao calor"
+      ]
+    }
+  ]
+}

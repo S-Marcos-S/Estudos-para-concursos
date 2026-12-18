@@ -1,0 +1,65 @@
+{
+  "center": "Ondulatória: Natureza e Forma",
+  "branches": [
+    {
+      "title": "Pulso e Onda",
+      "points": [
+        "Pulso: perturbação que se propaga e se reproduz",
+        "Onda: sequência periódica de pulsos",
+        "Transporta Ɛ, sem transportar matéria"
+      ]
+    },
+    {
+      "title": "Natureza e Forma",
+      "points": [
+        "Mecânicas exigem meio material para propagar",
+        "Eletromagnéticas são sempre transversais",
+        "Transversal: Ɛ perpendicular à perturbação",
+        "Longitudinal: Ɛ paralela à perturbação"
+      ]
+    },
+    {
+      "title": "Exemplos e Referências",
+      "points": [
+        "Corda: mecânica transversal",
+        "Ondas oceânicas: mecânicas transversais",
+        "Há mecânica longitudinal e eletromagnética transversal",
+        "Raios gama: tratamento de câncer",
+        "Luz no vácuo: 3 · 10^8 m/s"
+      ]
+    },
+    {
+      "title": "Reflexão em Cordas",
+      "points": [
+        "Extremidade fixa: ocorre inversão de fase",
+        "Extremidade livre: sem inversão de fase"
+      ]
+    },
+    {
+      "title": "Altura e Intensidade Sonora",
+      "points": [
+        "Altura relaciona-se à frequência",
+        "Intensidade relaciona-se à amplitude",
+        "Som alto = agudo",
+        "Som baixo = grave"
+      ]
+    },
+    {
+      "title": "Fenômenos Ondulatórios",
+      "points": [
+        "Ressonância e difração",
+        "Interferência, inclusive destrutiva",
+        "Polarização, inclusive total"
+      ]
+    },
+    {
+      "title": "Fórmulas do Tópico",
+      "points": [
+        "Intensidade sonora",
+        "Nível de intensidade sonora",
+        "Efeito Doppler",
+        "Equação de Taylor"
+      ]
+    }
+  ]
+}

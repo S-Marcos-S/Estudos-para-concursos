@@ -1,0 +1,60 @@
+{
+  "center": "Teoria do Eletromagnetismo",
+  "branches": [
+    {
+      "title": "Ímãs e substâncias",
+      "points": [
+        "Polos inseparáveis, opostos atraem; norte → norte geográfico",
+        "Magnetita Fe3O4; artificiais: bário, carbonato de estrôncio, neodímio",
+        "Atrai ferro, níquel, cobalto e certas ligas",
+        "Ferromagnéticas, paramagnéticas fracas, diamagnéticas contrárias à indução",
+        "Ponto Curie: temperatura-limite do ferromagnetismo"
+      ]
+    },
+    {
+      "title": "Campo magnético",
+      "points": [
+        "Área de influência ao redor do ímã",
+        "Linhas saem do norte, entram no sul",
+        "Vetor tangente: vetor indução magnética",
+        "Unidade SI: tesla (T); caráter rotacional"
+      ]
+    },
+    {
+      "title": "Corrente e solenoide",
+      "points": [
+        "Corrente cria campo; sentido conforme Ampère",
+        "Mão direita: dedos, exceto polegar, indicam linhas",
+        "B = μNi/L: permeabilidade, espiras, corrente, comprimento",
+        "Direção perpendicular ao plano das espiras"
+      ]
+    },
+    {
+      "title": "Força de Lorentz",
+      "points": [
+        "Interação entre carga elétrica e campo",
+        "Atua só sobre cargas em movimento",
+        "Perpendicular à velocidade v e a B",
+        "Sentido: mão esquerda de Fleming"
+      ]
+    },
+    {
+      "title": "Indução eletromagnética",
+      "points": [
+        "Faraday: mover ímã perto de condutor gera energia",
+        "Variação do fluxo gera força eletromotriz induzida",
+        "Lei de Faraday: e = -ΔΦ/Δt",
+        "Lenz: corrente oposta à variação originadora"
+      ]
+    },
+    {
+      "title": "Transformadores",
+      "points": [
+        "Funcionam em corrente alternada",
+        "Alteram tensão, reduzindo perdas de energia",
+        "Núcleo de material ferromagnético",
+        "Bobinas independentes: primária e secundária"
+      ]
+    }
+  ]
+}

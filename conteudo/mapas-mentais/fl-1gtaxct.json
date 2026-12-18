@@ -1,0 +1,51 @@
+{
+  "center": "Estatística: médias, mediana, dispersão",
+  "branches": [
+    {
+      "title": "Média aritmética",
+      "points": [
+        "M = (x1 + x2 + ... + xn) / n",
+        "n é o número de termos",
+        "Soma dos valores dividida por n"
+      ]
+    },
+    {
+      "title": "Média aritmética ponderada",
+      "points": [
+        "M = (p1·x1 + ... + pn·xn) / (p1 + ... + pn)",
+        "p são os pesos; x, os valores",
+        "Dividir soma dos produtos pela soma dos pesos"
+      ]
+    },
+    {
+      "title": "Média geométrica",
+      "points": [
+        "M = ⁿ√(x1·x2·...·xn)",
+        "n é o número de elementos",
+        "x são os valores dos dados"
+      ]
+    },
+    {
+      "title": "Mediana",
+      "points": [
+        "Ímpar: valor da posição central",
+        "Par: média dos dois valores centrais"
+      ]
+    },
+    {
+      "title": "Desvio padrão",
+      "points": [
+        "É a raiz quadrada da variância",
+        "Não é raiz cúbica"
+      ]
+    },
+    {
+      "title": "Coeficiente de variação",
+      "points": [
+        "Expresso em porcentagem",
+        "Menor valor: conjunto mais homogêneo",
+        "Usado para comparar dois conjuntos"
+      ]
+    }
+  ]
+}

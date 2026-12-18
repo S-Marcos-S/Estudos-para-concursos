@@ -1,0 +1,50 @@
+{
+  "center": "Termometria: Temperatura e Escalas",
+  "branches": [
+    {
+      "title": "Temperatura e Calor",
+      "points": [
+        "Temperatura: associada à agitação molecular",
+        "Maior temperatura, maior agitação molecular",
+        "Calor: energia térmica em trânsito",
+        "Calor flui no sentido decrescente das temperaturas"
+      ]
+    },
+    {
+      "title": "Equilíbrio e Termômetro",
+      "points": [
+        "Equilíbrio: temperaturas dos corpos em contato se igualam",
+        "Termômetro mede temperatura, não calor",
+        "Interior do termômetro usa mercúrio",
+        "Aquecimento causa expansão do mercúrio"
+      ]
+    },
+    {
+      "title": "Escalas Termométricas",
+      "points": [
+        "Mais conhecidas: Celsius, Fahrenheit e Kelvin",
+        "No Brasil, usa-se Celsius",
+        "Kelvin é a escala absoluta"
+      ]
+    },
+    {
+      "title": "Pontos Fixos",
+      "points": [
+        "Gelo: fusão do gelo; vapor: ebulição da água",
+        "Celsius e Kelvin: 100 partes iguais",
+        "Fahrenheit: 180 partes, 32 °F a 212 °F",
+        "Kelvin: 273 K (gelo) e 373 K (vapor)",
+        "Zero absoluto: -273 °C, impossível de observar"
+      ]
+    },
+    {
+      "title": "Conversão e Variação",
+      "points": [
+        "Específica: C/5 = (F - 32)/9 = (K - 273)/5",
+        "Variação: ΔC/5 = ΔF/9 = ΔK/5",
+        "Na variação, sem 32 nem 273",
+        "Identificar: valor específico ou apenas variação"
+      ]
+    }
+  ]
+}

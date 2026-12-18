@@ -1,0 +1,25 @@
+{
+  "center": "3 - Análise Combinatória, Probabilidade e Proporcionalidade",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula de 3 - Análise Combinatória, Probabilidade e Proporcionalidade, você revisa os ",
+        "Probabilidade Fórmula — P(E) = n(E) / n(Ω) Onde E representa o número de eventos e Ω o esp",
+        "A regra de três simples pode ser — Diretamente ou inversamente proporcional.",
+        "V ou F? Na regra de três simples é necessário que dois valores sejam apresentados, para qu",
+        "Permutação com repetição — Pnabc = n!/a!b!c! Onde: n - nº total de elementos; \"a, b e c\" -"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Probabilidade Fórmula: P(E) = n(E) / n(Ω) Onde E representa o número de eventos e Ω o espa",
+        "A regra de três simples pode ser: Diretamente ou inversamente proporcional.",
+        "V ou F? Na regra de três simples é necessário que dois valores sejam apresentados, para qu",
+        "Permutação com repetição: Pnabc = n!/a!b!c! Onde: n - nº total de elementos; \"a, b e c\" - ",
+        "V ou F? Nos arranjos os agrupamentos dos elementos são dependentes da ordem e da natureza "
+      ]
+    }
+  ]
+}

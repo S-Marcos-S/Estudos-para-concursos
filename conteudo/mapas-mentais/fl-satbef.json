@@ -1,0 +1,73 @@
+{
+  "center": "Política, Democracia e Cidadania",
+  "branches": [
+    {
+      "title": "Iluminismo e Liberalismo",
+      "points": [
+        "Iluminismo: liberdade, igualdade civil, direitos individuais",
+        "Resistência a regimes autoritários e tirânicos",
+        "Tripartição do poder vem do Iluminismo",
+        "Liberalismo político: liberdade e igualdade básicas",
+        "Liberalismo econômico: livre comércio, pouca intervenção estatal"
+      ]
+    },
+    {
+      "title": "Direitos da Cidadania",
+      "points": [
+        "Civis: liberdades religiosa, expressão e propriedade privada",
+        "Políticos: votar e ser votado",
+        "Sociais: saúde, segurança, educação, trabalho, dignidade",
+        "Ações afirmativas contra discriminação étnica e racial",
+        "Cotas: inserir minorias na educação, trabalho, saúde"
+      ]
+    },
+    {
+      "title": "Democracia",
+      "points": [
+        "Ateniense: direta, povo delibera coletivamente",
+        "Moderna: indireta, representantes eleitos deliberam",
+        "Vontade geral: soma das vontades representativas",
+        "Mais justa que a democracia simples",
+        "Exemplo: 52% corote a quem pede, outras bebidas aos demais"
+      ]
+    },
+    {
+      "title": "Estado de Exceção",
+      "points": [
+        "Ausência de Estado de direito e liberdades",
+        "Centralização política e Estado forte",
+        "Autoritário: exemplo, ditaduras militares",
+        "Totalitário: exemplo, nazifascismo"
+      ]
+    },
+    {
+      "title": "Keynesianismo",
+      "points": [
+        "Modelo após Crash de 1929",
+        "New Deal: intervenção estatal na economia",
+        "Ampliar emprego, investimentos e qualidade de vida",
+        "Forma Estado de bem-estar social"
+      ]
+    },
+    {
+      "title": "Sociedade Civil",
+      "points": [
+        "Cohen e Arato: Estado, mercado, sociedade civil",
+        "Organizada em ONGs, ganha mais voz",
+        "Maiores IDHs acompanham essa organização",
+        "Habermas: ação comunicativa gera consensos por debate",
+        "Crítica: minorias nem sempre participam do consenso"
+      ]
+    },
+    {
+      "title": "Novos Movimentos Sociais",
+      "points": [
+        "Exemplos: feminismo e direitos homossexuais",
+        "Crise de partidos/sindicatos gera cansaço de dependência",
+        "Sindipro enfraquecido atrasou greve dos professores particulares",
+        "Via cultural: mudar mentalidades, combater machismo",
+        "Via político-jurídica muda leis rapidamente: Maria da Penha, Feminicídio"
+      ]
+    }
+  ]
+}
