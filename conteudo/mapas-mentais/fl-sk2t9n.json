@@ -1,0 +1,66 @@
+{
+  "center": "Matemática: Revisão Rápida",
+  "branches": [
+    {
+      "title": "Ângulos e Triângulo",
+      "points": [
+        "Complementares 90°; suplementares 180°; replementares 360°",
+        "180° = π rad; 360° = 2π rad",
+        "Entre paralelas, bicos: somas iguais dos dois lados",
+        "Isósceles: 2 ângulos ou 2 lados iguais"
+      ]
+    },
+    {
+      "title": "Quadriláteros",
+      "points": [
+        "Trapézio: consecutivos 180°; base média (B+b)/2; área (B+b)·h/2",
+        "Paralelogramo: opostos congruentes; diagonais ponto médio, nem sempre bissetriz",
+        "Losango/quadrado: 4 lados iguais; diagonais bissetrizes",
+        "Losango retângulo é quadrado, único com 4×90°",
+        "Quadrado ⊂ paralelogramo ⊂ trapézio ⊂ quadrilátero"
+      ]
+    },
+    {
+      "title": "Números e Operações",
+      "points": [
+        "Zero é neutro: excluir de só positivos/negativos",
+        "Resto máximo = divisor − 1, número da caixinha",
+        "10 = 5·2: zeros viram expoentes de 5 e 2",
+        "Racionalizar: multiplicar pelo sinal inverso, (a+b)(a-b)"
+      ]
+    },
+    {
+      "title": "MMC, PS e Sistemas",
+      "points": [
+        "Ano citado: encontrar MMC e somar ao ano",
+        "Encontrar x usando Produto pela Soma (PS)",
+        "Decimal agrupa dezenas; binário agrupa 2 unidades"
+      ]
+    },
+    {
+      "title": "Intervalos e Conjuntos",
+      "points": [
+        "Aberta ]x exclui (5→4,999...); fechada [x inclui até 5",
+        "Pertence: valor explícito; contido: aceita subconjunto",
+        "A={1,2,{3}}: 1∈A, {3}∈A, {{3}}⊂A; {1}∈A falso"
+      ]
+    },
+    {
+      "title": "Médias e Estatística",
+      "points": [
+        "Média aritmética > geométrica > harmônica",
+        "Ponderada: multiplicar dados pelos pesos, dividir pelos pesos",
+        "Desvio alto: heterogênea, afastada, irregular",
+        "Desvio baixo: homogênea, próxima da média, regular"
+      ]
+    },
+    {
+      "title": "Gráficos Trigonométricos",
+      "points": [
+        "Somar ao sen/cos desloca vertical: + sobe, − desce",
+        "2·sen(x): amplitude aumenta, período igual",
+        "sen(2x): imagem igual, período aumenta; número maior alonga mais"
+      ]
+    }
+  ]
+}

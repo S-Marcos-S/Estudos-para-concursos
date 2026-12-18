@@ -1,0 +1,25 @@
+{
+  "center": "Outras funções (Log, Exponencial, UFCK's)",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula de Outras funções (Log, Exponencial, UFCK's), você revisa os fatos centrais do ",
+        "O que significa quando não aparecer a base do log, como por exemplo, log 1000 — Quando não",
+        "Como resolver log 1,08, dado log 2 = 0,3 e log de 3 = 0,48 — Fazer log (108/100), com isso",
+        "Quanto é log28 — Fazer a técnica do coração",
+        "Como sair disso usando log? 2C = C.(1,1)t — Nesse caso, era um exercício de juros composto"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "O que significa quando não aparecer a base do log, como por exemplo, log 1000: Quando não ",
+        "Como resolver log 1,08, dado log 2 = 0,3 e log de 3 = 0,48: Fazer log (108/100), com isso,",
+        "Quanto é log28: Fazer a técnica do coração",
+        "Como sair disso usando log? 2C = C.(1,1)t: Nesse caso, era um exercício de juros compostos",
+        "Qual a propriedade logarítima a ser aplicada quando tem logaxm ? Como por exemplo log1023:"
+      ]
+    }
+  ]
+}

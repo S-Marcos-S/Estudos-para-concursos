@@ -1,8 +1,8 @@
 {
   "contagens": {
-    "aulas_flashcards": 256,
+    "aulas_flashcards": 261,
     "aulas_em_voz": 7,
-    "mapas_mentais": 233,
+    "mapas_mentais": 238,
     "concursos_disponiveis": 32,
     "frases": 10,
     "aulas_com_questoes": 4
@@ -1799,6 +1799,41 @@
       "tema": "Geometria Espacial",
       "titulo": "Geometria Espacial",
       "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-13m2a9k-geometria-espacial.md"
+    },
+    {
+      "id": "fl-sk2t9n",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Matemática",
+      "titulo": "Matemática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-sk2t9n-matematica.md"
+    },
+    {
+      "id": "fl-12a8wz4",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Matemática Básica",
+      "titulo": "Matemática Básica",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-12a8wz4-matematica-basica.md"
+    },
+    {
+      "id": "fl-1x9xmeg",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Matemática Decoreba",
+      "titulo": "Matemática Decoreba",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-1x9xmeg-matematica-decoreba.md"
+    },
+    {
+      "id": "fl-19jw3kd",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Matemática Financeira",
+      "titulo": "Matemática Financeira",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-19jw3kd-matematica-financeira.md"
+    },
+    {
+      "id": "fl-1n8aab4",
+      "grupo": "Vestibular · Matemática",
+      "tema": "Outras funções (Log, Exponencial, UFCK's)",
+      "titulo": "Outras funções (Log, Exponencial, UFCK's)",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-1n8aab4-outras-funcoes-log-exponencial-ufck-s.md"
     }
   ],
   "aulas_em_voz": [

@@ -1,0 +1,68 @@
+{
+  "center": "Matemática Básica: leitura e atalhos",
+  "branches": [
+    {
+      "title": "Divisibilidade pelos últimos algarismos",
+      "points": [
+        "Por 2 e 5: último algarismo divisível",
+        "Por 4 e 25: dois últimos divisíveis",
+        "Por 8 e 125: três últimos divisíveis"
+      ]
+    },
+    {
+      "title": "Divisibilidade: soma e fatores",
+      "points": [
+        "Por 3 e 9: soma dos algarismos divisível",
+        "Fatorar compostos: 6=2·3, 10=2·5, 15=3·5",
+        "Precisa ser divisível pelos dois fatores simultaneamente",
+        "6 exige 2 e 3; 10 exige 2 e 5"
+      ]
+    },
+    {
+      "title": "Frações, divisão e ordem",
+      "points": [
+        "Multiplicação: cortar fator de cima com de baixo",
+        "Expoente negativo inverte: (3k/2)^-3=(2/(3k))^3",
+        "Após descer, se menor que divisor: pôr zero",
+        "Crescente: menor→maior; decrescente: maior→menor"
+      ]
+    },
+    {
+      "title": "Regra três e porcentagem",
+      "points": [
+        "x custam y: y não é preço unitário",
+        "Com z reais: montar x/y=?/z, ?=xz/y",
+        "Excedente percentual: só excesso, não total",
+        "30 g vs. 10 g: excesso 20 g = 200%"
+      ]
+    },
+    {
+      "title": "Cenários e sistemas",
+      "points": [
+        "Combinar extremos de pena e redução",
+        "Melhor: 5 anos com −2/3 restam 1 ano 8 meses",
+        "Pior: 15 anos com −1/6 restam 12 anos 6 meses",
+        "Sistemas: preferir adição se economizar tempo",
+        "Exemplo: multiplicar equação inferior por −3 e somar"
+      ]
+    },
+    {
+      "title": "Ciclos semanais e MDC",
+      "points": [
+        "Múltiplos de 7 repetem o dia da semana",
+        "Terça +195 dias: 195÷7 resto 6 → segunda",
+        "MDC(910, 1040, 780)=130: maior distância igual",
+        "2730÷130=21 espaços; postos=espaços+1=22"
+      ]
+    },
+    {
+      "title": "Escala e unidades cúbicas",
+      "points": [
+        "Área: escala ao quadrado; volume: ao cubo",
+        "Escultura 1:20: maquete 2000/20³=0,25 m³",
+        "1 m³=1000 L e 1 dm³=1 L",
+        "Unidades cúbicas: cada passo multiplica por 1000"
+      ]
+    }
+  ]
+}

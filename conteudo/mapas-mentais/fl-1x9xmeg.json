@@ -1,0 +1,41 @@
+{
+  "center": "Matemática Decoreba",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "Nesta aula de Matemática Decoreba, vamos revisar três fórmulas e símbolos que caem direto "
+      ]
+    },
+    {
+      "title": "Número de subconjuntos",
+      "points": [
+        "Para encontrar o número de subconjuntos, use 2^n, sendo n o número de itens do conjunto.",
+        "Atenção: nessa conta está incluso o conjunto vazio."
+      ]
+    },
+    {
+      "title": "Contém e está contido",
+      "points": [
+        "⊃ significa contém: Números reais ⊃ Naturais.",
+        "c significa contido: Números naturais c Números reais."
+      ]
+    },
+    {
+      "title": "Soma e produto das raízes",
+      "points": [
+        "Soma das raízes da equação do segundo grau: -b/a",
+        "Produto das raízes da equação do segundo grau: c/a"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Número de subconjuntos = 2^n, com n = número de itens; ex.: 2^5 = 32.",
+        "O resultado inclui o conjunto vazio; se ele for desconsiderado, subtraia 1.",
+        "⊃ = contém (Reais ⊃ Naturais); c = contido (Naturais c Reais).",
+        "Equação do 2º grau: soma das raízes = -b/a e produto = c/a."
+      ]
+    }
+  ]
+}
