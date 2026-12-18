@@ -1,0 +1,36 @@
+name: Release automática
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "audios/**"
+      - "conteudo/**"
+      - ".github/workflows/release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compactar conteúdo e áudios
+        run: |
+          mkdir -p dist
+          if [ -d audios ]; then
+            zip -r dist/audios-aulas-em-voz.zip audios
+          fi
+          zip -r dist/conteudo-estudos.zip conteudo
+
+      - name: Criar release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$(date -u +%Y.%m.%d).${{ github.run_number }}"
+          gh release create "$TAG" dist/*.zip \
+            --title "Estudos para Concursos $TAG" \
+            --generate-notes
