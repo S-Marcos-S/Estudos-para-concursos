@@ -1,0 +1,57 @@
+{
+  "center": "Advérbio e sua classificação",
+  "branches": [
+    {
+      "title": "Conceito e sentidos",
+      "points": [
+        "Modifica verbo, adjetivo e próprio advérbio",
+        "Indica lugar, tempo, modo, afirmação, negação",
+        "Indica dúvida, intensidade, exclusão, inclusão, ordem"
+      ]
+    },
+    {
+      "title": "Lugar, tempo, modo",
+      "points": [
+        "Lugar: aqui, ali, lá, dentro, fora, perto, longe",
+        "Tempo: hoje, ontem, amanhã, agora, sempre, nunca",
+        "Modo: bem, mal, depressa, devagar, às pressas",
+        "Maioria dos terminados em -mente: calmamente, tristemente"
+      ]
+    },
+    {
+      "title": "Afirmação e dúvida",
+      "points": [
+        "Afirmação: sim, certamente, realmente, decerto",
+        "Também: efetivamente, certo, decididamente, deveras, indubitavelmente",
+        "Dúvida: acaso, porventura, possivelmente, provavelmente",
+        "Também: quiçá, talvez, casualmente, por certo, quem sabe"
+      ]
+    },
+    {
+      "title": "Inclusão e exclusão",
+      "points": [
+        "Inclusão: ainda, até, mesmo, inclusivamente, também",
+        "Exclusão: apenas, exclusivamente, salvo, senão, somente",
+        "Exclusão também: simplesmente, só, unicamente"
+      ]
+    },
+    {
+      "title": "Intensidade e ordem",
+      "points": [
+        "Intensidade: muito, demais, pouco, tão, bastante, mais, menos",
+        "Também: quanto, quão, tanto, assaz, quase, extremamente",
+        "'Que' equivale a 'quão' na intensidade",
+        "'Bem': intensidade em propriedades graduáveis",
+        "Ordem: depois, primeiramente, ultimamente"
+      ]
+    },
+    {
+      "title": "Classificação e repetições",
+      "points": [
+        "Observar o que modifica e sentido indicado",
+        "'Ainda', 'depois', 'primeiramente' em mais de uma lista",
+        "'Bem' surge em modo e intensidade"
+      ]
+    }
+  ]
+}

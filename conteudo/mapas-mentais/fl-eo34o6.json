@@ -1,0 +1,51 @@
+{
+  "center": "Adjetivo: qualificação e flexões",
+  "branches": [
+    {
+      "title": "Conceito",
+      "points": [
+        "Palavra que qualifica um elemento",
+        "Classificado quanto ao tipo",
+        "Flexiona em gênero, número e grau"
+      ]
+    },
+    {
+      "title": "Classificação quanto ao tipo",
+      "points": [
+        "Simples: um só radical (escuro)",
+        "Composto: mais de um radical (azulescuro)",
+        "Primitivo: origina outros adjetivos (magro)",
+        "Derivado: provém de outro adjetivo (magrelo)",
+        "Locução adjetiva: preposição + substantivo (aves da noite = noturnas)"
+      ]
+    },
+    {
+      "title": "Gênero e número",
+      "points": [
+        "Biforme: duas formas, mau e má",
+        "Uniforme: uma forma, homem/mulher feliz",
+        "Plural simples segue substantivo simples: mau–maus",
+        "Substantivo qualificador fica invariável: camisas cinza"
+      ]
+    },
+    {
+      "title": "Grau comparativo",
+      "points": [
+        "Igualdade: tão alto quanto você",
+        "Superioridade analítica: mais alto (do) que você",
+        "Superioridade sintética: maior (do) que a Terra",
+        "Inferioridade: menos alto (do) que você"
+      ]
+    },
+    {
+      "title": "Grau superlativo",
+      "points": [
+        "Qualidade em grau muito elevado ou máximo",
+        "Pode ser absoluto ou relativo",
+        "Absoluto intensifica a qualidade de um ser",
+        "Absoluto analítico: muito inteligente (advérbio de intensidade)",
+        "Absoluto sintético: inteligentíssimo, com acréscimo de sufixo"
+      ]
+    }
+  ]
+}

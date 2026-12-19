@@ -1,8 +1,8 @@
 {
   "contagens": {
-    "aulas_flashcards": 266,
+    "aulas_flashcards": 276,
     "aulas_em_voz": 7,
-    "mapas_mentais": 243,
+    "mapas_mentais": 253,
     "concursos_disponiveis": 32,
     "frases": 10,
     "aulas_com_questoes": 4
@@ -903,6 +903,76 @@
       "tema": "Acentuação gráfica",
       "titulo": "Acentuação gráfica",
       "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-18l8pdd-acentuacao-grafica.md"
+    },
+    {
+      "id": "fl-eo34o6",
+      "grupo": "Português · Gramática",
+      "tema": "Adjetivo",
+      "titulo": "Adjetivo",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-eo34o6-adjetivo.md"
+    },
+    {
+      "id": "fl-1qk6vcm",
+      "grupo": "Português · Gramática",
+      "tema": "Advérbio",
+      "titulo": "Advérbio",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1qk6vcm-adverbio.md"
+    },
+    {
+      "id": "fl-e1dn3v",
+      "grupo": "Português · Gramática",
+      "tema": "Análise morfológica",
+      "titulo": "Análise morfológica",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-e1dn3v-analise-morfologica.md"
+    },
+    {
+      "id": "fl-1tifgu4",
+      "grupo": "Português · Gramática",
+      "tema": "Artigo",
+      "titulo": "Artigo",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1tifgu4-artigo.md"
+    },
+    {
+      "id": "fl-1q0viwx",
+      "grupo": "Português · Gramática",
+      "tema": "Colocação pronominal",
+      "titulo": "Colocação pronominal",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1q0viwx-colocacao-pronominal.md"
+    },
+    {
+      "id": "fl-1somoal",
+      "grupo": "Português · Gramática",
+      "tema": "Concordância nominal",
+      "titulo": "Concordância nominal",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1somoal-concordancia-nominal.md"
+    },
+    {
+      "id": "fl-1kdzae3",
+      "grupo": "Português · Gramática",
+      "tema": "Concordância verbal",
+      "titulo": "Concordância verbal",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1kdzae3-concordancia-verbal.md"
+    },
+    {
+      "id": "fl-euzd7j",
+      "grupo": "Português · Gramática",
+      "tema": "Conectivos",
+      "titulo": "Conectivos",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-euzd7j-conectivos.md"
+    },
+    {
+      "id": "fl-mdpu0y",
+      "grupo": "Português · Gramática",
+      "tema": "Crase",
+      "titulo": "Crase",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-mdpu0y-crase.md"
+    },
+    {
+      "id": "fl-1v7tvnf",
+      "grupo": "Português · Gramática",
+      "tema": "Formação de palavras",
+      "titulo": "Formação de palavras",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1v7tvnf-formacao-de-palavras.md"
     },
     {
       "id": "fl-76d95e",

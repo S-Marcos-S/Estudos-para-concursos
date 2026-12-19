@@ -1,0 +1,72 @@
+{
+  "center": "Concordância nominal",
+  "branches": [
+    {
+      "title": "Regra geral",
+      "points": [
+        "Artigo, adjetivo, numeral e pronome concordam",
+        "Ajuste das palavras ao substantivo",
+        "Ex.: Vendi meu velho carro",
+        "Observar posição e função do termo"
+      ]
+    },
+    {
+      "title": "Adjetivo com dois substantivos",
+      "points": [
+        "Anteposto: concorda com o mais próximo (delicioso mamão)",
+        "Posposto a todos: masculino plural — moto, carro usados",
+        "Posposto só ao próximo: concorda só com ele",
+        "Ex.: arroz e carne bovina (só carne)"
+      ]
+    },
+    {
+      "title": "É bom, necessário, proibido",
+      "points": [
+        "Com determinante: há concordância",
+        "Sem determinante: singular masculino",
+        "Tranquilidade é necessário (sem determinante)",
+        "A tranquilidade é necessária (com determinante)",
+        "Calma é bom (sem determinante)"
+      ]
+    },
+    {
+      "title": "Muito, bastante, meio, só",
+      "points": [
+        "Muito/bastante advérbios invariáveis: muito/bastante felizes",
+        "Muito/bastante adjetivos variáveis: muitas/bastantes crianças",
+        "Meio advérbio invariável: meio cansadas",
+        "Meio adjetivo variável: meias verdades",
+        "Só = somente invariável; só = sozinho variável (sós)"
+      ]
+    },
+    {
+      "title": "Anexo, obrigado e outros",
+      "points": [
+        "Anexo, obrigado, incluso, próprio, quite: adjetivos",
+        "Concordam com o substantivo",
+        "Seguem anexas as petições; taxas inclusas",
+        "Obrigado (ele); obrigada (ela)",
+        "Elas próprias; nós estamos quites"
+      ]
+    },
+    {
+      "title": "Alerta, menos, a sós",
+      "points": [
+        "Todos são invariáveis",
+        "Os alunos estavam alerta",
+        "Prova menos difícil; curso menos complicado",
+        "Ele preferiu ficar a sós"
+      ]
+    },
+    {
+      "title": "Todo ou todo o",
+      "points": [
+        "Todo/toda = qualquer",
+        "Todo homem tem sonhos",
+        "Todo o/toda a = inteiro",
+        "Toda a casa foi demolida",
+        "Artigo após todo indica sentido inteiro"
+      ]
+    }
+  ]
+}

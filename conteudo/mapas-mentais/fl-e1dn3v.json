@@ -1,0 +1,62 @@
+{
+  "center": "Análise Morfológica",
+  "branches": [
+    {
+      "title": "Análise na frase",
+      "points": [
+        "Classifica cada palavra pela classe gramatical",
+        "Também observa estrutura e elementos formadores",
+        "alguns: pronome indefinido; a: artigo definido",
+        "alunos/prova: substantivos; desistiram/fazer: verbos",
+        "de: preposição"
+      ]
+    },
+    {
+      "title": "Morfemas",
+      "points": [
+        "Unidades mínimas de caráter significativo",
+        "cachorrinhos possui 4 morfemas",
+        "cachorr-: base e significado; -inh-: diminutivo",
+        "-o: masculino; -s: plural"
+      ]
+    },
+    {
+      "title": "Radical e raiz",
+      "points": [
+        "Radical: base invariável comum ao grupo",
+        "LIVR em livro, livrinho, livreiro, livraria",
+        "Raiz: sentido geral comum à família",
+        "Pode alterar-se: at-o, at-or, at-ivo, aç-ão, ac-ionar"
+      ]
+    },
+    {
+      "title": "Vogal temática e tema",
+      "points": [
+        "Junta-se ao radical, preparando-o para desinências",
+        "Verbos: A=1ª, E=2ª, I=3ª conjugação",
+        "buscar, comer, sair exemplificam as conjugações",
+        "Tema = radical + vogal temática",
+        "Temas exemplificados: busca, come, sai"
+      ]
+    },
+    {
+      "title": "Afixos",
+      "points": [
+        "Elementos secundários, geralmente sem vida autônoma",
+        "Agregam-se ao radical, formando palavras derivadas",
+        "Prefixo antes do radical: incerto, de certo",
+        "Sufixo depois do radical: certeza"
+      ]
+    },
+    {
+      "title": "Desinências",
+      "points": [
+        "Elementos terminais que indicam flexões",
+        "Nominais: gênero e número (aluno, aluna, alunos, alunas)",
+        "Verbais: número, pessoa, modo e tempo",
+        "compro: 1ª singular do presente do indicativo",
+        "comprava: 3ª singular do pretérito imperfeito do indicativo"
+      ]
+    }
+  ]
+}

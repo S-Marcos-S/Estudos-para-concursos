@@ -1,0 +1,39 @@
+{
+  "center": "Artigo",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "O artigo é um tema simples, mas essencial para entender como o substantivo aparece na fras"
+      ]
+    },
+    {
+      "title": "O que é o artigo",
+      "points": [
+        "O artigo é a palavra que define ou não o substantivo."
+      ]
+    },
+    {
+      "title": "As duas divisões",
+      "points": [
+        "Artigos definidos: determinam o substantivo de maneira precisa: o, a, os, as.",
+        "Artigos indefinidos: determinam o substantivo de maneira vaga: um, uma, uns, umas."
+      ]
+    },
+    {
+      "title": "Definido ou indefinido?",
+      "points": [
+        "Compare os exemplos: em Comprei a casa, o artigo a determina o substantivo de maneira prec"
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Artigo define ou não o substantivo e indica seu gênero e número.",
+        "Artigos definidos determinam de maneira precisa: o, a, os, as.",
+        "Artigos indefinidos determinam de maneira vaga: um, uma, uns, umas.",
+        "Exemplos: \"Comprei a casa\" (definido) e \"Comprei uma casa\" (indefinido)."
+      ]
+    }
+  ]
+}
