@@ -1,0 +1,63 @@
+{
+  "center": "Funções da linguagem",
+  "branches": [
+    {
+      "title": "Critério de classificação",
+      "points": [
+        "Seis funções, conforme o elemento central",
+        "Centro revela a finalidade predominante do texto",
+        "Pergunte: onde está o centro da mensagem?"
+      ]
+    },
+    {
+      "title": "Emotiva",
+      "points": [
+        "Centrada no emissor e em seus sentimentos",
+        "Marcada por textos em 1ª pessoa",
+        "Diários, cartas pessoais e poemas líricos"
+      ]
+    },
+    {
+      "title": "Conativa ou apelativa",
+      "points": [
+        "Centrada no destinatário, buscando persuadi-lo",
+        "Publicidade, propagandas e comerciais de TV",
+        "Também presente em artigos de opinião"
+      ]
+    },
+    {
+      "title": "Referencial",
+      "points": [
+        "Centrada no referente, isto é, no assunto",
+        "Predomina em materiais informativos",
+        "Relatórios, cardápios, bulas de remédio e notícias",
+        "Textos e livros didáticos"
+      ]
+    },
+    {
+      "title": "Poética ou estética",
+      "points": [
+        "Centrada na própria mensagem",
+        "Valoriza estrutura, sonoridade e ritmo",
+        "Poemas e letras de música"
+      ]
+    },
+    {
+      "title": "Metalinguística",
+      "points": [
+        "Centrada no código, que fala de si mesmo",
+        "Gramática usa português para falar da língua",
+        "Dicionário e poema sobre arte da poesia"
+      ]
+    },
+    {
+      "title": "Fática",
+      "points": [
+        "Centrada na interação e no diálogo",
+        "Mantém contato no discurso direto",
+        "Conversas, telefonemas e mensagens de texto",
+        "“Alô”, “né?” e “entendeu?”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "center": "Funções da palavra QUE",
+  "branches": [
+    {
+      "title": "Como identificar",
+      "points": [
+        "Função muda conforme o contexto",
+        "Liga orações, substitui ou acompanha substantivo",
+        "Pode ser trocada por outra palavra"
+      ]
+    },
+    {
+      "title": "Integrante e coordenativa",
+      "points": [
+        "Integrante liga orações, sem função sintática",
+        "Coordenativa liga orações independentes",
+        "Aditiva (= e); alternativa (= quer)",
+        "Adversativa (= mas); explicativa (= pois/porque)"
+      ]
+    },
+    {
+      "title": "Conjunção subordinativa",
+      "points": [
+        "Liga orações dependentes entre si",
+        "Causal; concessiva (= embora): nem que",
+        "Final (= para); temporal (= quando)",
+        "Consecutiva: falou tanto que ficou rouco",
+        "Comparativa: ficou maior que"
+      ]
+    },
+    {
+      "title": "Pronome relativo",
+      "points": [
+        "Substitui um substantivo na frase",
+        "Troca por o qual ou a qual",
+        "Exemplo: a saia que usei ontem",
+        "Exemplo: o livro de que você falou"
+      ]
+    },
+    {
+      "title": "Pronome adjetivo",
+      "points": [
+        "Indefinido acompanha substantivo, indefinindo-o",
+        "Interrogativo acompanha substantivo em oração interrogativa",
+        "Exclamativo acompanha substantivo em frase exclamativa"
+      ]
+    },
+    {
+      "title": "Preposição e advérbio",
+      "points": [
+        "Preposição substituível por de: 'antes que tudo'",
+        "Advérbio de intensidade equivale a quão: 'que longe'"
+      ]
+    },
+    {
+      "title": "Substantivo e realce",
+      "points": [
+        "Quê acentuado, precedido por artigo",
+        "Sentido de qualquer ou algum: substantivo",
+        "Partícula de realce apenas realça ideia",
+        "Sem função sintática; retirada sem prejuízo de sentido"
+      ]
+    }
+  ]
+}

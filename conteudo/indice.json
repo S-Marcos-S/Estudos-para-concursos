@@ -1,8 +1,8 @@
 {
   "contagens": {
-    "aulas_flashcards": 276,
+    "aulas_flashcards": 281,
     "aulas_em_voz": 7,
-    "mapas_mentais": 253,
+    "mapas_mentais": 258,
     "concursos_disponiveis": 35,
     "frases": 10,
     "aulas_com_questoes": 4
@@ -973,6 +973,41 @@
       "tema": "Formação de palavras",
       "titulo": "Formação de palavras",
       "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1v7tvnf-formacao-de-palavras.md"
+    },
+    {
+      "id": "fl-s46163",
+      "grupo": "Português · Gramática",
+      "tema": "Funções da linguagem",
+      "titulo": "Funções da linguagem",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-s46163-funcoes-da-linguagem.md"
+    },
+    {
+      "id": "fl-a06x5w",
+      "grupo": "Português · Gramática",
+      "tema": "Funções da palavra QUE",
+      "titulo": "Funções da palavra QUE",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-a06x5w-funcoes-da-palavra-que.md"
+    },
+    {
+      "id": "fl-8uvbya",
+      "grupo": "Português · Gramática",
+      "tema": "Funções do pronome SE",
+      "titulo": "Funções do pronome SE",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-8uvbya-funcoes-do-pronome-se.md"
+    },
+    {
+      "id": "fl-y3xnqb",
+      "grupo": "Português · Gramática",
+      "tema": "Interjeição",
+      "titulo": "Interjeição",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-y3xnqb-interjeicao.md"
+    },
+    {
+      "id": "fl-8e3cjg",
+      "grupo": "Português · Gramática",
+      "tema": "Numeral",
+      "titulo": "Numeral",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-8e3cjg-numeral.md"
     },
     {
       "id": "fl-76d95e",
