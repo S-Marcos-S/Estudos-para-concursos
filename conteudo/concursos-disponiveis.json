@@ -62,7 +62,7 @@
     "exam_date": "2027-02-14",
     "registration_url": "https://www.institutoaocp.org.br/concursos/724",
     "source_url": "https://www.ifg.edu.br/ultimas-noticias-campus-goianiaoeste/48600-concursotaeifg2026",
-    "source_name": "IFG"
+    "source_name": "Instituto Federal de Goiás (IFG)"
   },
   {
     "org": "Câmara Municipal de Nova Módica",
@@ -101,7 +101,7 @@
     "exam_date": "2027-01-31",
     "registration_url": "https://www.cotec.fadenor.com.br/informacoes/34/",
     "source_url": "https://www.cotec.fadenor.com.br/informacoes/34/",
-    "source_name": "COTEC - FADENOR"
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Prefeitura de São Pedro da União",
@@ -215,7 +215,7 @@
     "scope": "outro",
     "registration_start": "2026-12-14",
     "registration_end": "2027-01-14",
-    "exam_date": "2027-02-14",
+    "exam_date": null,
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=792",
     "source_url": "https://camaracapelanova.mg.gov.br/sem-categoria/saiu-o-edital-concurso-publico-da-camara-municipal-de-capela-nova/",
     "source_name": "Câmara Municipal de Capela Nova"
@@ -231,7 +231,7 @@
     "exam_date": "2027-01-31",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/35/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/35/",
-    "source_name": "COTEC - FADENOR"
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Prefeitura de Santa Luzia",
@@ -244,7 +244,7 @@
     "exam_date": "2027-03-14",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/36/",
     "source_url": "https://anexos-r2.selecao.net.br/uploads/846/concursos/36/anexos/542cfb97-7429-4b2c-b522-3c0704e552a9.pdf",
-    "source_name": "COTEC - FADENOR"
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Instituto Federal Fluminense (IFFluminense)",
@@ -257,7 +257,20 @@
     "exam_date": null,
     "registration_url": "https://www.institutoaocp.org.br/concursos/732",
     "source_url": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
-    "source_name": "Instituto Federal Fluminense"
+    "source_name": "IFFluminense"
+  },
+  {
+    "org": "Prefeitura de Belo Horizonte – Secretaria Municipal de Educação (SMED)",
+    "role": "112 vagas efetivas de Professor Municipal – Edital SMED nº 001/2026; classificação pela Prova Nacional Docente (PND) 2026",
+    "city": "Belo Horizonte",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": "2026-12-21",
+    "registration_end": "2027-01-19",
+    "exam_date": null,
+    "registration_url": null,
+    "source_url": "https://prefeitura.pbh.gov.br/educacao/oportunidades-de-trabalho/concurso-publico-001-2026",
+    "source_name": "Prefeitura de Belo Horizonte"
   },
   {
     "org": "Prefeitura de Santa Rita de Jacutinga",
@@ -270,7 +283,7 @@
     "exam_date": "2027-02-14",
     "registration_url": null,
     "source_url": "https://editais.radardeconcursos.com/prefeitura-de-santa-rita-de-jacutinga-santa-rita-de-jacutinga/11f13125347761be.pdf",
-    "source_name": "IBGP – Edital nº 01/2026"
+    "source_name": "Edital nº 01/2026 (IBGP)"
   },
   {
     "org": "Prefeitura de Santana dos Montes",
@@ -280,10 +293,23 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-23",
     "registration_end": "2027-01-21",
-    "exam_date": null,
+    "exam_date": "2027-02-21",
     "registration_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_name": "ELO Assessoria"
+  },
+  {
+    "org": "Prefeitura de Paraguaçu",
+    "role": "Vagas efetivas e cadastro de reserva (fundamental a superior) – Edital nº 01/2026 (banca Instituto IBDO Projetos)",
+    "city": "Paraguaçu",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": "2026-12-28",
+    "registration_end": "2027-01-27",
+    "exam_date": null,
+    "registration_url": null,
+    "source_url": "https://anexos-r2.selecao.net.br/uploads/331/concursos/109/anexos/b0b0d7a1-96c5-4127-b6b7-967b30b4d805.pdf",
+    "source_name": "Instituto IBDO Projetos"
   },
   {
     "org": "Câmara Municipal de Curral de Dentro",
@@ -297,6 +323,19 @@
     "registration_url": null,
     "source_url": "https://camaradecurraldedentro.mg.gov.br/transparencia/concursos/",
     "source_name": "Câmara Municipal de Curral de Dentro"
+  },
+  {
+    "org": "Receita Federal do Brasil",
+    "role": "146 vagas efetivas — Auditor-Fiscal (30) e Analista-Tributário (116), nível superior – Edital nº 1/2026",
+    "city": "Brasília",
+    "uf": "DF",
+    "scope": "federal",
+    "registration_start": "2026-12-21",
+    "registration_end": "2027-02-04",
+    "exam_date": "2027-03-21",
+    "registration_url": null,
+    "source_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
+    "source_name": "Receita Federal"
   },
   {
     "org": "Câmara Municipal de Estrela do Sul",
@@ -386,8 +425,8 @@
     "registration_end": "2027-04-02",
     "exam_date": "2027-06-06",
     "registration_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
-    "source_url": "https://camarabonitodeminas.mg.gov.br/processo-seletivo/1",
-    "source_name": "Câmara Municipal de Bonito de Minas"
+    "source_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Instituto Federal do Sudeste de Minas Gerais (IF Sudeste MG)",
