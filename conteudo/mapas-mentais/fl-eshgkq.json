@@ -1,0 +1,43 @@
+{
+  "center": "Cyber security e incidentes",
+  "branches": [
+    {
+      "title": "Monitoramento com SIEM",
+      "points": [
+        "Coleta e analisa dados de log",
+        "Monitora atividades críticas da organização",
+        "Observa logs"
+      ]
+    },
+    {
+      "title": "Monitoramento: packet sniffer",
+      "points": [
+        "Também chamado network protocol analyzer",
+        "Captura tráfego de dados da rede",
+        "Analisa tráfego, não logs"
+      ]
+    },
+    {
+      "title": "Resposta: playbook",
+      "points": [
+        "Manual detalhado de ações operacionais",
+        "Orienta resposta a incidente de segurança"
+      ]
+    },
+    {
+      "title": "Evidências: chain of custody",
+      "points": [
+        "Documenta posse e controle das evidências",
+        "Abrange todo ciclo de vida do incidente"
+      ]
+    },
+    {
+      "title": "Preservação: order of volatility",
+      "points": [
+        "Define ordem de preservação dos dados",
+        "Sequência do primeiro ao último",
+        "Prioridade aos dados voláteis"
+      ]
+    }
+  ]
+}

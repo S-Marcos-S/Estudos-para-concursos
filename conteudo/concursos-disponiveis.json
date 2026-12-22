@@ -62,7 +62,7 @@
     "exam_date": "2027-02-14",
     "registration_url": "https://www.institutoaocp.org.br/concursos/724",
     "source_url": "https://www.ifg.edu.br/ultimas-noticias-campus-goianiaoeste/48600-concursotaeifg2026",
-    "source_name": "Instituto Federal de Goiás (IFG)"
+    "source_name": "IFG"
   },
   {
     "org": "Câmara Municipal de Nova Módica",
@@ -72,10 +72,10 @@
     "scope": "outro",
     "registration_start": "2026-11-30",
     "registration_end": "2026-12-28",
-    "exam_date": null,
+    "exam_date": "2027-01-31",
     "registration_url": null,
-    "source_url": "https://www.novamodica.cam.mg.gov.br/portal/editais/0/3/381/",
-    "source_name": "Câmara Municipal de Nova Módica"
+    "source_url": "https://www.acheconcursos.com.br/imagens/anexo/64561/edital.pdf",
+    "source_name": "Edital nº 01/2026 — Câmara Municipal de Nova Módica / MB Gestão Pública"
   },
   {
     "org": "Câmara Municipal de Senhora de Oliveira",
@@ -143,19 +143,6 @@
     "source_name": "IMESO"
   },
   {
-    "org": "Prefeitura de Cláudio",
-    "role": "35 vagas efetivas na rede municipal de ensino, nível superior (Pedagogo/Professor) – Edital nº 01/2026",
-    "city": "Cláudio",
-    "uf": "MG",
-    "scope": "prefeitura",
-    "registration_start": "2026-12-14",
-    "registration_end": "2027-01-04",
-    "exam_date": null,
-    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
-    "source_url": "https://www.claudio.mg.gov.br/portal/editais/0/3/2293",
-    "source_name": "Prefeitura de Cláudio"
-  },
-  {
     "org": "Universidade Federal de Lavras (UFLA)",
     "role": "17 vagas de Professor do Magistério Superior (Assistente, nível 1), Lavras e São Sebastião do Paraíso – Edital nº 144/2026",
     "city": "Lavras",
@@ -163,7 +150,7 @@
     "scope": "federal",
     "registration_start": "2026-12-04",
     "registration_end": "2027-01-04",
-    "exam_date": "2027-01-25",
+    "exam_date": null,
     "registration_url": "https://sig.ufla.br/modulos/publico/editais_servidores/inscricoes/index.php?cod_edital_servidor=136",
     "source_url": "https://sei.ufla.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=1022628&id_orgao_publicacao=0",
     "source_name": "UFLA"
@@ -221,6 +208,19 @@
     "source_name": "Câmara Municipal de Capela Nova"
   },
   {
+    "org": "Prefeitura de Cláudio",
+    "role": "35 vagas efetivas na rede municipal de ensino, nível superior (Pedagogo/Professor) – Edital nº 01/2026",
+    "city": "Cláudio",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": "2026-12-16",
+    "registration_end": "2027-01-15",
+    "exam_date": null,
+    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
+    "source_url": "https://www.claudio.mg.gov.br/portal/editais/0/3/2293",
+    "source_name": "Prefeitura de Cláudio"
+  },
+  {
     "org": "Prefeitura de Patis",
     "role": "Cargos efetivos (fundamental, médio, técnico e superior) – Edital nº 01/2026",
     "city": "Patis",
@@ -257,7 +257,7 @@
     "exam_date": null,
     "registration_url": "https://www.institutoaocp.org.br/concursos/732",
     "source_url": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
-    "source_name": "IFFluminense"
+    "source_name": "Instituto Federal Fluminense (IFFluminense)"
   },
   {
     "org": "Prefeitura de Belo Horizonte – Secretaria Municipal de Educação (SMED)",
@@ -268,7 +268,7 @@
     "registration_start": "2026-12-21",
     "registration_end": "2027-01-19",
     "exam_date": null,
-    "registration_url": null,
+    "registration_url": "https://smed-edu.pbh.gov.br/sigeps",
     "source_url": "https://prefeitura.pbh.gov.br/educacao/oportunidades-de-trabalho/concurso-publico-001-2026",
     "source_name": "Prefeitura de Belo Horizonte"
   },
@@ -281,9 +281,9 @@
     "registration_start": "2026-12-22",
     "registration_end": "2027-01-20",
     "exam_date": "2027-02-14",
-    "registration_url": null,
+    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=802",
     "source_url": "https://editais.radardeconcursos.com/prefeitura-de-santa-rita-de-jacutinga-santa-rita-de-jacutinga/11f13125347761be.pdf",
-    "source_name": "Edital nº 01/2026 (IBGP)"
+    "source_name": "Edital nº 01/2026 — Prefeitura de Santa Rita de Jacutinga / IBGP"
   },
   {
     "org": "Prefeitura de Santana dos Montes",
@@ -306,7 +306,7 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-28",
     "registration_end": "2027-01-27",
-    "exam_date": null,
+    "exam_date": "2027-02-28",
     "registration_url": null,
     "source_url": "https://anexos-r2.selecao.net.br/uploads/331/concursos/109/anexos/b0b0d7a1-96c5-4127-b6b7-967b30b4d805.pdf",
     "source_name": "Instituto IBDO Projetos"
@@ -323,6 +323,19 @@
     "registration_url": null,
     "source_url": "https://camaradecurraldedentro.mg.gov.br/transparencia/concursos/",
     "source_name": "Câmara Municipal de Curral de Dentro"
+  },
+  {
+    "org": "Instituto Federal do Sudeste de Minas Gerais (IF Sudeste MG)",
+    "role": "28 vagas de Técnico-Administrativo em Educação, níveis médio/técnico e superior – Edital nº 10/2026",
+    "city": "Juiz de Fora",
+    "uf": "MG",
+    "scope": "federal",
+    "registration_start": "2026-12-21",
+    "registration_end": "2027-02-04",
+    "exam_date": null,
+    "registration_url": "https://access.selecao.net.br/informacoes/193/",
+    "source_url": "https://www.ifsudestemg.edu.br/noticias/reitoria/2026/12/if-sudeste-mg-lanca-concurso-publico-para-28-vagas-para-tecnicos-administrativos-em-educacao/@@slideshow_view",
+    "source_name": "IF Sudeste MG"
   },
   {
     "org": "Receita Federal do Brasil",
@@ -349,19 +362,6 @@
     "registration_url": null,
     "source_url": "https://estreladosul.mg.gov.br/uploads/documentos/CONCURSO-CAMARA-2026/EXTRATO-DO-EDITAL-DE-ABERTURA-N-001-2026-CONCURSO-PUBLICO-CAMARA-ESTRELA-DO-SUL-MG.pdf",
     "source_name": "Câmara Municipal de Estrela do Sul"
-  },
-  {
-    "org": "Prefeitura de Água Boa",
-    "role": "Vagas efetivas em diversos cargos (fundamental, médio, técnico e superior) – Edital nº 01/2026",
-    "city": "Água Boa",
-    "uf": "MG",
-    "scope": "prefeitura",
-    "registration_start": "2027-01-11",
-    "registration_end": "2027-02-11",
-    "exam_date": null,
-    "registration_url": null,
-    "source_url": "https://www.aguaboa.mg.gov.br/concursos-publicos/3/detalhes",
-    "source_name": "Prefeitura de Água Boa"
   },
   {
     "org": "Universidade Estadual de Montes Claros (Unimontes)",
@@ -429,19 +429,6 @@
     "source_name": "COTEC/FADENOR"
   },
   {
-    "org": "Instituto Federal do Sudeste de Minas Gerais (IF Sudeste MG)",
-    "role": "28 vagas de Técnico-Administrativo em Educação, níveis médio/técnico e superior – Edital nº 10/2026",
-    "city": "Juiz de Fora",
-    "uf": "MG",
-    "scope": "federal",
-    "registration_start": "2026-12-21",
-    "registration_end": null,
-    "exam_date": null,
-    "registration_url": "https://access.selecao.net.br/informacoes/193/",
-    "source_url": "https://www.ifsudestemg.edu.br/noticias/reitoria/2026/12/if-sudeste-mg-lanca-concurso-publico-para-28-vagas-para-tecnicos-administrativos-em-educacao/@@slideshow_view",
-    "source_name": "IF Sudeste MG"
-  },
-  {
     "org": "Prefeitura de Lagoa Santa",
     "role": "79 vagas efetivas e cadastro de reserva em diversos cargos – Edital nº 01/2026",
     "city": "Lagoa Santa",
@@ -453,5 +440,18 @@
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=791",
     "source_url": "https://www.lagoasanta.mg.gov.br/concursos-e-processos-seletivos/12776-concurso-publico-001-2026",
     "source_name": "Prefeitura de Lagoa Santa"
+  },
+  {
+    "org": "Prefeitura de Água Boa",
+    "role": "Vagas efetivas em diversos cargos (fundamental, médio, técnico e superior) – Edital nº 01/2026",
+    "city": "Água Boa",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": null,
+    "registration_end": null,
+    "exam_date": null,
+    "registration_url": null,
+    "source_url": "https://www.aguaboa.mg.gov.br/concursos-publicos/3/detalhes",
+    "source_name": "Prefeitura de Água Boa"
   }
 ]

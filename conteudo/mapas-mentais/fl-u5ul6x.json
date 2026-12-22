@@ -1,0 +1,65 @@
+{
+  "center": "Orações Coordenadas",
+  "branches": [
+    {
+      "title": "Conceito Básico",
+      "points": [
+        "Orações independentes, sem subordinação entre si",
+        "Cada oração tem sentido completo",
+        "Ex.: Ela chegou e apresentou as ações",
+        "Subordinação: retirar uma deixa outra incompleta",
+        "Classificação: presença e sentido da conjunção"
+      ]
+    },
+    {
+      "title": "Tipos de Ligação",
+      "points": [
+        "Sindéticas: ligadas por conjunção",
+        "Ex. sindética: Cheguei e vi e venci",
+        "Assindéticas: não ligadas por conjunção",
+        "Ex. assindética: Cheguei, vi, venci",
+        "Número de verbos indica quantidade de orações"
+      ]
+    },
+    {
+      "title": "Aditivas",
+      "points": [
+        "Exprimem adição de ideias",
+        "Conjunções: e, nem, não só, mas também",
+        "Ex.: Alguns inventam a moda e outros a seguem"
+      ]
+    },
+    {
+      "title": "Conclusivas",
+      "points": [
+        "Indicam conclusão sobre ideia anterior",
+        "Conjunções: logo, portanto, então, assim",
+        "Ex.: Passei no vestibular, portanto comemorarei"
+      ]
+    },
+    {
+      "title": "Adversativas",
+      "points": [
+        "Indicam contraste, adversidade",
+        "Conjunções: mas, porém, todavia, contudo, entretanto",
+        "Ex.: País rico, mas povo em profunda miséria"
+      ]
+    },
+    {
+      "title": "Alternativas",
+      "points": [
+        "Indicam alternância, escolha",
+        "Conjunções: ou... ou, ora... ora, quer... quer",
+        "Ex.: Ouça meus conselhos ou não passará de ano"
+      ]
+    },
+    {
+      "title": "Explicativas",
+      "points": [
+        "Indicam explicação da oração anterior",
+        "Conjunções: porque, pois, que",
+        "Ex.: Só passei na prova porque estudei muito"
+      ]
+    }
+  ]
+}

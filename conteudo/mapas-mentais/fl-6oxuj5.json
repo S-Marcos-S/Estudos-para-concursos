@@ -1,0 +1,62 @@
+{
+  "center": "Erros de Simulados",
+  "branches": [
+    {
+      "title": "Exatas: somar etapas",
+      "points": [
+        "Gelo <0 °C: aquecer até 0 °C e derreter",
+        "Lançamento: somar 2 m de quem lança à altura máxima",
+        "Conjuntos: somar tudo, subtrair interseção, chegar a 100",
+        "Rutherford: emitindo energia, elétron espirala até núcleo",
+        "Bohr corrigiu: níveis quantizados de energia"
+      ]
+    },
+    {
+      "title": "Placas, sismos e solos",
+      "points": [
+        "Hipocentro: interior da Terra; epicentro: superfície",
+        "Círculo de Fogo do Pacífico: 90% abalos, 50% vulcões; México",
+        "Convergente/destrutivo: subducção; divergente/construtivo: dorsal mesooceânica",
+        "Tangencial/conservativo: transcorrente; obducção indica esse movimento",
+        "Clima úmido: latossolos por percolação/intemperismo; seco: litossolos"
+      ]
+    },
+    {
+      "title": "Data e sensoriamento remoto",
+      "points": [
+        "LID equivale ao antimeridiano de Greenwich",
+        "Lado oriental mais adiantado: Japão, sol nascente",
+        "EUA → Japão: avançar um dia",
+        "Japão → EUA: retroceder um dia",
+        "Escalas temporais mensais e espaciais: drone ou satélite"
+      ]
+    },
+    {
+      "title": "História e filosofia",
+      "points": [
+        "América espanhola descentralizada: cabildos e outros órgãos",
+        "Engenhos mecanizados: especialização; escravos majoritários no pesado, livres também",
+        "Simonia: venda de relíquias; mercantilismo: indústria = manufatura",
+        "Doutrina Truman: EUA freando socialismo na Guerra Fria",
+        "Platão: formas conhecidas pela dialética"
+      ]
+    },
+    {
+      "title": "Português: discursos e onde",
+      "points": [
+        "Direto: personagem fala, até com travessão",
+        "Indireto: narrador reproduz fala com própria voz",
+        "Indireto livre mescla vozes; pergunta é do personagem",
+        "Aonde movimento, onde permanência; não substituem, usar em que"
+      ]
+    },
+    {
+      "title": "Antes de marcar",
+      "points": [
+        "Detalhes esquecidos geram muitos erros",
+        "Somou aquecer/derreter, altura do lançador e interseção?",
+        "Diferenciar pares: hipocentro/epicentro e onde/aonde"
+      ]
+    }
+  ]
+}

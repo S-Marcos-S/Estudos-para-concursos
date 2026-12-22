@@ -1,0 +1,52 @@
+{
+  "center": "Literatura: Movimentos em Reação",
+  "branches": [
+    {
+      "title": "Humanismo",
+      "points": [
+        "Teatro de Gil Vicente",
+        "Autos religiosos; farsas profanas",
+        "Objetivo moralizante"
+      ]
+    },
+    {
+      "title": "Classicismo",
+      "points": [
+        "Renascimento: valorização do homem",
+        "Harmonia e sobriedade, sem emoções agudas",
+        "Luís Vaz de Camões, principal autor",
+        "Decassílabos e redondilhas",
+        "Os Lusíadas: navegações e feitos de Portugal"
+      ]
+    },
+    {
+      "title": "Barroco",
+      "points": [
+        "Retoma Idade Média contra antropocentrismo renascentista",
+        "Memento mori: lembrança constante da morte",
+        "Tempus fugit: efemeridade, relógios e ampulhetas",
+        "Pessimismo: locus horrendus e vanitas"
+      ]
+    },
+    {
+      "title": "Arcadismo",
+      "points": [
+        "Neoclassicismo: rompe Barroco, retoma Antiguidade clássica",
+        "Brasil: ouro em Minas Gerais, período pombalino, Inconfidência Mineira",
+        "Mundo: Iluminismo, independência dos EUA, Revolução Francesa",
+        "Contenção, estoicismo, bucolismo, pastoralismo: campo idealizado",
+        "Máximas: fugere urbem, locus amoenus, tempus fugit"
+      ]
+    },
+    {
+      "title": "Releituras do Quinhentismo",
+      "points": [
+        "Séc. XIX, Romantismo: nacionalismo ufanista",
+        "Romantismo parafraseia Carta de Caminha",
+        "Séc. XX, Modernismo: nacionalismo crítico",
+        "Modernismo parodia Carta de Caminha",
+        "Contraste evidente em duas pinturas"
+      ]
+    }
+  ]
+}

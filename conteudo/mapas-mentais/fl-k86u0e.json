@@ -1,0 +1,62 @@
+{
+  "center": "Variações linguísticas",
+  "branches": [
+    {
+      "title": "Variação fônica",
+      "points": [
+        "Variação quanto ao som da palavra",
+        "Supressão do R final: falar → falá",
+        "Inclusão indevida: voar → avoar, lembrar → alembrar",
+        "Abreviação indevida: você → ocê; está → tá",
+        "Inversão de letras: lagartixa → largatixa"
+      ]
+    },
+    {
+      "title": "Variação morfológica",
+      "points": [
+        "Grafia, com concordância nominal e verbal",
+        "Peso no masculino: duzentos gramas de presunto",
+        "Correto: os amigos, não os amigo",
+        "Correto: três pães franceses, não três pão francês"
+      ]
+    },
+    {
+      "title": "Variação léxica",
+      "points": [
+        "Refere-se ao conjunto de palavras utilizadas",
+        "Arcaísmo em desuso: reclame, broto",
+        "Neologismo recém-criado: escanear, deletar",
+        "Estrangeirismo: feeling (sensação), feedback (posicionamento)",
+        "Jargão: termo de grupos, principalmente profissionais"
+      ]
+    },
+    {
+      "title": "Tipos de variantes",
+      "points": [
+        "Histórica, ao longo dos anos: anoua → notícia",
+        "Geográfica: filão é pão no interior de São Paulo",
+        "Social: ligada ao meio, periferia versus região central",
+        "De situação: ocorre dependendo do local"
+      ]
+    },
+    {
+      "title": "Incorreções ortográficas",
+      "points": [
+        "Acentuação certa: hifens, itens, gratuito",
+        "Troca de letras: tigela, laje, ansioso, chuchu",
+        "Separado: por isso, com certeza, a gente",
+        "Evitar hífens, tijela, porisso e concerteza"
+      ]
+    },
+    {
+      "title": "Incorreções sintáticas, morfológicas, léxicas",
+      "points": [
+        "Regência: prefiro maçã a uva",
+        "Pronome: para eu vender, não para mim",
+        "Conjugação: a autoridade interveio, não interviu",
+        "Invariável: muito pouca roupa, não muita pouca",
+        "Variável: 'obrigada', disse a moça"
+      ]
+    }
+  ]
+}

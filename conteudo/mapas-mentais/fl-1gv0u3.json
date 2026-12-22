@@ -1,0 +1,75 @@
+{
+  "center": "Falsos Cognatos em Inglês",
+  "branches": [
+    {
+      "title": "Forma parecida, sentido diferente",
+      "points": [
+        "Tradução literal inverte: parecem português, aprender por contexto/contraste",
+        "large = grande; largo = wide/broad (large house, widest river)",
+        "lecture = conferência/sermão; leitura = reading",
+        "sympathy = compaixão/condolências/solidariedade; simpatia = charm",
+        "sympathetic = compreensivo; simpático = nice; comprehensive = amplo/abrangente"
+      ]
+    },
+    {
+      "title": "Vida social cotidiana",
+      "points": [
+        "audience = público/plateia ou audiência-encontro; ability = habilidade/capacidade",
+        "appointment = nomeação ou compromisso com hora marcada",
+        "disappointment = decepção; deception = ilusão/engano/ardil",
+        "notice = aviso/anúncio; notícia = news",
+        "affluent = rico/próspero; como substantivo, afluente"
+      ]
+    },
+    {
+      "title": "Trabalho e lugares",
+      "points": [
+        "editor = redator; editor que publica = publisher",
+        "library = biblioteca; livraria = bookstore/bookshop",
+        "factory = fábrica; fabric = tecido",
+        "argument = debate/discussão; também argumento/ponto de vista",
+        "expert = especialista/perito; esperto = clever/smart"
+      ]
+    },
+    {
+      "title": "Sociedade, família, estudos",
+      "points": [
+        "policy = diretrizes/política diplomática; politics = política; police = polícia",
+        "recipient = quem recebe; recipiente = container",
+        "parents = pais; parente = relative",
+        "college = faculdade: go to college",
+        "actual = real/verdadeiro; atual = present/current"
+      ]
+    },
+    {
+      "title": "Verbos: presença e ajuda",
+      "points": [
+        "apologize = pedir desculpas, não elogiar/fazer apologia",
+        "attend = frequentar/assistir estando presente/cuidar (attend Mass)",
+        "Atender telefone/porta/campainha = answer; servir pessoa = wait on/serve",
+        "assist = ajudar/auxiliar; assistir a aula/ato religioso = attend",
+        "agonize = preocupar-se intensamente/esquentar a cabeça, não agonizar"
+      ]
+    },
+    {
+      "title": "Verbos e contrastes",
+      "points": [
+        "arrange for = combinar/marcar horário/encontro; arrange = arranjo musical/de flores",
+        "anticipate = prever/antegozar/preceder, não antecipar",
+        "She intends to go to college = ela pretende fazer faculdade",
+        "grief = desgosto; disgust = aversão/nojo/náusea",
+        "fortuitously = ocasionalmente; eventually = finalmente/consequentemente"
+      ]
+    },
+    {
+      "title": "Pares e frases-modelo",
+      "points": [
+        "music = música em geral/estilo; song = canção",
+        "cigarette = cigarro; cigar = charuto; cicada = cigarra",
+        "I offer you my deepest sympathy = apresento-lhe minhas profundas condolências",
+        "The actual story is quite different! = verdadeira história bem diferente!",
+        "appointment with my dentist = hora marcada com meu dentista"
+      ]
+    }
+  ]
+}

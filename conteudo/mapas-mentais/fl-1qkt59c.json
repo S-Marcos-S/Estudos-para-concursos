@@ -1,0 +1,36 @@
+{
+  "center": "Histologia: queratina e caliciformes",
+  "branches": [
+    {
+      "title": "Foco da aula",
+      "points": [
+        "Função da queratina",
+        "Função das células caliciformes",
+        "Localização das células caliciformes"
+      ]
+    },
+    {
+      "title": "Queratina na pele",
+      "points": [
+        "Forma camada de proteção",
+        "Torna pele mais impermeável",
+        "Impermeabilidade aumenta a proteção"
+      ]
+    },
+    {
+      "title": "Células caliciformes",
+      "points": [
+        "Ricas em RER",
+        "Ricas em complexo de Golgi",
+        "Produzem mucopolissacarídeos"
+      ]
+    },
+    {
+      "title": "Onde são encontradas",
+      "points": [
+        "Concentradas nas vias respiratórias",
+        "Entre células pseudoestratificadas"
+      ]
+    }
+  ]
+}

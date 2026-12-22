@@ -1,0 +1,49 @@
+{
+  "center": "Sujeito e Predicado",
+  "branches": [
+    {
+      "title": "Sujeito e núcleo",
+      "points": [
+        "Nome ao qual o predicado se refere",
+        "Núcleo: termo fundamental, referido pelo verbo",
+        "Pergunte O QUE ou QUEM ao verbo"
+      ]
+    },
+    {
+      "title": "Tipos de sujeito",
+      "points": [
+        "Simples: apenas 1 núcleo",
+        "Composto: 2 ou mais núcleos",
+        "Indeterminado: identidade desconhecida; pergunta sem resposta",
+        "Sem/indeterminado: 3ª sing. + SE; 3ª plural sem antecedente",
+        "Atenção: 3ª plural com antecedente não é indeterminado"
+      ]
+    },
+    {
+      "title": "Predicado e núcleo",
+      "points": [
+        "Tudo que se declara sobre o sujeito",
+        "Gira em torno de um verbo",
+        "Núcleo: maior referência sobre o sujeito",
+        "Liga-se diretamente ao núcleo do sujeito",
+        "Núcleo pode ser nome, verbo ou ambos"
+      ]
+    },
+    {
+      "title": "Tipos de predicado",
+      "points": [
+        "Verbal: núcleo é verbo ou expressão verbal",
+        "Nominal: núcleo é nome, predicativo do sujeito",
+        "Verbo-nominal: núcleos verbo e nome simultaneamente"
+      ]
+    },
+    {
+      "title": "Verbos de ligação",
+      "points": [
+        "Predicativo sempre se liga por um deles",
+        "São 7: ser, estar, parecer, permanecer",
+        "E também: ficar, continuar, andar"
+      ]
+    }
+  ]
+}

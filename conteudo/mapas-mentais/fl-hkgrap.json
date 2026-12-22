@@ -1,0 +1,65 @@
+{
+  "center": "Português: Gramática e Leitura",
+  "branches": [
+    {
+      "title": "Complemento Nominal",
+      "points": [
+        "Termo obrigatoriamente preposicionado",
+        "Acompanha substantivo abstrato",
+        "Acompanha adjetivo e advérbio"
+      ]
+    },
+    {
+      "title": "Pronomes Pessoais",
+      "points": [
+        "Reto substitui pessoas: eu, tu, ele, nós, vós, eles",
+        "Oblíquo atua como complemento",
+        "Tônico com preposição: mim, ti, ele",
+        "Átono sem preposição: me, te, se, lhe, nos"
+      ]
+    },
+    {
+      "title": "Possessivo, Indefinido, Interrogativo",
+      "points": [
+        "Possessivo indica posse",
+        "Indefinido indica imprecisão do verbo",
+        "Indefinido generaliza ou modaliza (restringe)",
+        "Interrogativo traduz interrogação"
+      ]
+    },
+    {
+      "title": "Modos Verbais",
+      "points": [
+        "Indicativo indica certeza",
+        "Subjuntivo: possibilidade e incerteza",
+        "Imperativo: ordem, pedido etc."
+      ]
+    },
+    {
+      "title": "Período Composto",
+      "points": [
+        "Apresenta mais de um verbo",
+        "Formado por mais de uma oração"
+      ]
+    },
+    {
+      "title": "Coordenação e Subordinação",
+      "points": [
+        "Coordenação: independência gramatical",
+        "Coordenação: só dependência semântica",
+        "Subordinação: dependência semântica e gramatical",
+        "Exemplo: 'que' retoma 'o lixo'"
+      ]
+    },
+    {
+      "title": "Discurso Indireto Livre",
+      "points": [
+        "Voz do personagem mesclada à do narrador",
+        "Sem marca que indique mudança",
+        "Exemplo: 'E a moléstia, e o médico?'",
+        "Quem pergunta é o personagem",
+        "É preciso interpretar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "center": "Documentação da Arquitetura de Software",
+  "branches": [
+    {
+      "title": "Documentação arquitetural",
+      "points": [
+        "Mostra como sistema é organizado",
+        "Revela relação entre suas partes",
+        "Mostra como dados circulam",
+        "Deve ser clara, coerente e integrada",
+        "Deve acompanhar evolução do sistema"
+      ]
+    },
+    {
+      "title": "Diagramas e componentes",
+      "points": [
+        "Diagrama mostra organização e relações",
+        "E-commerce: banco, servidor web, front-end, pagamento externo",
+        "Modelo descreve partes e suas interações",
+        "Rede social: perfil, feed, mensagens, busca"
+      ]
+    },
+    {
+      "title": "Dados e interfaces",
+      "points": [
+        "Fluxo: dados processados e movimentados",
+        "Pedidos recebidos, processados e registrados no banco",
+        "Interfaces descrevem comunicação entre componentes",
+        "Entre front-end e servidor: métodos e parâmetros"
+      ]
+    },
+    {
+      "title": "Abordagem modular",
+      "points": [
+        "Destaca partes e suas interações",
+        "Identifica componentes, módulos e camadas",
+        "Torna estrutura do sistema clara",
+        "Permite modificar partes independentemente",
+        "Facilita manutenção e evolução"
+      ]
+    },
+    {
+      "title": "Clareza e coerência",
+      "points": [
+        "Linguagem acessível, sem jargões complexos",
+        "Para desenvolvedores, gerentes de projeto e clientes",
+        "Atende qualquer nível técnico",
+        "Documentos e diagramas alinhados, sem contradições",
+        "Torna documentação uma referência confiável"
+      ]
+    },
+    {
+      "title": "Integração e atualização",
+      "points": [
+        "Conecta requisitos e casos de uso",
+        "Conecta diagramas de sequência e planos de testes",
+        "Garante visão completa e consistência",
+        "Atualiza requisitos, funcionalidades e componentes",
+        "Evita divergência com sistema real"
+      ]
+    }
+  ]
+}

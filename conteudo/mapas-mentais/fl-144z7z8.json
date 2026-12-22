@@ -1,0 +1,48 @@
+{
+  "center": "Matemática: trigonometria, polígonos, gráficos",
+  "branches": [
+    {
+      "title": "Seno da soma",
+      "points": [
+        "sen(a+b) = sen a·cos b + sen b·cos a",
+        "Exemplo: sen 75 = sen(30+45)"
+      ]
+    },
+    {
+      "title": "Diferença e arco duplo",
+      "points": [
+        "sen(a−b) = sen a·cos b − sen b·cos a",
+        "Na diferença, segundo termo é subtraído",
+        "sen(2a) = 2·sen a·cos a"
+      ]
+    },
+    {
+      "title": "9 a 12 lados",
+      "points": [
+        "eneágono — 9 lados",
+        "decágono — 10 lados",
+        "undecágono — 11 lados",
+        "dodecágono — 12 lados"
+      ]
+    },
+    {
+      "title": "15, 20 e exceções",
+      "points": [
+        "pentadecágono — 15 lados",
+        "icoságono — 20 lados",
+        "13, 14, 16, 17, 18, 19: sem tradução grego-latim",
+        "Diz-se polígono de 13 lados etc."
+      ]
+    },
+    {
+      "title": "Transformações de gráficos",
+      "points": [
+        "f(x)+k, k>0: sobe no eixo y",
+        "f(x)+k, k<0: desce no eixo y",
+        "f(x+k), k>0: desloca para esquerda",
+        "f(x+k), k<0: desloca para direita",
+        "−f(x): gira em torno do próprio eixo"
+      ]
+    }
+  ]
+}

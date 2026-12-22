@@ -1,0 +1,52 @@
+{
+  "center": "Semântica: sentidos das palavras",
+  "branches": [
+    {
+      "title": "Linguagem",
+      "points": [
+        "Representação da realidade",
+        "Não verbal: pinturas, gestos, sinais, placas",
+        "Verbal: palavras; divide-se em língua e fala",
+        "Língua universal: grupo com mesmo idioma",
+        "Fala individual: sotaque e gírias próprios"
+      ]
+    },
+    {
+      "title": "Signo e referente",
+      "points": [
+        "Referente: o objeto real",
+        "Signo: representação do referente",
+        "Significante: som e corpo da palavra",
+        "Significado: conceito que vem à cabeça"
+      ]
+    },
+    {
+      "title": "Sentidos e relações",
+      "points": [
+        "Denotação: sentido real, do dicionário",
+        "Conotação: sentido figurado",
+        "Sinonímia (sinônimos): significados iguais ou semelhantes",
+        "Antonímia (antônimos): significados opostos"
+      ]
+    },
+    {
+      "title": "Parônimos",
+      "points": [
+        "Som parecido; grafia e significado diferentes",
+        "alto=altura/auto=carro; descrição=descrever/discrição=discreto",
+        "emigrante sai, imigrante chega ao país/região",
+        "mal≠bem, mau≠bom; viagem substantivo, viajem verbo",
+        "tráfego: trânsito; tráfico: comércio ilegal"
+      ]
+    },
+    {
+      "title": "Homônimos",
+      "points": [
+        "Som e grafia iguais; significado diferente",
+        "são: verbo ser, sadio ou santo",
+        "ser: verbo ou substantivo",
+        "cedo: verbo ceder ou advérbio"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "center": "Ligações covalentes: energia e geometria",
+  "branches": [
+    {
+      "title": "Energia potencial e ligação",
+      "points": [
+        "Momento 1: átomos afastados; momento 2: aproximam-se",
+        "Momento 3: ligação formada, menor energia, maior estabilidade",
+        "Eixo x: comprimento; eixo y: energia de ligação",
+        "Momento 4: excesso de aproximação gera repulsão e ruptura"
+      ]
+    },
+    {
+      "title": "Força e comprimento",
+      "points": [
+        "Mesma ordem: desempate pelo raio atômico",
+        "Maior raio: maior comprimento, menor força"
+      ]
+    },
+    {
+      "title": "Formação da água",
+      "points": [
+        "Reagentes: H₂(g) + ½O₂(g)",
+        "H₂O(s) mais exotérmico que líquido e gás"
+      ]
+    },
+    {
+      "title": "Ângulo molecular",
+      "points": [
+        "Maior eletronegatividade atrai elétrons e aumenta repulsão",
+        "Oxigênio mais eletronegativo que enxofre",
+        "Ângulo H₂O maior que H₂S"
+      ]
+    },
+    {
+      "title": "Nitrogênio e pares disponíveis",
+      "points": [
+        "Já fez 3 ligações e está estável",
+        "Restam 2 pares para ligações coordenadas"
+      ]
+    },
+    {
+      "title": "Distribuição eletrônica d⁴/d⁹",
+      "points": [
+        "Terminar d⁴: ajustar para d⁵",
+        "Terminar d⁹: ajustar para d¹⁰",
+        "Retirar elétron do nível mais externo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "center": "Três erros de Matemática",
+  "branches": [
+    {
+      "title": "Foco da revisão",
+      "points": [
+        "Três erros que custam pontos",
+        "Interpretar o que cada valor representa"
+      ]
+    },
+    {
+      "title": "MDC: tamanho do grupo",
+      "points": [
+        "MDC = 5 questões em cada grupo",
+        "Não é só resultado de conta",
+        "Biologia: 10 questões formam 2 grupos"
+      ]
+    },
+    {
+      "title": "Diagrama: total ≠ interseção",
+      "points": [
+        "x + 9, x e x - 9 são totais",
+        "Não são partes internas do diagrama",
+        "Erro atrapalha preencher as interseções",
+        "Confira a diferença antes de montar"
+      ]
+    },
+    {
+      "title": "Desvio padrão e raiz",
+      "points": [
+        "Resultado envolve uma raiz",
+        "Não deixe a raiz para o fim",
+        "Faça contas já com raiz quadrada"
+      ]
+    }
+  ]
+}

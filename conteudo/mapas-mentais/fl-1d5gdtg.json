@@ -1,0 +1,59 @@
+{
+  "center": "Substantivo: classificações e flexões",
+  "branches": [
+    {
+      "title": "Comum e Próprio",
+      "points": [
+        "Comum: genérico, designa todos os seres — cidade, menino",
+        "Próprio: particular — Londres, Paulo, Scooby"
+      ]
+    },
+    {
+      "title": "Concreto e Abstrato",
+      "points": [
+        "Concreto: existe independentemente, real ou imaginário — saci",
+        "Abstrato: depende de outro ser — beleza"
+      ]
+    },
+    {
+      "title": "Simples e Composto",
+      "points": [
+        "Simples: um único elemento ou radical — flor, tempo",
+        "Composto: dois ou mais elementos — beija-flor, passatempo"
+      ]
+    },
+    {
+      "title": "Primitivo e Derivado",
+      "points": [
+        "Primitivo: não deriva de outra palavra — limão",
+        "Derivado: origina-se de outra palavra — limoeiro"
+      ]
+    },
+    {
+      "title": "Masculino e Feminino",
+      "points": [
+        "Biformes: duas formas — gato/gata, homem/mulher",
+        "Uniformes: uma só forma para masculino e feminino",
+        "Epicenos: um só gênero, animais — cobra macho/fêmea",
+        "Sobrecomuns: um só gênero, pessoas — criança, testemunha",
+        "Comuns de dois: sexo pelo artigo — o/a colega"
+      ]
+    },
+    {
+      "title": "Grau Aumentativo e Diminutivo",
+      "points": [
+        "Aumentativo analítico: adjetivo de grandeza — carro grande",
+        "Aumentativo sintético: sufixo de aumento — carrão",
+        "Diminutivo analítico: adjetivo de pequenez — casa pequena",
+        "Diminutivo sintético: sufixo de diminuição — casinha"
+      ]
+    },
+    {
+      "title": "Número",
+      "points": [
+        "Singular: indica um ser ou grupo de seres",
+        "Plural: indica mais de um ser ou grupo"
+      ]
+    }
+  ]
+}

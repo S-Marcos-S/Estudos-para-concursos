@@ -1,0 +1,45 @@
+{
+  "center": "Orações Subordinadas Substantivas",
+  "branches": [
+    {
+      "title": "Oração e período",
+      "points": [
+        "Oração: enunciado estruturado em torno de verbo",
+        "Só predicado possível: sujeito inexistente, 'Trovejou'",
+        "Período simples: 1 oração, sentido completo",
+        "Período composto: 2 ou mais orações"
+      ]
+    },
+    {
+      "title": "Principal e subordinada",
+      "points": [
+        "Subordinada exerce função de substantivo",
+        "Principal incompleta sem a subordinada que complementa",
+        "Identificar papel cumprido na principal"
+      ]
+    },
+    {
+      "title": "Ligadas ao verbo",
+      "points": [
+        "Subjetiva: sujeito; principal sem sujeito, verbo 3ª singular",
+        "Objetiva direta: objeto direto sem preposição; principal com sujeito",
+        "Objetiva indireta: objeto indireto com preposição; principal com sujeito"
+      ]
+    },
+    {
+      "title": "Ligadas ao nome",
+      "points": [
+        "Completiva nominal: completa nome ('certeza'), sempre com preposição",
+        "Predicativa: predicativo do sujeito ('O fato é que...')",
+        "Apositiva: aposto explicativo ('isto:'), isolada por pontuação"
+      ]
+    },
+    {
+      "title": "Além do 'que'",
+      "points": [
+        "Pode iniciar por pronome interrogativo: 'qual'",
+        "Pode iniciar por advérbio interrogativo: 'onde'"
+      ]
+    }
+  ]
+}

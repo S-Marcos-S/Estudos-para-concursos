@@ -1,0 +1,42 @@
+{
+  "center": "Vocativo",
+  "branches": [
+    {
+      "title": "Conteúdo",
+      "points": [
+        "O vocativo é o termo usado para chamar ou invocar um ouvinte."
+      ]
+    },
+    {
+      "title": "O que é o vocativo",
+      "points": [
+        "O vocativo não possui relação sintática com outro termo da oração.",
+        "Não fale tão alto, Rita!",
+        "Caros colegas, nos vemos por aí.",
+        "Alunos, preste atenção!",
+        "As vítimas só querem justiça, sr. prefeito."
+      ]
+    },
+    {
+      "title": "Uso da vírgula",
+      "points": [
+        "Observe os exemplos: em todos, o vocativo está isolado por vírgula."
+      ]
+    },
+    {
+      "title": "Vocativo e aposto",
+      "points": [
+        "Não confunda: o aposto explica, desenvolve, identifica ou resume outro termo da oração."
+      ]
+    },
+    {
+      "title": "Pontos-chave",
+      "points": [
+        "Vocativo é o termo que chama ou invoca um ouvinte.",
+        "O vocativo não tem relação sintática e não pertence ao sujeito nem ao predicado.",
+        "O vocativo sempre será isolado por vírgula.",
+        "Aposto explica, desenvolve, identifica ou resume outro termo; vocativo chama alguém."
+      ]
+    }
+  ]
+}

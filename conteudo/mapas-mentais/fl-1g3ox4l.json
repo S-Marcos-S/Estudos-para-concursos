@@ -1,0 +1,48 @@
+{
+  "center": "Pré-Modernismo e Vanguardas",
+  "branches": [
+    {
+      "title": "Período de Transição",
+      "points": [
+        "Entre 1902 e 1922",
+        "Narrativas com postura realmente engajada",
+        "Diante dos contrastes do Brasil"
+      ]
+    },
+    {
+      "title": "Brasil em Contraste",
+      "points": [
+        "Após abolição da escravidão",
+        "Após proclamação da República",
+        "Rio e São Paulo modernizando-se",
+        "Conflitos: Cangaço, Contestado e Revolta da Vacina"
+      ]
+    },
+    {
+      "title": "Autores em Destaque",
+      "points": [
+        "Euclides da Cunha: Os Sertões, Canudos, olhar naturalista",
+        "Monteiro Lobato: interior rural paulista, Jeca Tatu",
+        "Lima Barreto: subúrbios cariocas, exclusão e racismo"
+      ]
+    },
+    {
+      "title": "Augusto dos Anjos",
+      "points": [
+        "Estilo próprio, mistura de tendências",
+        "Pessimismo marcante",
+        "Visão biológica e material da morte"
+      ]
+    },
+    {
+      "title": "Seis Tendências",
+      "points": [
+        "Parnasianismo: forma e métrica regular",
+        "Realismo: crítica ao humano e sociedade",
+        "Naturalismo: materialismo e olhar cientificista",
+        "Romantismo: subjetivismo e pessimismo; Simbolismo: mistério transcendental",
+        "Modernismo: inovação em linguagem e temáticas"
+      ]
+    }
+  ]
+}

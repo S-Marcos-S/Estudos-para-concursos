@@ -1,0 +1,46 @@
+{
+  "center": "Orações Intercaladas",
+  "branches": [
+    {
+      "title": "Definição",
+      "points": [
+        "Encaixadas no meio de outra oração",
+        "São orações independentes",
+        "Encaixam-se na oração principal",
+        "Observar independência, função e pontuação"
+      ]
+    },
+    {
+      "title": "Funções",
+      "points": [
+        "Servem para explicar",
+        "Servem para dar uma opinião",
+        "Servem para fazer uma advertência"
+      ]
+    },
+    {
+      "title": "Pontuação",
+      "points": [
+        "Isoladas por vírgulas",
+        "Isoladas por travessão",
+        "Isoladas por parênteses"
+      ]
+    },
+    {
+      "title": "Exemplos",
+      "points": [
+        "'disseram os alunos' é intercalada",
+        "Explica a oração principal",
+        "Principal surge antes e depois",
+        "'creio eu': 'Tudo se acertará...'"
+      ]
+    },
+    {
+      "title": "Teste prático",
+      "points": [
+        "Retire a oração intercalada",
+        "Principal não perde o sentido"
+      ]
+    }
+  ]
+}

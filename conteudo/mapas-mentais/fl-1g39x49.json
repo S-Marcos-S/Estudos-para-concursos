@@ -1,0 +1,44 @@
+{
+  "center": "Linguiça acebolada com orégano",
+  "branches": [
+    {
+      "title": "Visão geral",
+      "points": [
+        "Prato de linguiça calabresa, cebola e orégano",
+        "Combina fervura inicial com fritura na frigideira"
+      ]
+    },
+    {
+      "title": "Ingredientes",
+      "points": [
+        "1 linguiça calabresa",
+        "1 cebola cortada em rodelas",
+        "2 colheres de sopa de azeite",
+        "2 colheres de chá de orégano",
+        "Água para ferver a linguiça"
+      ]
+    },
+    {
+      "title": "Preparo inicial",
+      "points": [
+        "Cortar a linguiça em rodelas finas",
+        "Cobrir com água e levar ao fogo",
+        "Ao começar a ferver, escorrer a água"
+      ]
+    },
+    {
+      "title": "Fritura",
+      "points": [
+        "Colocar azeite e cebola na frigideira",
+        "Acrescentar a linguiça e fritar"
+      ]
+    },
+    {
+      "title": "Finalização",
+      "points": [
+        "Adicionar o orégano por fim",
+        "Servir em seguida"
+      ]
+    }
+  ]
+}

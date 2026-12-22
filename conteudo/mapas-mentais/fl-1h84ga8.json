@@ -1,0 +1,39 @@
+{
+  "center": "Macarrão com calabresa na pressão",
+  "branches": [
+    {
+      "title": "Macarrão e molho",
+      "points": [
+        "1 pacote de macarrão: penne, parafuso ou gravatinha",
+        "1 caixinha: extrato, polpa ou molho de tomate",
+        "2 caixinhas de água na mesma medida",
+        "1 lata de creme de leite"
+      ]
+    },
+    {
+      "title": "Calabresa e temperos",
+      "points": [
+        "3 gomos de calabresa em rodelas finas",
+        "1 cebola média picada",
+        "Óleo ou azeite para refogar",
+        "Sal a gosto"
+      ]
+    },
+    {
+      "title": "Dourar na pressão",
+      "points": [
+        "Usar uma panela de pressão",
+        "Dourar a cebola e a calabresa",
+        "Refogar com óleo ou azeite"
+      ]
+    },
+    {
+      "title": "Depois de dourar",
+      "points": [
+        "Adicionar sal e molho",
+        "Juntar as 2 medidas de água",
+        "Acrescentar macarrão e creme de leite"
+      ]
+    }
+  ]
+}

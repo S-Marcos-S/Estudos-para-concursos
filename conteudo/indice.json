@@ -1,8 +1,8 @@
 {
   "contagens": {
-    "aulas_flashcards": 281,
+    "aulas_flashcards": 332,
     "aulas_em_voz": 7,
-    "mapas_mentais": 258,
+    "mapas_mentais": 309,
     "concursos_disponiveis": 35,
     "frases": 10,
     "aulas_com_questoes": 4
@@ -625,6 +625,34 @@
       "arquivo": "conteudo/aulas-flashcards/enem-historia/fl-yia16x-19-nova-republica.md"
     },
     {
+      "id": "fl-d519bj",
+      "grupo": "ENEM · Linguagens",
+      "tema": "1 - Citações e Teorias",
+      "titulo": "1 - Citações e Teorias",
+      "arquivo": "conteudo/aulas-flashcards/enem-linguagens/fl-d519bj-1-citacoes-e-teorias.md"
+    },
+    {
+      "id": "fl-1cdjr4b",
+      "grupo": "ENEM · Linguagens",
+      "tema": "1 - Variação Textual, Linguística e Funções da Linguagem",
+      "titulo": "1 - Variação Textual, Linguística e Funções da Linguagem",
+      "arquivo": "conteudo/aulas-flashcards/enem-linguagens/fl-1cdjr4b-1-variacao-textual-linguistica-e-funcoes-da-linguagem.md"
+    },
+    {
+      "id": "fl-usvhrl",
+      "grupo": "ENEM · Linguagens",
+      "tema": "2 - Intertextualidade e Figuras de Linguagem",
+      "titulo": "2 - Intertextualidade e Figuras de Linguagem",
+      "arquivo": "conteudo/aulas-flashcards/enem-linguagens/fl-usvhrl-2-intertextualidade-e-figuras-de-linguagem.md"
+    },
+    {
+      "id": "fl-12rjsvj",
+      "grupo": "ENEM · Linguagens",
+      "tema": "FIGURAS DE LINGUAGEM",
+      "titulo": "FIGURAS DE LINGUAGEM",
+      "arquivo": "conteudo/aulas-flashcards/enem-linguagens/fl-12rjsvj-figuras-de-linguagem.md"
+    },
+    {
       "id": "fl-wypcce",
       "grupo": "ENEM · Matemática",
       "tema": "1 - Conjuntos e Funções de 1º e 2º grau",
@@ -898,6 +926,48 @@
       "arquivo": "conteudo/aulas-flashcards/enem-quimica/fl-1swbs3w-separacao-de-misturas.md"
     },
     {
+      "id": "fl-1rsuyye",
+      "grupo": "Engenharia de Software",
+      "tema": "Arquitetura de software 5°S",
+      "titulo": "Arquitetura de software 5°S",
+      "arquivo": "conteudo/aulas-flashcards/engenharia-de-software/fl-1rsuyye-arquitetura-de-software-5s.md"
+    },
+    {
+      "id": "fl-5h26ia",
+      "grupo": "Inglês",
+      "tema": "English",
+      "titulo": "English",
+      "arquivo": "conteudo/aulas-flashcards/ingles/fl-5h26ia-english.md"
+    },
+    {
+      "id": "fl-1gv0u3",
+      "grupo": "Inglês · Falsos Cognatos",
+      "tema": "ENG - Falsos Cognatos (frases)",
+      "titulo": "ENG - Falsos Cognatos (frases)",
+      "arquivo": "conteudo/aulas-flashcards/ingles-falsos-cognatos/fl-1gv0u3-eng-falsos-cognatos-frases.md"
+    },
+    {
+      "id": "fl-eshgkq",
+      "grupo": "Outros · Cyber security",
+      "tema": "Cyber security",
+      "titulo": "Cyber security",
+      "arquivo": "conteudo/aulas-flashcards/outros-cyber-security/fl-eshgkq-cyber-security.md"
+    },
+    {
+      "id": "fl-1g39x49",
+      "grupo": "Outros · Receitas",
+      "tema": "Pratos",
+      "titulo": "Pratos",
+      "arquivo": "conteudo/aulas-flashcards/outros-receitas/fl-1g39x49-pratos.md"
+    },
+    {
+      "id": "fl-1h84ga8",
+      "grupo": "Outros · Receitas",
+      "tema": "Receitas",
+      "titulo": "Receitas",
+      "arquivo": "conteudo/aulas-flashcards/outros-receitas/fl-1h84ga8-receitas.md"
+    },
+    {
       "id": "fl-18l8pdd",
       "grupo": "Português · Gramática",
       "tema": "Acentuação gráfica",
@@ -1008,6 +1078,139 @@
       "tema": "Numeral",
       "titulo": "Numeral",
       "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-8e3cjg-numeral.md"
+    },
+    {
+      "id": "fl-u5ul6x",
+      "grupo": "Português · Gramática",
+      "tema": "Orações Coordenadas",
+      "titulo": "Orações Coordenadas",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-u5ul6x-oracoes-coordenadas.md"
+    },
+    {
+      "id": "fl-cgdfct",
+      "grupo": "Português · Gramática",
+      "tema": "Orações Intercaladas",
+      "titulo": "Orações Intercaladas",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-cgdfct-oracoes-intercaladas.md"
+    },
+    {
+      "id": "fl-352muy",
+      "grupo": "Português · Gramática",
+      "tema": "Orações Subordinadas Adjetivas",
+      "titulo": "Orações Subordinadas Adjetivas",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-352muy-oracoes-subordinadas-adjetivas.md"
+    },
+    {
+      "id": "fl-1vuhpkh",
+      "grupo": "Português · Gramática",
+      "tema": "Orações Subordinadas Adverbiais",
+      "titulo": "Orações Subordinadas Adverbiais",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1vuhpkh-oracoes-subordinadas-adverbiais.md"
+    },
+    {
+      "id": "fl-116n8a8",
+      "grupo": "Português · Gramática",
+      "tema": "Orações Subordinadas Reduzidas",
+      "titulo": "Orações Subordinadas Reduzidas",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-116n8a8-oracoes-subordinadas-reduzidas.md"
+    },
+    {
+      "id": "fl-sv0kbi",
+      "grupo": "Português · Gramática",
+      "tema": "Orações Subordinadas Substantivas",
+      "titulo": "Orações Subordinadas Substantivas",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-sv0kbi-oracoes-subordinadas-substantivas.md"
+    },
+    {
+      "id": "fl-1yu9cb2",
+      "grupo": "Português · Gramática",
+      "tema": "Ortografia",
+      "titulo": "Ortografia",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1yu9cb2-ortografia.md"
+    },
+    {
+      "id": "fl-ckvjpa",
+      "grupo": "Português · Gramática",
+      "tema": "Pontuação",
+      "titulo": "Pontuação",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-ckvjpa-pontuacao.md"
+    },
+    {
+      "id": "fl-1puuamw",
+      "grupo": "Português · Gramática",
+      "tema": "Pronome",
+      "titulo": "Pronome",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1puuamw-pronome.md"
+    },
+    {
+      "id": "fl-12xe7if",
+      "grupo": "Português · Gramática",
+      "tema": "Regência",
+      "titulo": "Regência",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-12xe7if-regencia.md"
+    },
+    {
+      "id": "fl-lygowq",
+      "grupo": "Português · Gramática",
+      "tema": "Semântica",
+      "titulo": "Semântica",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-lygowq-semantica.md"
+    },
+    {
+      "id": "fl-1d5gdtg",
+      "grupo": "Português · Gramática",
+      "tema": "Substantivo",
+      "titulo": "Substantivo",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1d5gdtg-substantivo.md"
+    },
+    {
+      "id": "fl-1l4648f",
+      "grupo": "Português · Gramática",
+      "tema": "Sujeito e predicado",
+      "titulo": "Sujeito e predicado",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1l4648f-sujeito-e-predicado.md"
+    },
+    {
+      "id": "fl-19e5i5q",
+      "grupo": "Português · Gramática",
+      "tema": "Termos associados ao nome",
+      "titulo": "Termos associados ao nome",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-19e5i5q-termos-associados-ao-nome.md"
+    },
+    {
+      "id": "fl-1vfjrbb",
+      "grupo": "Português · Gramática",
+      "tema": "Termos associados ao verbo",
+      "titulo": "Termos associados ao verbo",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-1vfjrbb-termos-associados-ao-verbo.md"
+    },
+    {
+      "id": "fl-k86u0e",
+      "grupo": "Português · Gramática",
+      "tema": "Variações linguísticas",
+      "titulo": "Variações linguísticas",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-k86u0e-variacoes-linguisticas.md"
+    },
+    {
+      "id": "fl-82ldc0",
+      "grupo": "Português · Gramática",
+      "tema": "Verbo",
+      "titulo": "Verbo",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-82ldc0-verbo.md"
+    },
+    {
+      "id": "fl-o0oohl",
+      "grupo": "Português · Gramática",
+      "tema": "Vocativo",
+      "titulo": "Vocativo",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-o0oohl-vocativo.md"
+    },
+    {
+      "id": "fl-axukx",
+      "grupo": "Português · Gramática",
+      "tema": "Vozes Verbais",
+      "titulo": "Vozes Verbais",
+      "arquivo": "conteudo/aulas-flashcards/portugues-gramatica/fl-axukx-vozes-verbais.md"
     },
     {
       "id": "fl-76d95e",
@@ -1857,6 +2060,118 @@
       "arquivo": "conteudo/aulas-flashcards/vestibular-ciencias-da-natureza/fl-28tlky-optica.md"
     },
     {
+      "id": "fl-6oxuj5",
+      "grupo": "Vestibular · Erros de Simulados",
+      "tema": "Erros de Simulados",
+      "titulo": "Erros de Simulados",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-erros-de-simulados/fl-6oxuj5-erros-de-simulados.md"
+    },
+    {
+      "id": "fl-p1u0w",
+      "grupo": "Vestibular · Erros de Simulados",
+      "tema": "Matemática",
+      "titulo": "Matemática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-erros-de-simulados/fl-p1u0w-matematica.md"
+    },
+    {
+      "id": "fl-1qkt59c",
+      "grupo": "Vestibular · FCMMG",
+      "tema": "Histologia",
+      "titulo": "Histologia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-fcmmg/fl-1qkt59c-histologia.md"
+    },
+    {
+      "id": "fl-c8eg4a",
+      "grupo": "Vestibular · FCMMG",
+      "tema": "Z - FCMMG",
+      "titulo": "Z - FCMMG",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-fcmmg/fl-c8eg4a-z-fcmmg.md"
+    },
+    {
+      "id": "fl-a41xbe",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Barroco e Arcadismo",
+      "titulo": "Barroco e Arcadismo",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-a41xbe-barroco-e-arcadismo.md"
+    },
+    {
+      "id": "fl-19bbk4l",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Figuras de Linguagem",
+      "titulo": "Figuras de Linguagem",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-19bbk4l-figuras-de-linguagem.md"
+    },
+    {
+      "id": "fl-nl8w65",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Gramática",
+      "titulo": "Gramática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-nl8w65-gramatica.md"
+    },
+    {
+      "id": "fl-ii5phn",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Literatura",
+      "titulo": "Literatura",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-ii5phn-literatura.md"
+    },
+    {
+      "id": "fl-14j160b",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Modernismo",
+      "titulo": "Modernismo",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-14j160b-modernismo.md"
+    },
+    {
+      "id": "fl-1hztqzb",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "O que cai MUITO",
+      "titulo": "O que cai MUITO",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-1hztqzb-o-que-cai-muito.md"
+    },
+    {
+      "id": "fl-82lgmc",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Pontuação Pra REDAÇÃO",
+      "titulo": "Pontuação Pra REDAÇÃO",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-82lgmc-pontuacao-pra-redacao.md"
+    },
+    {
+      "id": "fl-hkgrap",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Português",
+      "titulo": "Português",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-hkgrap-portugues.md"
+    },
+    {
+      "id": "fl-1g3ox4l",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Pré Modernismo + Vanguardas",
+      "titulo": "Pré Modernismo + Vanguardas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-1g3ox4l-pre-modernismo-vanguardas.md"
+    },
+    {
+      "id": "fl-13fzy0r",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Realismo, Naturalismo e Parnaseanismo",
+      "titulo": "Realismo, Naturalismo e Parnaseanismo",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-13fzy0r-realismo-naturalismo-e-parnaseanismo.md"
+    },
+    {
+      "id": "fl-3arwm7",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Romantismo",
+      "titulo": "Romantismo",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-3arwm7-romantismo.md"
+    },
+    {
+      "id": "fl-qa8nf2",
+      "grupo": "Vestibular · Linguagens",
+      "tema": "Vanguardas",
+      "titulo": "Vanguardas",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-linguagens/fl-qa8nf2-vanguardas.md"
+    },
+    {
       "id": "fl-p4weev",
       "grupo": "Vestibular · Matemática",
       "tema": "1 - MAT",
@@ -1974,6 +2289,48 @@
       "tema": "Trigonometria",
       "titulo": "Trigonometria",
       "arquivo": "conteudo/aulas-flashcards/vestibular-matematica/fl-10sbfer-trigonometria.md"
+    },
+    {
+      "id": "fl-882wnh",
+      "grupo": "Vestibular · Vestibulares Tradicionais",
+      "tema": "Física",
+      "titulo": "Física",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-vestibulares-tradicionais/fl-882wnh-fisica.md"
+    },
+    {
+      "id": "fl-1injao5",
+      "grupo": "Vestibular · Vestibulares Tradicionais",
+      "tema": "Geografia",
+      "titulo": "Geografia",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-vestibulares-tradicionais/fl-1injao5-geografia.md"
+    },
+    {
+      "id": "fl-1ujbd1t",
+      "grupo": "Vestibular · Vestibulares Tradicionais",
+      "tema": "Gramática",
+      "titulo": "Gramática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-vestibulares-tradicionais/fl-1ujbd1t-gramatica.md"
+    },
+    {
+      "id": "fl-yhlhhz",
+      "grupo": "Vestibular · Vestibulares Tradicionais",
+      "tema": "História",
+      "titulo": "História",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-vestibulares-tradicionais/fl-yhlhhz-historia.md"
+    },
+    {
+      "id": "fl-144z7z8",
+      "grupo": "Vestibular · Vestibulares Tradicionais",
+      "tema": "Matemática",
+      "titulo": "Matemática",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-vestibulares-tradicionais/fl-144z7z8-matematica.md"
+    },
+    {
+      "id": "fl-aaw2dn",
+      "grupo": "Vestibular · Vestibulares Tradicionais",
+      "tema": "Química",
+      "titulo": "Química",
+      "arquivo": "conteudo/aulas-flashcards/vestibular-vestibulares-tradicionais/fl-aaw2dn-quimica.md"
     }
   ],
   "aulas_em_voz": [

@@ -1,0 +1,41 @@
+{
+  "center": "Orações Subordinadas Adjetivas",
+  "branches": [
+    {
+      "title": "Conceito Básico",
+      "points": [
+        "Caracteriza um nome da oração principal",
+        "Exerce função de adjetivo sobre ele",
+        "Iniciada por pronome relativo, como 'que'",
+        "Ex.: redação que satisfez a todos"
+      ]
+    },
+    {
+      "title": "Restritiva",
+      "points": [
+        "Restringe e limita o nome",
+        "Sem pontuação isolando a oração",
+        "Refere-se a apenas uma parcela do grupo",
+        "Ex.: pessoas que praticam esportes"
+      ]
+    },
+    {
+      "title": "Explicativa",
+      "points": [
+        "Explica o nome, informação a mais",
+        "Sempre isolada por pontuação",
+        "Refere-se a todos os elementos do grupo",
+        "Ex.: meu irmão, que mora em Roma"
+      ]
+    },
+    {
+      "title": "Não Confundir",
+      "points": [
+        "Sem vírgula: só parte do grupo",
+        "Com vírgula: generaliza todo o conjunto",
+        "Irmão que mora em Roma: restrição",
+        "Irmão, que mora em Roma: explicação"
+      ]
+    }
+  ]
+}

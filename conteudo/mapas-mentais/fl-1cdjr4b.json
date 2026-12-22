@@ -1,0 +1,65 @@
+{
+  "center": "Variação Textual e Funções da Linguagem",
+  "branches": [
+    {
+      "title": "Comunicação e Funções",
+      "points": [
+        "Emissor, receptor, mensagem, código, canal, contexto",
+        "Emotiva, referencial, conativa, fática, poética, metalinguística",
+        "Emotiva: sentimentos centrados no emissor",
+        "Referencial informa direto e objetivamente; fática: oi, alô, tchau",
+        "Metalinguística foca código; ex.: dicionários, não referencial"
+      ]
+    },
+    {
+      "title": "Variação Linguística",
+      "points": [
+        "Diafásica/situacional: grau de formalidade da situação",
+        "Diastrática/social: ambiente, idade, classe, sexo, escolaridade, profissão",
+        "Diatópica/regional: betão (Portugal) x concreto (Brasil)",
+        "Formal: rigidez gramatical; Direito, Letras, História",
+        "Idioleto individual; ecoletos família/amigos; etnoletos etnia"
+      ]
+    },
+    {
+      "title": "Tipos de Texto",
+      "points": [
+        "Narrativo: ações de personagens em tempo/espaço",
+        "Dissertativo: foco no argumento",
+        "Descritivo: descrição objetiva ou subjetiva",
+        "Injuntivo: explicação/método para concretizar ação",
+        "Expositivo: conceituação, descrição, comparação, enumeração"
+      ]
+    },
+    {
+      "title": "Texto Narrativo",
+      "points": [
+        "Normalmente em prosa: fábulas, contos, crônicas, romances",
+        "Elementos: personagens, enredo, narrador, tempo, espaço",
+        "Narrador observador, personagem ou onisciente",
+        "Discurso direto, indireto ou indireto livre",
+        "Sete perguntas: quê, quem, quando, onde, como, por quê, consequências"
+      ]
+    },
+    {
+      "title": "Dissertação e Texto Expositivo",
+      "points": [
+        "Argumentativa ou expositiva, foco no argumento",
+        "Estrutura: introdução, desenvolvimento, conclusão",
+        "Expõe ideias, teorias e conceitos",
+        "Exemplos: livros didáticos, editais, artigos científicos",
+        "Recursos: conceituação, descrição, comparação, enumeração"
+      ]
+    },
+    {
+      "title": "Texto Injuntivo",
+      "points": [
+        "Explicação e método para concretizar ação",
+        "Uso marcante do verbo no imperativo",
+        "Exemplos: receita, bula, manual, editais, propagandas",
+        "Manual reúne expositivo e injuntivo",
+        "Editais também são textos expositivos"
+      ]
+    }
+  ]
+}

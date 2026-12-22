@@ -1,0 +1,42 @@
+{
+  "center": "Revisão de Gramática",
+  "branches": [
+    {
+      "title": "Tipos de Coordenadas",
+      "points": [
+        "Sindética: apresenta conectivo ligando orações",
+        "Assindética: não apresenta conectivo",
+        "Critério: presença ou ausência do conectivo"
+      ]
+    },
+    {
+      "title": "Vírgula nas Coordenadas",
+      "points": [
+        "Regra geral: sempre separada por vírgula",
+        "Exceção sem vírgula: \"e\" + sujeitos iguais"
+      ]
+    },
+    {
+      "title": "Anáfora",
+      "points": [
+        "Retoma uma ideia anterior",
+        "Macete: AN de antes",
+        "Ex.: \"Trombone... Isso é o que diz João\""
+      ]
+    },
+    {
+      "title": "Catáfora",
+      "points": [
+        "Antecipa ou introduz uma ideia",
+        "Ex.: \"Há algo de bonito nisto de aprender...\""
+      ]
+    },
+    {
+      "title": "Pronome Relativo \"qual\"",
+      "points": [
+        "Use quando \"que\" gerar ambiguidade",
+        "Use se preposição antecedente tiver mais de uma sílaba"
+      ]
+    }
+  ]
+}

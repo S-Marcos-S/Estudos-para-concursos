@@ -1,0 +1,70 @@
+{
+  "center": "Ortografia e novo acordo ortográfico",
+  "branches": [
+    {
+      "title": "Conceitos básicos e dicas",
+      "points": [
+        "Ortografia: escrita correta das palavras",
+        "Mesma família, mesma letra: atrás, atrasado, atrasar",
+        "Entre X/CH, após ditongo usa-se X: trouxa, faixa, peixe",
+        "Radical fixo TERR: terra, terrestre, terreno"
+      ]
+    },
+    {
+      "title": "Uso dos porquês",
+      "points": [
+        "Por que inicia pergunta: Por que você atrasou?",
+        "Porque responde: atrasei porque tive imprevisto",
+        "Por quê fecha pergunta: você atrasou, por quê?",
+        "O porquê, substantivo, equivale a motivo"
+      ]
+    },
+    {
+      "title": "Parônimos e homônimos",
+      "points": [
+        "Parônimos: som parecido, grafia e significado diferentes",
+        "alto (altura) ≠ auto (carro); descrição (descrever) ≠ discrição (discreto)",
+        "mal≠bem, mau≠bom; emigrante sai, imigrante chega",
+        "viagem (substantivo)/viajem (verbo); tráfego (trânsito) ≠ tráfico (ilegal)",
+        "Homônimos iguais, significados diferentes: são, ser, cedo"
+      ]
+    },
+    {
+      "title": "Regras básicas dos sufixos",
+      "points": [
+        "-ez/-eza, qualidade/estado, com Z: surdez, beleza, pureza",
+        "-es/-esa/-isa: nacionalidade/profissão/estado social, com S: francês, poetisa",
+        "-oso, estado, com S: chuvoso",
+        "-iz: ação/substantivo masculino (juiz); atriz, feminino"
+      ]
+    },
+    {
+      "title": "Alfabeto, trema, hiato, ditongo",
+      "points": [
+        "K, W, Y entram oficialmente no alfabeto",
+        "Trema eliminado: ambiguidade, linguiça, pinguim, sequestro",
+        "Hiato EE/OO sem circunflexo: voo, perdoo, veem, leem",
+        "Ditongos abertos EI/OI, paroxítonas, sem acento: ideia, heroico, assembleia"
+      ]
+    },
+    {
+      "title": "Acentos diferenciais e tônicos",
+      "points": [
+        "Diferenciais eliminados: para e pelo, sem pára/pêlo",
+        "Mantêm-se pôde (passado)≠pode; pôr (verbo)≠por",
+        "U sem acento em que/qui/gue/gui: apazigue, averigue",
+        "Paroxítona com I/U tônico pós-ditongo: feiura, sem acento"
+      ]
+    },
+    {
+      "title": "Novo acordo: hífen",
+      "points": [
+        "Iguais separam: anti-inflamatório; diferentes juntam: semicírculo, extraoficial",
+        "Antes de H separa: pré-história, anti-higiênico, super-homem",
+        "Vogal+R/S dobra (minissaia, contrarregra); RR/SS separam (super-requintado)",
+        "Permanece: ex, vice, pós/pré/pró acentuados: ex-namorado, pré-escolar",
+        "Permanece após pan+vogal: pan-americano"
+      ]
+    }
+  ]
+}
