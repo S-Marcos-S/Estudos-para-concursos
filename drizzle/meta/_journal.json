@@ -92,6 +92,13 @@
       "when": 1797589951198,
       "tag": "0013_add_voice_lessons_table",
       "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1797985978655,
+      "tag": "0014_phrase_pack_background_generation_and_archive",
+      "breakpoints": true
     }
   ]
 }

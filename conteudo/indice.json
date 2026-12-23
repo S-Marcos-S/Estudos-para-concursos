@@ -1,10 +1,10 @@
 {
   "contagens": {
-    "aulas_flashcards": 332,
-    "aulas_em_voz": 7,
-    "mapas_mentais": 309,
-    "concursos_disponiveis": 35,
-    "frases": 10,
+    "aulas_flashcards": 335,
+    "aulas_em_voz": 8,
+    "mapas_mentais": 312,
+    "concursos_disponiveis": 39,
+    "frases": 30,
     "aulas_com_questoes": 4
   },
   "aulas_flashcards": [
@@ -947,11 +947,25 @@
       "arquivo": "conteudo/aulas-flashcards/ingles-falsos-cognatos/fl-1gv0u3-eng-falsos-cognatos-frases.md"
     },
     {
+      "id": "fl-92hk2c",
+      "grupo": "Outros · Acronyms",
+      "tema": "Acronyms",
+      "titulo": "Acronyms",
+      "arquivo": "conteudo/aulas-flashcards/outros-acronyms/fl-92hk2c-acronyms.md"
+    },
+    {
       "id": "fl-eshgkq",
       "grupo": "Outros · Cyber security",
       "tema": "Cyber security",
       "titulo": "Cyber security",
       "arquivo": "conteudo/aulas-flashcards/outros-cyber-security/fl-eshgkq-cyber-security.md"
+    },
+    {
+      "id": "fl-hli5xs",
+      "grupo": "Outros · Math",
+      "tema": "Math",
+      "titulo": "Math",
+      "arquivo": "conteudo/aulas-flashcards/outros-math/fl-hli5xs-math.md"
     },
     {
       "id": "fl-1g39x49",
@@ -966,6 +980,13 @@
       "tema": "Receitas",
       "titulo": "Receitas",
       "arquivo": "conteudo/aulas-flashcards/outros-receitas/fl-1h84ga8-receitas.md"
+    },
+    {
+      "id": "fl-1knaygg",
+      "grupo": "Outros · SQL",
+      "tema": "SQL",
+      "titulo": "SQL",
+      "arquivo": "conteudo/aulas-flashcards/outros-sql/fl-1knaygg-sql.md"
     },
     {
       "id": "fl-18l8pdd",
@@ -2373,6 +2394,14 @@
       "titulo": "Porcentagem e frações",
       "status": "ready",
       "arquivo": "conteudo/aulas-em-voz/voz-mt-1-porcentagem-e-fracoes.md"
+    },
+    {
+      "id": "voz-fl-1h84ga8",
+      "materia": "Outros · Receitas",
+      "tema": "Receitas",
+      "titulo": "Macarrão com calabresa na panela de pressão",
+      "status": "ready",
+      "arquivo": "conteudo/aulas-em-voz/voz-fl-1h84ga8-receitas.md"
     },
     {
       "id": "voz-pt-1",

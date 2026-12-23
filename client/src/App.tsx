@@ -2566,32 +2566,68 @@ function Trilha({ subject, done, lessons, exam, go, open, setOpen, onExit, onRes
 // crase...), com os temas em rotação a cada pack. Tocar numa alternativa
 // responde na hora: mostra a correta, a explicação da resposta e por que
 // cada alternativa errada está errada. Questões, respostas e explicações
-// ficam no servidor; o botão de apagar remove só as já resolvidas.
+// ficam no servidor; o botão de apagar remove da lista só as já resolvidas
+// (arquivadas no servidor para a exportação ao repositório). O pack novo
+// gera em SEGUNDO PLANO no servidor (generatePhrasePack só inicia o
+// trabalho): sair da tela, trocar de aba ou fechar o espaço não interrompe
+// nada — ao voltar, o andamento (gerando/pronto/erro) vem em
+// listPhraseQuestions e as questões novas já estão somadas à lista.
 type PhraseQuestion = Awaited<ReturnType<typeof api.listPhraseQuestions>>["questions"][number];
 
 function Frases() {
   const qc = useQueryClient();
-  const list = useQuery({ queryKey: ["phrase-questions"], queryFn: () => api.listPhraseQuestions({}), refetchOnWindowFocus: false, refetchOnReconnect: false });
+  const list = useQuery({
+    queryKey: ["phrase-questions"],
+    queryFn: () => api.listPhraseQuestions({}),
+    retry: 1,
+    networkMode: "always",
+    refetchOnWindowFocus: false,
+    refetchOnReconnect: false,
+    refetchInterval: (q) => (q.state.data?.generation.status === "running" ? 4000 : false),
+  });
   const [filter, setFilter] = useState<"todas" | "pendentes" | "resolvidas">("todas");
   const [expanded, setExpanded] = useState<Set<number>>(new Set());
+  // Questões respondidas nesta visita à aba: continuam visíveis mesmo no
+  // filtro "Pendentes" (para onde a tela vai sozinha quando um pack novo
+  // fica pronto) — responder nunca faz a questão sumir antes de o aluno
+  // ler o gabarito e a explicação. Trocar de filtro na mão limpa os pinos.
+  const [answeredHere, setAnsweredHere] = useState<Set<number>>(new Set());
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [msg, setMsg] = useState("");
   const [err, setErr] = useState("");
+  const generation = list.data?.generation;
+  const generating = generation?.status === "running";
+  const genError = generation?.status === "error"
+    ? ((generation.message || "").split(" | ")[0] || "Não consegui gerar o pack agora. Toque em tentar de novo.")
+    : "";
   const generate = useMutation({
     mutationFn: async () => await api.generatePhrasePack({}),
-    onSuccess: (r) => {
+    onSuccess: () => {
       setErr("");
-      setMsg(`Pack ${r.pack} criado · +${r.created} questões`);
-      setFilter("pendentes");
+      setMsg("");
       qc.invalidateQueries({ queryKey: ["phrase-questions"] });
     },
-    onError: (e) => { setMsg(""); setErr(e instanceof Error ? e.message : "Falha ao gerar o pack. Tente novamente."); },
+    onError: (e) => { setMsg(""); setErr(e instanceof Error ? e.message : "Falha ao iniciar a geração do pack. Tente novamente."); },
   });
+  const ackGeneration = useMutation({
+    mutationFn: async (token: string) => await api.ackPhrasePackGeneration({ token }),
+    onSuccess: () => qc.invalidateQueries({ queryKey: ["phrase-questions"] }),
+  });
+  // Pack que ficou pronto com a tela aberta: mostra as pendentes (as novas
+  // entram somadas no fim da lista). Se já estava pronto ao voltar, o aviso
+  // de pronto aparece sem mexer no filtro escolhido.
+  const prevGenStatusRef = useRef("");
+  useEffect(() => {
+    const status = generation?.status ?? "";
+    if (prevGenStatusRef.current === "running" && status === "done") { setFilter("pendentes"); setAnsweredHere(new Set()); }
+    if (status) prevGenStatusRef.current = status;
+  }, [generation?.status]);
   const answer = useMutation({
     mutationFn: async (v: { id: number; selected: number }) => await api.answerPhraseQuestion(v),
     onSuccess: (_r, v) => {
       setErr("");
       setExpanded(prev => new Set(prev).add(v.id));
+      setAnsweredHere(prev => new Set(prev).add(v.id));
       qc.invalidateQueries({ queryKey: ["phrase-questions"] });
     },
     onError: (e) => setErr(e instanceof Error ? e.message : "Falha ao registrar a resposta."),
@@ -2600,6 +2636,7 @@ function Frases() {
     mutationFn: async () => await api.deleteAnsweredPhraseQuestions({}),
     onSuccess: (r) => {
       setConfirmDelete(false);
+      setAnsweredHere(new Set());
       setErr("");
       setMsg(r.deleted > 0 ? `${r.deleted} ${r.deleted === 1 ? "questão resolvida apagada" : "questões resolvidas apagadas"}` : "");
       qc.invalidateQueries({ queryKey: ["phrase-questions"] });
@@ -2609,7 +2646,17 @@ function Frases() {
   const data = list.data;
   const questions = data?.questions ?? [];
   const pending = questions.filter(q => q.selected === null).length;
-  const shown = questions.filter(q => filter === "todas" ? true : filter === "pendentes" ? q.selected === null : q.selected !== null);
+  const shown = questions.filter(q => filter === "todas" ? true : filter === "pendentes" ? (q.selected === null || answeredHere.has(q.id)) : q.selected !== null);
+  // Ao (re)abrir a aba, a última questão respondida já vem com a explicação
+  // aberta: recarregar no meio da leitura não esconde o gabarito.
+  const seededExpandedRef = useRef(false);
+  useEffect(() => {
+    if (seededExpandedRef.current || !list.data) return;
+    seededExpandedRef.current = true;
+    const answered = list.data.questions.filter(q => q.selected !== null && q.answered_at);
+    const last = answered.reduce<PhraseQuestion | null>((acc, q) => (!acc || (q.answered_at ?? "") > (acc.answered_at ?? "") ? q : acc), null);
+    if (last) setExpanded(prev => new Set(prev).add(last.id));
+  }, [list.data]);
   const chipCls = (active: boolean) => `whitespace-nowrap rounded-full px-2.5 py-1 text-[13px] border ${active ? "bg-[var(--accent)] text-[var(--accent-text)] font-bold border-transparent" : "border-[var(--border)] bg-[var(--surface)]"}`;
   return (
     <div>
@@ -2622,11 +2669,26 @@ function Frases() {
         )}
       </div>
       <p className="text-sm text-[var(--dim)] mt-1">Uma frase por questão, todos os temas de português.</p>
-      <button onClick={() => generate.mutate()} disabled={generate.isPending}
+      <button onClick={() => generate.mutate()} disabled={generate.isPending || generating}
         className="w-full mt-3 bg-[var(--accent)] text-[var(--accent-text)] font-bold rounded-xl px-4 py-3 disabled:opacity-50 inline-flex items-center justify-center gap-2"
-        aria-label="Criar novo pack de questões">
-        <Sparkles size={16} aria-hidden /> {generate.isPending ? "Gerando pack… pode levar um minuto" : "Criar novo pack de questões"}
+        aria-label={genError ? "Tentar de novo criar novo pack de questões" : "Criar novo pack de questões"}>
+        <Sparkles size={16} aria-hidden /> {generating || generate.isPending ? "Gerando pack em segundo plano…" : genError ? "Tentar de novo" : "Criar novo pack de questões"}
       </button>
+      {generating && (
+        <p role="status" className="font-mono-tech text-xs bg-[var(--surface2)] rounded-lg px-3 py-2 mt-2">
+          Gerando o pack {generation.pack} em segundo plano… pode sair da tela ou fechar o espaço — as questões aparecem aqui quando ficarem prontas.
+        </p>
+      )}
+      {generation?.status === "done" && (
+        <div role="status" className="flex items-center gap-2 bg-[var(--surface2)] rounded-lg px-3 py-2 mt-2">
+          <p className="font-mono-tech text-xs flex-1">Pack {generation.pack} criado · +{generation.created} questões</p>
+          <button onClick={() => ackGeneration.mutate(generation.token)} disabled={ackGeneration.isPending}
+            className="font-bold text-xs px-2 py-1 disabled:opacity-50" aria-label="Entendi, fechar aviso de pack pronto">
+            Entendi
+          </button>
+        </div>
+      )}
+      {genError && <p role="alert" className="text-sm text-[var(--danger)] mt-2">{genError}</p>}
       {data && data.answered > 0 && (
         confirmDelete ? (
           <div className="flex gap-2 mt-2">
@@ -2649,13 +2711,13 @@ function Frases() {
       {err && <p role="alert" className="text-sm text-[var(--danger)] mt-2">{err}</p>}
       {list.isPending && <p className="text-sm text-[var(--dim)] py-8 text-center">Carregando…</p>}
       {list.error && <p className="text-sm text-[var(--danger)] py-8 text-center">Falha ao carregar as questões.</p>}
-      {data && data.total === 0 && !generate.isPending && (
+      {data && data.total === 0 && !generating && !generate.isPending && (
         <p className="text-sm text-[var(--dim)] py-8 text-center">Nenhuma questão ainda. Crie um pack para começar.</p>
       )}
       {data && data.total > 0 && (
         <div className="flex gap-1.5 mt-4" role="group" aria-label="Filtrar questões">
           {([["todas", `Todas · ${data.total}`], ["pendentes", `Pendentes · ${pending}`], ["resolvidas", `Resolvidas · ${data.answered}`]] as const).map(([v, l]) => (
-            <button key={v} onClick={() => setFilter(v)} aria-label={`Filtrar: ${l}`} aria-pressed={filter === v} className={chipCls(filter === v)}>{l}</button>
+            <button key={v} onClick={() => { setFilter(v); setAnsweredHere(new Set()); }} aria-label={`Filtrar: ${l}`} aria-pressed={filter === v} className={chipCls(filter === v)}>{l}</button>
           ))}
         </div>
       )}

@@ -1,0 +1,36 @@
+{
+  "center": "Acronyms: sigla RDBMS",
+  "branches": [
+    {
+      "title": "Objetivo da aula",
+      "points": [
+        "Aprender o significado da sigla RDBMS",
+        "Ver como a sigla se forma",
+        "Entender a função desse sistema"
+      ]
+    },
+    {
+      "title": "Significado completo",
+      "points": [
+        "RDBMS: Relational Database Management System",
+        "Em português: sistema de gerenciamento de banco de dados relacional"
+      ]
+    },
+    {
+      "title": "Sigla parte por parte",
+      "points": [
+        "R — Relational (relacional)",
+        "DB — Database (banco de dados)",
+        "M — Management (gerenciamento)",
+        "S — System (sistema)"
+      ]
+    },
+    {
+      "title": "Para que serve",
+      "points": [
+        "É um sistema de software",
+        "Função: manter bancos de dados relacionais"
+      ]
+    }
+  ]
+}

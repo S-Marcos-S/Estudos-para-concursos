@@ -115,7 +115,11 @@ export const lessonMindmaps = sqliteTable("lesson_mindmaps", {
 // crase, pontuação...), abrangendo os temas de português em rotação a cada
 // pack gerado. options_json guarda as 4 alternativas com o motivo de cada
 // uma estar certa/errada; selected é a alternativa que o aluno respondeu
-// (null = pendente) — apagar as resolvidas remove só as respondidas.
+// (null = pendente). "Apagar resolvidas" NÃO destrói a linha: marca
+// deleted_at (some da lista da aba), porque TODA questão gerada precisa
+// continuar exportável para o repositório (conteudo/frases.json no commit
+// diário) mesmo depois de apagada da tela — exportPhraseQuestions devolve
+// todas, incluindo as arquivadas, sem duplicar (id único).
 export const phraseQuestions = sqliteTable("phrase_questions", {
   id: integer("id").primaryKey({ autoIncrement: true }),
   pack: integer("pack").notNull().default(1),
@@ -128,6 +132,31 @@ export const phraseQuestions = sqliteTable("phrase_questions", {
   selected: integer("selected"),
   createdAt: integer("created_at", { mode: "timestamp_ms" }).notNull().$defaultFn(() => new Date()),
   answeredAt: integer("answered_at", { mode: "timestamp_ms" }),
+  deletedAt: integer("deleted_at", { mode: "timestamp_ms" }),
+});
+
+// Geração de um novo pack de questões sobre frases em segundo plano (linha
+// única, id=1), mesmo padrão do simulado (simulado_gen_job): apertar o botão
+// registra o trabalho aqui e dispara uma tarefa do agente que chama
+// generatePhrasePackStep — sair da tela, trocar de aba ou fechar o espaço
+// não perde nem reinicia a geração. pack é o número reservado para o pack
+// em geração (nunca reaproveita número de pack já criado, mesmo que as
+// questões dele tenham sido apagadas da lista); created é quantas questões
+// o pack pronto somou. O token torna o passo idempotente: a segunda chamada
+// do mesmo trabalho já concluído não duplica o pack. As questões prontas
+// entram direto em phrase_questions (somando às existentes); o status done
+// fica até a tela confirmar que viu (ackPhrasePackGeneration) ou um novo
+// pack começar.
+export const phrasePackGenJob = sqliteTable("phrase_pack_gen_job", {
+  id: integer("id").primaryKey(),
+  status: text("status", { enum: ["idle", "running", "done", "error"] }).notNull().default("idle"),
+  token: text("token").notNull().default(""),
+  taskId: text("task_id").notNull().default(""),
+  message: text("message").notNull().default(""),
+  pack: integer("pack").notNull().default(0),
+  created: integer("created").notNull().default(0),
+  startedAt: integer("started_at", { mode: "timestamp_ms" }).notNull().$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp_ms" }).notNull().$defaultFn(() => new Date()),
 });
 
 // Questões geradas para uma aula qualquer (trilha, pacote do concurso ou

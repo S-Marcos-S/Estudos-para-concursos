@@ -1,0 +1,38 @@
+{
+  "center": "Regra essencial das frações",
+  "branches": [
+    {
+      "title": "Regra essencial",
+      "points": [
+        "Multiplicar numerador e denominador pelo mesmo número",
+        "Valor da fração não se altera",
+        "Multiplicação feita nos dois termos"
+      ]
+    },
+    {
+      "title": "Termos da fração",
+      "points": [
+        "Numerador: número de cima",
+        "Denominador: número de baixo",
+        "Multiplicar os dois pelo mesmo número"
+      ]
+    },
+    {
+      "title": "Exemplo de aplicação",
+      "points": [
+        "Fração inicial: 1/2",
+        "Multiplicar numerador e denominador por 2",
+        "Resultado: 2/4",
+        "2/4 representa mesmo valor que 1/2"
+      ]
+    },
+    {
+      "title": "Como lembrar",
+      "points": [
+        "Multiplique o numerador",
+        "Multiplique denominador pelo mesmo número",
+        "Valor da fração permanece o mesmo"
+      ]
+    }
+  ]
+}

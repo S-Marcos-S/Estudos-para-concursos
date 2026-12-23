@@ -258,5 +258,525 @@
         "why": "A apositiva explica um termo anterior sem ser exigida pela regência dele. Aqui a preposição \"de\" mostra que a oração é complemento exigido por \"certeza\"."
       }
     ]
+  },
+  {
+    "pack": 2,
+    "topic": "Orações subordinadas adjetivas",
+    "phrase": "Os recenseadores que concluíram o treinamento de campo receberão o tablet na sexta-feira.",
+    "question": "Na frase, como se classifica a oração “que concluíram o treinamento de campo” e o que indica a ausência de vírgulas?",
+    "answer": 2,
+    "explanation": "A oração adjetiva restritiva, sem vírgulas, delimita um subgrupo dentro do conjunto mencionado. Se houvesse vírgulas, ela seria explicativa e indicaria que todos os recenseadores concluíram o treinamento.",
+    "options": [
+      {
+        "text": "Explicativa; as vírgulas foram omitidas apenas por brevidade, sem alteração de sentido.",
+        "why": "A oração explicativa vem isolada por vírgulas e atribui uma característica a todo o conjunto. Sem vírgulas, a oração restringe o grupo de recenseadores."
+      },
+      {
+        "text": "Adverbial temporal; ela indica quando os recenseadores receberão o tablet.",
+        "why": "A oração não expressa uma circunstância de tempo do verbo “receberão”. O pronome “que” retoma “recenseadores” e caracteriza esse substantivo."
+      },
+      {
+        "text": "Restritiva; ela delimita apenas os recenseadores que concluíram o treinamento.",
+        "why": "Sem vírgulas, a oração subordinada adjetiva restringe o referente: somente os recenseadores que concluíram o treinamento receberão o tablet."
+      },
+      {
+        "text": "Substantiva subjetiva; ela exerce a função de sujeito de “receberão”.",
+        "why": "O sujeito de “receberão” é “Os recenseadores”. A oração destacada modifica esse substantivo, exercendo função própria de adjetivo."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Orações subordinadas adverbiais",
+    "phrase": "Embora o acesso à propriedade fosse difícil, a equipe conseguiu concluir a entrevista antes do entardecer.",
+    "question": "Qual é o valor semântico da oração “Embora o acesso à propriedade fosse difícil”?",
+    "answer": 0,
+    "explanation": "Orações concessivas, introduzidas por “embora”, “ainda que” ou “mesmo que”, admitem um obstáculo sem impedir o fato principal. Aqui, a dificuldade existia, mas a entrevista foi concluída.",
+    "options": [
+      {
+        "text": "Concessão: apresenta um obstáculo que não impede a ação principal.",
+        "why": "A conjunção “embora” introduz um fato contrário ao esperado: apesar da dificuldade de acesso, a equipe concluiu a entrevista."
+      },
+      {
+        "text": "Causa: apresenta o motivo pelo qual a entrevista foi concluída.",
+        "why": "A dificuldade não motivou a conclusão da entrevista; ela representou um obstáculo à realização do trabalho."
+      },
+      {
+        "text": "Condição: apresenta um requisito para a conclusão da entrevista.",
+        "why": "Não se trata de uma hipótese necessária para concluir a entrevista, mas de um obstáculo admitido e superado."
+      },
+      {
+        "text": "Consequência: apresenta o resultado da conclusão da entrevista.",
+        "why": "A dificuldade de acesso não é efeito da conclusão da entrevista, e sim uma circunstância contrária a ela."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Concordância verbal",
+    "phrase": "Cerca de 30% dos produtores entrevistados ___ que usam irrigação nas lavouras.",
+    "question": "Segundo a norma-padrão, qual forma verbal completa a frase com concordância correta?",
+    "answer": 3,
+    "explanation": "Nas expressões de percentagem especificadas, observa-se o número indicado pelo percentual e pelo termo que o especifica. Como são 30% dos produtores, o verbo deve ficar no plural: “afirmaram”.",
+    "options": [
+      {
+        "text": "afirmou",
+        "why": "O singular caberia, por exemplo, com um percentual de 1% ou com especificação singular. Aqui, 30% de produtores expressa ideia plural."
+      },
+      {
+        "text": "afirmamos",
+        "why": "“Afirmamos” está na primeira pessoa do plural, mas o sujeito da frase está na terceira pessoa: os produtores entrevistados."
+      },
+      {
+        "text": "afirmando",
+        "why": "O gerúndio não funciona como verbo principal conjugado nessa frase, que ficaria sem uma forma verbal finita."
+      },
+      {
+        "text": "afirmaram",
+        "why": "O verbo vai para o plural porque o percentual é maior que 1% e a especificação “produtores entrevistados” também está no plural."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Concordância nominal",
+    "phrase": "— Muito ___ pela visita — disseram as produtoras ao fim da entrevista.",
+    "question": "Qual forma completa a frase concordando corretamente com quem agradece?",
+    "answer": 1,
+    "explanation": "“Obrigado” funciona como adjetivo e varia em gênero e número conforme a pessoa que agradece. Assim, um homem diz “obrigado”, uma mulher diz “obrigada” e várias mulheres dizem “obrigadas”.",
+    "options": [
+      {
+        "text": "obrigado",
+        "why": "“Obrigado” está no masculino singular, mas quem agradece são “as produtoras”, no feminino plural."
+      },
+      {
+        "text": "obrigadas",
+        "why": "“Obrigadas” está no feminino plural e concorda com “as produtoras”, que são as pessoas que agradecem."
+      },
+      {
+        "text": "obrigada",
+        "why": "A forma está no feminino, mas no singular. Como várias produtoras agradecem, é necessário o plural."
+      },
+      {
+        "text": "obrigados",
+        "why": "A forma está no plural, mas no masculino, enquanto o termo correspondente, “produtoras”, é feminino."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Regência verbal",
+    "phrase": "Na comunidade rural, muitos moradores preferem atendimento presencial ___ atendimento por aplicativo.",
+    "question": "Segundo a norma-padrão, qual preposição completa corretamente a regência do verbo “preferem”?",
+    "answer": 2,
+    "explanation": "“Preferir” é verbo transitivo direto e indireto: prefere-se algo a outra coisa. Por isso, a norma-padrão dispensa “mais” e “do que” nessa construção.",
+    "options": [
+      {
+        "text": "do que",
+        "why": "O verbo “preferir” já traz ideia de comparação e rege a preposição “a” no segundo termo; “do que” é redundante na norma-padrão."
+      },
+      {
+        "text": "em",
+        "why": "A preposição “em” indicaria lugar ou permanência, mas não é a preposição exigida por “preferir” para introduzir o termo preterido."
+      },
+      {
+        "text": "a",
+        "why": "A construção normativa é “preferir uma coisa a outra”: prefere-se o atendimento presencial ao atendimento por aplicativo."
+      },
+      {
+        "text": "para",
+        "why": "A preposição “para” indicaria finalidade ou destino, não o segundo termo da comparação estabelecida por “preferir”."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Regência nominal",
+    "phrase": "O tablet fornecido à equipe é compatível ___ o sistema de coleta usado no levantamento.",
+    "question": "Qual preposição é exigida pelo adjetivo “compatível” nessa frase?",
+    "answer": 3,
+    "explanation": "Na regência nominal, certos adjetivos exigem preposições específicas. “Compatível” combina-se com “com”: um equipamento é compatível com um sistema.",
+    "options": [
+      {
+        "text": "a",
+        "why": "A preposição “a” acompanha adjetivos como “favorável” e “acessível”, mas “compatível” exige a preposição “com”."
+      },
+      {
+        "text": "em",
+        "why": "A preposição “em” sugeriria lugar ou inserção, sem expressar a correspondência indicada por “compatível”."
+      },
+      {
+        "text": "de",
+        "why": "A preposição “de” poderia indicar origem ou posse, mas não é a regência do adjetivo “compatível”."
+      },
+      {
+        "text": "com",
+        "why": "O adjetivo “compatível” rege a preposição “com”, pois indica correspondência ou harmonia entre duas coisas."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Crase",
+    "phrase": "Depois de concluir as visitas, a recenseadora voltou ___ casa dos pais, que fica perto da estrada.",
+    "question": "Qual forma completa corretamente a lacuna, considerando o uso da crase?",
+    "answer": 1,
+    "explanation": "Quando “casa” aparece determinada, como em “casa dos pais”, ela recebe artigo definido. Assim, a preposição de “voltar a” funde-se com o artigo “a”, formando “à”.",
+    "options": [
+      {
+        "text": "a",
+        "why": "Haveria apenas a preposição exigida por “voltar”, mas falta o artigo definido, pois “casa” está determinada pela expressão “dos pais”."
+      },
+      {
+        "text": "à",
+        "why": "Há a fusão da preposição “a”, exigida por “voltar”, com o artigo definido “a” que acompanha “casa dos pais”."
+      },
+      {
+        "text": "as",
+        "why": "“As” é artigo feminino plural e não contém a preposição exigida por “voltar”; além disso, “casa” está no singular."
+      },
+      {
+        "text": "às",
+        "why": "“Às” indica crase no plural, mas o substantivo seguinte, “casa”, está no singular."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Pontuação: vírgula",
+    "phrase": "Senhor Antônio, o senhor poderia mostrar onde fica o limite da propriedade?",
+    "question": "Qual é a função da vírgula empregada depois de “Senhor Antônio”?",
+    "answer": 0,
+    "explanation": "O vocativo é o termo usado para chamar ou interpelar o interlocutor e vem separado por vírgula. Ele não é sujeito da oração, mesmo quando se refere à pessoa que realizará a ação.",
+    "options": [
+      {
+        "text": "Separar o vocativo, isto é, a pessoa a quem o falante se dirige.",
+        "why": "“Senhor Antônio” é um chamamento dirigido ao interlocutor, e o vocativo deve ser isolado por vírgula."
+      },
+      {
+        "text": "Separar um aposto que explica quem é o senhor mencionado depois.",
+        "why": "Não há um substantivo anterior sendo explicado. A expressão inicial serve para chamar a pessoa com quem se fala."
+      },
+      {
+        "text": "Separar um adjunto adverbial deslocado para o início da frase.",
+        "why": "“Senhor Antônio” não indica tempo, lugar, modo ou outra circunstância da ação; é um termo de chamamento."
+      },
+      {
+        "text": "Separar o sujeito do predicado da oração principal.",
+        "why": "O sujeito é “o senhor”, colocado depois da vírgula. “Senhor Antônio” é vocativo e não exerce função de sujeito."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Pontuação: outros sinais",
+    "phrase": "Foram visitadas três áreas: a várzea, próxima ao rio; o cerrado, ao norte; e a encosta, perto da estrada.",
+    "question": "Qual é a função dos pontos e vírgulas empregados nessa frase?",
+    "answer": 2,
+    "explanation": "O ponto e vírgula pode separar itens extensos de uma enumeração, especialmente quando esses itens já contêm vírgulas. Isso cria uma hierarquia de pausas e evita confusão na leitura.",
+    "options": [
+      {
+        "text": "Introduzir a fala direta de uma das pessoas entrevistadas.",
+        "why": "A fala direta costuma ser introduzida por travessão ou aspas. Na frase, os dois-pontos introduzem uma enumeração de áreas."
+      },
+      {
+        "text": "Indicar hesitação ou interrupção do pensamento.",
+        "why": "Hesitação e interrupção são geralmente marcadas por reticências, não por ponto e vírgula."
+      },
+      {
+        "text": "Separar itens de uma enumeração que já contêm vírgulas internas.",
+        "why": "Cada área vem acompanhada de uma informação separada por vírgula; o ponto e vírgula organiza os itens maiores da enumeração."
+      },
+      {
+        "text": "Separar o sujeito do predicado em cada parte da frase.",
+        "why": "Os pontos e vírgulas estão dentro da enumeração das áreas visitadas, não entre sujeito e predicado."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Acentuação gráfica",
+    "phrase": "A saúde dos trabalhadores rurais foi tema da reunião realizada na cooperativa.",
+    "question": "Por que a palavra “saúde” recebe acento gráfico na letra “u”?",
+    "answer": 3,
+    "explanation": "As vogais “i” e “u” tônicas recebem acento quando formam hiato e constituem sílaba sozinhas ou seguidas de “s”. É o caso de “sa-ú-de”, em que o “ú” é pronunciado separadamente.",
+    "options": [
+      {
+        "text": "Porque é uma proparoxítona, e todas as proparoxítonas são acentuadas.",
+        "why": "A sílaba tônica de “saúde” é “ú”, a penúltima; portanto, a palavra é paroxítona, não proparoxítona."
+      },
+      {
+        "text": "Porque é uma oxítona terminada em “e”.",
+        "why": "A última sílaba, “de”, não é a tônica. A pronúncia recai sobre “ú”, penúltima sílaba da palavra."
+      },
+      {
+        "text": "Porque há um ditongo aberto na sílaba tônica.",
+        "why": "Em “sa-ú-de”, as vogais “a” e “ú” pertencem a sílabas diferentes, formando hiato, e não ditongo."
+      },
+      {
+        "text": "Porque o “u” tônico forma hiato e constitui uma sílaba sozinho.",
+        "why": "Na separação “sa-ú-de”, o “u” tônico está em hiato com a vogal anterior e forma sílaba isolada, o que exige acento."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Orações subordinadas adjetivas",
+    "phrase": "Os recenseadores que concluíram o treinamento de campo receberão o crachá nesta sexta-feira.",
+    "question": "A oração 'que concluíram o treinamento de campo', sem vírgulas, classifica-se como subordinada adjetiva:",
+    "answer": 1,
+    "explanation": "A oração adjetiva restritiva, sem vírgulas, delimita um subconjunto do antecedente: só alguns recenseadores. Se estivesse entre vírgulas, seria explicativa e pressuporia que todos concluíram o treinamento. Por isso, a vírgula altera o alcance da informação.",
+    "options": [
+      {
+        "text": "explicativa, pois se refere a todos os recenseadores",
+        "why": "Sem vírgulas, a oração não abrange necessariamente todos os recenseadores; ela seleciona apenas os que concluíram o treinamento."
+      },
+      {
+        "text": "restritiva, pois delimita quais recenseadores receberão o crachá",
+        "why": "Correta: sem vírgulas, a oração restringe o conjunto aos recenseadores que concluíram o treinamento de campo."
+      },
+      {
+        "text": "restritiva, mas manteria o mesmo sentido se viesse entre vírgulas",
+        "why": "Com vírgulas, ela passaria a explicativa e indicaria que todos os recenseadores concluíram o treinamento, mudando o sentido."
+      },
+      {
+        "text": "substantiva objetiva direta, pois completa o sentido de 'receberão'",
+        "why": "O 'que' retoma 'recenseadores' e a oração caracteriza esse substantivo; o objeto de 'receberão' é 'o crachá'."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Orações subordinadas adverbiais",
+    "phrase": "Embora a estrada de terra estivesse escorregadia após a chuva, a equipe conseguiu chegar à propriedade rural antes do anoitecer.",
+    "question": "A oração 'Embora a estrada de terra estivesse escorregadia após a chuva' expressa, em relação à oração principal, ideia de:",
+    "answer": 2,
+    "explanation": "A oração subordinada adverbial concessiva apresenta um obstáculo que não impede o fato da oração principal. Conectivos como 'embora', 'ainda que' e 'apesar de' marcam essa ideia de contraste. Aqui, a estrada ruim dificultava a chegada, mas não a impediu.",
+    "options": [
+      {
+        "text": "causa",
+        "why": "A estrada escorregadia não é o motivo da chegada da equipe; ela é um obstáculo que foi vencido."
+      },
+      {
+        "text": "condição",
+        "why": "Não há uma hipótese da qual dependa a chegada; a oração apresenta uma circunstância contrária, introduzida por 'embora'."
+      },
+      {
+        "text": "concessão",
+        "why": "Correta: 'embora' introduz um fato contrário ao da oração principal, pois, apesar da estrada escorregadia, a equipe chegou."
+      },
+      {
+        "text": "finalidade",
+        "why": "A oração não indica o objetivo da chegada da equipe, mas uma dificuldade existente durante o trajeto."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Concordância verbal",
+    "phrase": "Ontem, mais de um recenseador ___ o roteiro detalhado antes de sair para a zona rural.",
+    "question": "Qual forma verbal completa corretamente a lacuna, respeitando a concordância com o sujeito?",
+    "answer": 0,
+    "explanation": "A expressão 'mais de um' seguida de substantivo no singular leva o verbo ao singular: 'mais de um recenseador pediu'. A ideia de pluralidade não autoriza 'pediram' nesse caso, pois não há ação recíproca. O advérbio 'ontem' também exige o verbo no passado.",
+    "options": [
+      {
+        "text": "pediu",
+        "why": "Correta: a expressão 'mais de um' seguida de substantivo no singular exige verbo no singular, e 'ontem' pede o passado."
+      },
+      {
+        "text": "pediram",
+        "why": "O plural é atraído pela ideia de quantidade maior que um, mas a construção 'mais de um recenseador' leva o verbo ao singular."
+      },
+      {
+        "text": "pedirão",
+        "why": "Além de estar no plural, 'pedirão' indica futuro, o que é incompatível com o advérbio 'ontem'."
+      },
+      {
+        "text": "haviam pedido",
+        "why": "O auxiliar 'haviam' está no plural, mas o sujeito 'mais de um recenseador' exige concordância no singular."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Concordância nominal",
+    "phrase": "Ao receber os certificados do curso, as alunas disseram: 'Muito ___'.",
+    "question": "Qual palavra completa corretamente a fala das alunas?",
+    "answer": 3,
+    "explanation": "'Obrigado' funciona como adjetivo e concorda em gênero e número com a pessoa que agradece, não com o interlocutor. Como quem agradece são as alunas, a forma adequada é 'muito obrigadas'.",
+    "options": [
+      {
+        "text": "obrigado",
+        "why": "'Obrigado' é masculino singular e não é forma invariável; quem agradece são várias mulheres."
+      },
+      {
+        "text": "obrigada",
+        "why": "'Obrigada' está no feminino, mas no singular, enquanto o sujeito 'as alunas' está no plural."
+      },
+      {
+        "text": "obrigados",
+        "why": "'Obrigados' está no plural, mas no masculino, sem concordar com 'as alunas'."
+      },
+      {
+        "text": "obrigadas",
+        "why": "Correta: 'obrigadas' está no feminino plural, concordando com 'as alunas', que são quem agradece."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Regência verbal",
+    "phrase": "Depois de dois anos de experiência, o recenseador aspira ___ cargo de supervisor de área.",
+    "question": "No sentido de 'desejar', qual forma completa corretamente a lacuna, conforme a regência de 'aspirar'?",
+    "answer": 2,
+    "explanation": "A regência de 'aspirar' muda conforme o sentido: aspirar o ar é inalar, com objeto direto; aspirar ao cargo é desejar, com objeto indireto introduzido por 'a'. Por isso, completa-se a lacuna com 'ao'.",
+    "options": [
+      {
+        "text": "o",
+        "why": "Usar só 'o' trata 'aspirar' como transitivo direto, sentido de inalar; desejar um cargo exige a preposição 'a'."
+      },
+      {
+        "text": "pelo",
+        "why": "A preposição 'por', presente em 'pelo', não é a exigida por 'aspirar' no sentido de pretender ou desejar."
+      },
+      {
+        "text": "ao",
+        "why": "Correta: 'aspirar', no sentido de desejar, é transitivo indireto e rege a preposição 'a', que se une ao artigo 'o' formando 'ao'."
+      },
+      {
+        "text": "no",
+        "why": "A preposição 'em', presente em 'no', indicaria lugar e não é a regência de 'aspirar' com sentido de desejar."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Regência nominal",
+    "phrase": "O novo aplicativo de anotações é compatível ___ sistema do celular usado nas aulas.",
+    "question": "Qual forma completa a lacuna conforme a regência do adjetivo 'compatível'?",
+    "answer": 1,
+    "explanation": "A regência também ocorre com nomes, como adjetivos: diz-se 'compatível com', 'favorável a' e 'dependente de'. Assim, o aplicativo é compatível com o sistema, e não 'ao sistema'.",
+    "options": [
+      {
+        "text": "ao",
+        "why": "A preposição 'a' aparece com adjetivos como 'favorável', mas 'compatível' exige a preposição 'com'."
+      },
+      {
+        "text": "com o",
+        "why": "Correta: o adjetivo 'compatível' rege a preposição 'com', seguida aqui do artigo 'o' que acompanha 'sistema'."
+      },
+      {
+        "text": "do",
+        "why": "A preposição 'de', presente em 'do', indicaria origem ou posse, não a relação de compatibilidade."
+      },
+      {
+        "text": "pelo",
+        "why": "A preposição 'por', presente em 'pelo', indicaria meio ou agente, e não é exigida por 'compatível'."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Crase",
+    "phrase": "A equipe retornará ___ fazenda visitada na semana passada para completar o questionário.",
+    "question": "Qual forma completa corretamente a lacuna?",
+    "answer": 3,
+    "explanation": "O verbo 'retornar' exige a preposição 'a', e 'fazenda' vem acompanhada do artigo feminino 'a', pois é uma fazenda determinada. A soma de preposição e artigo gera a crase: 'retornará à fazenda'. No masculino, diríamos 'retornará ao sítio'.",
+    "options": [
+      {
+        "text": "a",
+        "why": "Apenas a preposição 'a' é insuficiente, pois falta o artigo que acompanha 'fazenda', substantivo determinado e específico."
+      },
+      {
+        "text": "as",
+        "why": "'As' é artigo plural sem preposição e não concorda com 'fazenda', que está no singular."
+      },
+      {
+        "text": "às",
+        "why": "'Às' marca crase no plural, mas 'fazenda' está no singular, o que exige a forma 'à'."
+      },
+      {
+        "text": "à",
+        "why": "Correta: há a preposição 'a', exigida por 'retornará', somada ao artigo 'a' de 'a fazenda', formando a crase 'à'."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Pontuação: vírgula",
+    "phrase": "Dona Rita, presidente da associação de produtores, recebeu a equipe em sua propriedade.",
+    "question": "As vírgulas que isolam 'presidente da associação de produtores' servem para:",
+    "answer": 0,
+    "explanation": "O aposto explicativo, isolado por vírgulas, acrescenta uma identificação ao termo anterior sem ser indispensável à estrutura da frase. Retirando o aposto, resta 'Dona Rita recebeu a equipe em sua propriedade', com o sentido básico preservado.",
+    "options": [
+      {
+        "text": "isolar um aposto explicativo que identifica Dona Rita",
+        "why": "Correta: o trecho entre vírgulas é um aposto nominal que acrescenta uma identificação a 'Dona Rita', sujeito da oração."
+      },
+      {
+        "text": "separar um vocativo, isto é, um chamamento",
+        "why": "Dona Rita é o sujeito de 'recebeu', e não uma pessoa chamada na frase; o trecho isolado apenas a identifica."
+      },
+      {
+        "text": "separar um adjunto adverbial deslocado",
+        "why": "O trecho não indica tempo, lugar ou modo da ação; ele caracteriza Dona Rita, informando sua função."
+      },
+      {
+        "text": "separar os itens de uma enumeração",
+        "why": "Não há uma lista de itens na frase, mas um único termo explicativo referente a Dona Rita."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Pontuação: outros sinais",
+    "phrase": "Para preparar o almoço de domingo, Marta separou três ingredientes essenciais: arroz, feijão e couve.",
+    "question": "Na frase, os dois-pontos depois de 'essenciais' servem para:",
+    "answer": 2,
+    "explanation": "Os dois-pontos anunciam uma explicação, uma citação ou uma enumeração relacionada ao que foi dito antes. Na frase, eles introduzem a lista que detalha quais são os três ingredientes essenciais.",
+    "options": [
+      {
+        "text": "introduzir a fala de uma personagem em discurso direto",
+        "why": "Não há fala de personagem após os dois-pontos, mas sim a lista dos ingredientes separados por Marta."
+      },
+      {
+        "text": "indicar interrupção ou omissão do pensamento",
+        "why": "Interrupção e omissão são funções das reticências; aqui a informação é completada pela enumeração dos ingredientes."
+      },
+      {
+        "text": "anunciar uma enumeração que detalha os três ingredientes",
+        "why": "Correta: os dois-pontos anunciam o detalhamento dos 'três ingredientes essenciais', listados em seguida."
+      },
+      {
+        "text": "separar duas orações coordenadas independentes",
+        "why": "Depois dos dois-pontos não há uma oração com verbo, apenas uma enumeração de substantivos."
+      }
+    ]
+  },
+  {
+    "pack": 2,
+    "topic": "Acentuação gráfica",
+    "phrase": "A saída do cinema ficou congestionada depois da sessão da noite.",
+    "question": "A palavra 'saída' é acentuada porque:",
+    "answer": 1,
+    "explanation": "Separando as sílabas, tem-se sa-í-da, com o 'i' tônico formando sílaba sozinho depois de outra vogal. Nessa situação de hiato, o 'i' tônico é acentuado, como em 'saída' e 'país'.",
+    "options": [
+      {
+        "text": "é oxítona terminada em 'a'",
+        "why": "A sílaba tônica de 'saída' é 'í', a penúltima, e não a última 'da'; logo, a palavra é paroxítona, não oxítona."
+      },
+      {
+        "text": "apresenta hiato com 'i' tônico formando sílaba própria",
+        "why": "Correta: em sa-í-da, o 'i' tônico forma sílaba sozinho após a vogal 'a', caso em que recebe acento."
+      },
+      {
+        "text": "é proparoxítona, e todas as proparoxítonas são acentuadas",
+        "why": "A sílaba tônica é a penúltima, 'í', e não a antepenúltima, 'sa'; portanto, 'saída' não é proparoxítona."
+      },
+      {
+        "text": "contém um ditongo aberto que deve ser acentuado",
+        "why": "O 'a' e o 'í' estão em sílabas diferentes, sa-í-da, formando hiato, e não um ditongo na mesma sílaba."
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 import { defineAction, z, type ActionsModule, type Ctx } from "@hatch/space-sdk";
-import { and, asc, desc, eq, inArray, isNotNull, sql } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, isNotNull, isNull, sql } from "drizzle-orm";
 import * as schema from "./schema";
 
 export const SUBJECT_IDS = [
@@ -861,6 +861,7 @@ const phraseQuestionOut = z.object({
   explanation: z.string(),
   selected: z.number().nullable(),
   created_at: z.string(),
+  answered_at: z.string().nullable(),
 });
 type PhraseQuestionRow = typeof schema.phraseQuestions.$inferSelect;
 function phraseQuestionToOut(r: PhraseQuestionRow): z.infer<typeof phraseQuestionOut> {
@@ -870,7 +871,140 @@ function phraseQuestionToOut(r: PhraseQuestionRow): z.infer<typeof phraseQuestio
     id: r.id, pack: r.pack, topic: r.topic, phrase: r.phrase, question: r.question,
     options, answer: r.answer, explanation: r.explanation,
     selected: r.selected, created_at: r.createdAt.toISOString(),
+    answered_at: r.answeredAt ? r.answeredAt.toISOString() : null,
   };
+}
+
+// Geração do pack em SEGUNDO PLANO (mesmo padrão do simulado e das questões
+// de aula): antes a inferência rodava dentro da requisição do botão, então
+// sair da tela/fechar o espaço matava a geração no meio. Agora o botão só
+// registra o trabalho (phrase_pack_gen_job, com token idempotente e o número
+// do pack reservado) e dispara uma tarefa do agente que chama
+// generatePhrasePackStep; as questões prontas somam direto em
+// phrase_questions. Ao voltar, a tela lê o andamento em listPhraseQuestions
+// (campo generation): gerando / pronto / erro com tentar de novo — falha
+// nunca vira pack repetido silencioso.
+const phrasePackGenStatusOut = z.object({
+  status: z.enum(["idle", "running", "done", "error"]),
+  token: z.string(),
+  message: z.string(),
+  pack: z.number(),
+  created: z.number(),
+});
+type PhrasePackGenStatus = z.infer<typeof phrasePackGenStatusOut>;
+
+async function getPhrasePackGenJob(ctx: Ctx) {
+  const db = ctx.db<typeof schema>();
+  const rows = await db.select().from(schema.phrasePackGenJob);
+  return rows.find(r => r.id === 1) ?? null;
+}
+
+async function savePhrasePackGenJob(ctx: Ctx, patch: {
+  status?: "idle" | "running" | "done" | "error";
+  token?: string;
+  taskId?: string;
+  message?: string;
+  pack?: number;
+  created?: number;
+  startedAt?: Date;
+}): Promise<void> {
+  const db = ctx.db<typeof schema>();
+  const cur = await getPhrasePackGenJob(ctx);
+  const next = {
+    status: patch.status ?? cur?.status ?? ("idle" as const),
+    token: patch.token ?? cur?.token ?? "",
+    taskId: patch.taskId ?? cur?.taskId ?? "",
+    message: patch.message ?? cur?.message ?? "",
+    pack: patch.pack ?? cur?.pack ?? 0,
+    created: patch.created ?? cur?.created ?? 0,
+    startedAt: patch.startedAt ?? cur?.startedAt ?? new Date(),
+    updatedAt: new Date(),
+  };
+  if (cur) await db.update(schema.phrasePackGenJob).set(next).where(eq(schema.phrasePackGenJob.id, 1));
+  else await db.insert(schema.phrasePackGenJob).values({ id: 1, ...next });
+}
+
+// Andamento para a tela; trabalho "running" cuja tarefa já terminou sem
+// concluir vira erro visível com caminho para tentar de novo — nunca um
+// "gerando…" eterno nem uma geração reiniciada por sair da tela.
+async function phrasePackGenStatus(ctx: Ctx): Promise<PhrasePackGenStatus> {
+  const job = await getPhrasePackGenJob(ctx);
+  if (!job) return { status: "idle", token: "", message: "", pack: 0, created: 0 };
+  if (job.status === "running" && job.taskId && Date.now() - job.startedAt.getTime() > 3 * 60 * 1000) {
+    try {
+      const st = await ctx.agent.status(job.taskId);
+      if (st.status === "failed" || st.status === "completed" || st.status === "not_found") {
+        const message = "A geração em segundo plano parou antes de terminar. Toque em tentar de novo.";
+        await savePhrasePackGenJob(ctx, { status: "error", message });
+        return { status: "error", token: job.token, message, pack: job.pack, created: 0 };
+      }
+    } catch { /* checagem oportunista: a geração pode seguir rodando */ }
+  }
+  return { status: job.status, token: job.token, message: job.message, pack: job.pack, created: job.created };
+}
+
+// Gera as 10 questões do pack reservado e grava somando às existentes, na
+// mesma transação que marca o trabalho como pronto (batch): ou o pack entra
+// inteiro e o status vira done, ou nada entra — a segunda chamada do passo
+// (retry da tarefa) nunca duplica o pack. A rotação de temas e a lista
+// anti-repetição consideram TODAS as questões já geradas, inclusive as
+// resolvidas apagadas da lista (arquivadas): tema/frase não volta só porque
+// o aluno limpou a tela. Lança erro com detalhe se as duas tentativas
+// falharem; quem chama grava o status error.
+async function generatePhrasePackQuestions(ctx: Ctx, pack: number): Promise<number> {
+  const db = ctx.db<typeof schema>();
+  const sel = await getSelection(ctx);
+  const existing = await db.select({ phrase: schema.phraseQuestions.phrase })
+    .from(schema.phraseQuestions).orderBy(desc(schema.phraseQuestions.id)).limit(200);
+  const totalRows = await db.select({ n: sql<number>`count(*)` }).from(schema.phraseQuestions);
+  const total = Number(totalRows[0]?.n ?? 0);
+  const COUNT = 10;
+  const topics = Array.from({ length: COUNT }, (_, i) => PHRASE_TOPICS[(total + i) % PHRASE_TOPICS.length]!);
+  const avoid = existing.slice(0, 80).map(r => r.phrase);
+  const existingKeys = new Set(existing.map(r => r.phrase.trim().toLowerCase()));
+  const topicsText = topics.map((t, i) => `${i + 1}. Tema "${t.label}": ${t.focus}.`).join("\n");
+  const avoidText = avoid.length
+    ? `\n\nFrases que o aluno JÁ tem na lista — NÃO repita nenhuma delas nem crie frases quase iguais (trocar só um nome ou uma palavra não vale):\n${avoid.map((p, i) => `${i + 1}. ${p}`).join("\n")}`
+    : "";
+  const system = "Você é um professor de Língua Portuguesa especializado em concursos públicos brasileiros (FGV, Cebraspe, FCC, Vunesp). Você cria questões de gramática e interpretação em que cada questão gira em torno de uma frase. Responda em português brasileiro, com rigor gramatical: confira a análise de cada frase duas vezes antes de marcar a alternativa correta.";
+  let lastError = "falha desconhecida";
+  for (const strict of [false, true]) {
+    try {
+      const out = await ctx.inference.complete(
+        `Crie um pack NOVO com exatamente ${COUNT} questões de Língua Portuguesa${sel ? `, no nível da prova do concurso "${sel.examName}"` : ", no nível de concursos públicos de nível médio/superior"}. Cada questão gira em torno de UMA frase (phrase) e faz UMA pergunta (question) sobre essa frase.\n\nA questão de cada número é OBRIGATORIAMENTE sobre o tema indicado:\n${topicsText}\n\nEstrutura de cada questão:\n- phrase: uma frase completa e natural em português (pode ser um período com mais de uma oração quando o tema pedir; nos temas de crase, ortografia e concordância, a frase pode trazer uma lacuna indicada por ___ para completar, ou um trecho entre aspas para julgar). Varie os contextos das frases (cotidiano, trabalho, natureza, cidade, estudo) e não use frases de livros didáticos decoradas.\n- question: a pergunta sobre a frase, citando a palavra ou trecho analisado entre aspas quando fizer sentido (ex.: "Na frase, qual palavra é o verbo?", "Que tipo de oração é a destacada?").\n- options: exatamente 4 alternativas, cada uma com text (a alternativa) e why. Na alternativa CORRETA, why explica por que ela está certa; em CADA alternativa errada, why explica especificamente por que ELA está errada naquela frase (o erro conceitual de quem a escolhe) — nunca um genérico "está errada".\n- answer: índice de 0 a 3 da alternativa correta. Varie a posição da correta ao longo do pack.\n- explanation: a explicação da resposta certa (2 a 4 frases), ensinando a regra ou o raciocínio para reconhecer o caso em outras frases.\n\nRegras: UMA única alternativa correta por questão; alternativas erradas plausíveis (erros reais de quem estuda o tema), nunca absurdas ou cômicas; nenhuma alternativa repetida dentro da questão; nenhuma frase repetida dentro do pack; a análise gramatical precisa estar impecável — se uma frase admitir duas leituras defensáveis, troque a frase.${strict ? "\nATENÇÃO: a tentativa anterior saiu fora do formato. Confira: exatamente 10 questões, na ordem dos temas, 4 alternativas por questão sem repetição, frases todas diferentes e explanation/why dentro dos limites de tamanho." : ""}${avoidText}`,
+        { system, schema: z.object({ questions: z.array(phraseQuestionGen).length(COUNT) }), timeout_secs: 240 }
+      );
+      const seen = new Set<string>();
+      for (const q of out.questions) {
+        const key = q.phrase.trim().toLowerCase();
+        if (seen.has(key) || existingKeys.has(key)) throw new Error("frase repetida");
+        seen.add(key);
+        if (new Set(q.options.map(o => o.text.trim().toLowerCase())).size !== q.options.length) {
+          throw new Error("alternativa repetida");
+        }
+      }
+      const now = new Date();
+      await db.batch([
+        db.insert(schema.phraseQuestions).values(out.questions.map((q, i) => ({
+          pack,
+          topic: topics[i]!.label,
+          phrase: q.phrase.trim(),
+          question: q.question.trim(),
+          optionsJson: JSON.stringify(q.options),
+          answer: q.answer,
+          explanation: q.explanation.trim(),
+          createdAt: now,
+        }))),
+        db.update(schema.phrasePackGenJob)
+          .set({ status: "done", message: "", created: out.questions.length, updatedAt: now })
+          .where(eq(schema.phrasePackGenJob.id, 1)),
+      ]);
+      return out.questions.length;
+    } catch (e) {
+      lastError = (e instanceof Error ? `${e.name}: ${e.message}` : String(e)).slice(0, 300);
+    }
+  }
+  throw new Error(lastError);
 }
 
 // ---------- Simulado novo: histórico anti-repetição + geração em 2º plano ----------
@@ -2204,6 +2338,52 @@ export const Actions = {
     },
   }),
 
+  ensureSeedfExam: defineAction({
+    description: "Adiciona o concurso da SEEDF (Edital nº 50/2026, banca Instituto Quadrix) à lista de concursos disponíveis, sem apagar nem duplicar os concursos já listados. Idempotente: chamar de novo atualiza o mesmo cartão.",
+    request: z.object({}),
+    response: z.object({ ok: z.boolean(), id: z.string(), created: z.boolean() }),
+    async handler(ctx): Promise<{ ok: boolean; id: string; created: boolean }> {
+      const db = ctx.db<typeof schema>();
+      const now = new Date();
+      // Dados conferidos no PDF do edital enviado pelo aluno (Edital nº 50,
+      // de 21/12/2026): inscrições 26/01 a 08/03/2027, prova objetiva PPGE
+      // (Analista/Gestor) em 06/06/2027 e do Magistério em 16/05/2027, até 4
+      // inscrições (uma por grupo). O cartão tem um único campo de prova, o
+      // da carreira PPGE; a data do Magistério vai no texto dos cargos.
+      const org = "Secretaria de Estado de Educação do Distrito Federal (SEEDF)";
+      const role = "2.650 vagas imediatas + CR: Professor, Pedagogo, Analista e Gestor PPGE (inclui Gestor TI) – Edital nº 50/2026, banca Quadrix; até 4 inscrições, uma por grupo; prova do Magistério em 16/05/2027";
+      const city = "Brasília";
+      const sourceUrl = "https://quadrix.org.br/informacoes/3081/";
+      const id = normalizeKeyText(`${org} ${role} ${city}`).slice(0, 180);
+      const fields = {
+        org, role, city, uf: "DF", scope: "estadual" as const,
+        registrationStart: "2027-01-26",
+        registrationEnd: "2027-03-08",
+        examDate: "2027-06-06",
+        registrationUrl: sourceUrl,
+        sourceUrl, sourceName: "Instituto Quadrix", lastSeenAt: now,
+      };
+      const existing = await db.select().from(schema.availableExams);
+      // Mesmo id determinístico da pesquisa diária; se a pesquisa já tiver
+      // listado a SEEDF com outra redação, atualiza essa linha em vez de
+      // duplicar o concurso na lista.
+      const match = existing.find(r => r.id === id)
+        ?? existing.find(r => normalizeKeyText(r.org) === normalizeKeyText(org) && r.sourceUrl === sourceUrl)
+        ?? existing.find(r => {
+          const o = normalizeKeyText(r.org);
+          return o.includes("seedf") || o.includes("secretaria de estado de educacao do distrito federal");
+        });
+      if (match) {
+        await db.update(schema.availableExams).set(fields).where(eq(schema.availableExams.id, match.id));
+        ctx.invalidateQueries();
+        return { ok: true, id: match.id, created: false };
+      }
+      await db.insert(schema.availableExams).values({ id, ...fields, firstSeenAt: now });
+      ctx.invalidateQueries();
+      return { ok: true, id, created: true };
+    },
+  }),
+
   importFlashcards: defineAction({
     description: "Importa um arquivo JSON de flashcards (formato {\"cards\": [...]}, vindo da exportação do Anki) para a coleção de flashcards do espaço, sem duplicar cartões que já existem.",
     request: z.object({
@@ -3045,82 +3225,127 @@ export const Actions = {
   }),
 
   listPhraseQuestions: defineAction({
-    description: "Lista as questões sobre frases da aba Frases (pendentes e já respondidas, com explicações), na ordem em que foram criadas.",
+    description: "Lista as questões sobre frases da aba Frases (pendentes e já respondidas, com explicações; as resolvidas apagadas da lista ficam arquivadas e fora daqui), na ordem em que foram criadas, junto do andamento da geração do novo pack em segundo plano (generation: gerando, pronto, erro ou parado).",
     request: z.object({}),
     response: z.object({
       questions: z.array(phraseQuestionOut),
       total: z.number(),
       answered: z.number(),
       correct: z.number(),
+      generation: phrasePackGenStatusOut,
     }),
     async handler(ctx) {
       const db = ctx.db<typeof schema>();
-      const rows = await db.select().from(schema.phraseQuestions).orderBy(asc(schema.phraseQuestions.id)).limit(1000);
+      const rows = await db.select().from(schema.phraseQuestions)
+        .where(isNull(schema.phraseQuestions.deletedAt))
+        .orderBy(asc(schema.phraseQuestions.id)).limit(5000);
       const questions = rows.map(phraseQuestionToOut);
       return {
         questions,
         total: questions.length,
         answered: questions.filter(q => q.selected !== null).length,
         correct: questions.filter(q => q.selected !== null && q.selected === q.answer).length,
+        generation: await phrasePackGenStatus(ctx),
       };
     },
   }),
 
-  generatePhrasePack: defineAction({
-    description: "Cria um novo pack de 10 questões sobre frases de português (temas em rotação, cobrindo toda a matéria), somando às questões existentes sem apagar nenhuma.",
+  exportPhraseQuestions: defineAction({
+    description: "Exporta TODAS as questões sobre frases já geradas no espaço — pendentes, respondidas e também as resolvidas que o aluno apagou da lista (archived=true) — com frase, pergunta, alternativas com o motivo de cada uma, gabarito (answer), explicação, tema e pack, na ordem de criação e sem duplicar (id único). É a fonte completa para gravar conteudo/frases.json no repositório GitHub S-Marcos-S/Estudos-para-concursos no commit diário: o arquivo deve conter todas as questões desta exportação, para nenhum pack gerado ficar de fora do commit.",
     request: z.object({}),
-    response: z.object({ pack: z.number(), created: z.number() }),
-    async handler(ctx): Promise<{ pack: number; created: number }> {
+    response: z.object({
+      questions: z.array(phraseQuestionOut.extend({ archived: z.boolean() })),
+      total: z.number(),
+    }),
+    async handler(ctx) {
       const db = ctx.db<typeof schema>();
-      const sel = await getSelection(ctx);
-      const existing = await db.select({ phrase: schema.phraseQuestions.phrase, pack: schema.phraseQuestions.pack })
-        .from(schema.phraseQuestions).orderBy(desc(schema.phraseQuestions.id)).limit(200);
-      const totalRows = await db.select({ n: sql<number>`count(*)` }).from(schema.phraseQuestions);
-      const total = Number(totalRows[0]?.n ?? 0);
-      const pack = existing.reduce((m, r) => Math.max(m, r.pack), 0) + 1;
-      const COUNT = 10;
-      const topics = Array.from({ length: COUNT }, (_, i) => PHRASE_TOPICS[(total + i) % PHRASE_TOPICS.length]!);
-      const avoid = existing.slice(0, 80).map(r => r.phrase);
-      const existingKeys = new Set(existing.map(r => r.phrase.trim().toLowerCase()));
-      const topicsText = topics.map((t, i) => `${i + 1}. Tema "${t.label}": ${t.focus}.`).join("\n");
-      const avoidText = avoid.length
-        ? `\n\nFrases que o aluno JÁ tem na lista — NÃO repita nenhuma delas nem crie frases quase iguais (trocar só um nome ou uma palavra não vale):\n${avoid.map((p, i) => `${i + 1}. ${p}`).join("\n")}`
-        : "";
-      const system = "Você é um professor de Língua Portuguesa especializado em concursos públicos brasileiros (FGV, Cebraspe, FCC, Vunesp). Você cria questões de gramática e interpretação em que cada questão gira em torno de uma frase. Responda em português brasileiro, com rigor gramatical: confira a análise de cada frase duas vezes antes de marcar a alternativa correta.";
-      let lastError = "falha desconhecida";
-      for (const strict of [false, true]) {
-        try {
-          const out = await ctx.inference.complete(
-            `Crie um pack NOVO com exatamente ${COUNT} questões de Língua Portuguesa${sel ? `, no nível da prova do concurso "${sel.examName}"` : ", no nível de concursos públicos de nível médio/superior"}. Cada questão gira em torno de UMA frase (phrase) e faz UMA pergunta (question) sobre essa frase.\n\nA questão de cada número é OBRIGATORIAMENTE sobre o tema indicado:\n${topicsText}\n\nEstrutura de cada questão:\n- phrase: uma frase completa e natural em português (pode ser um período com mais de uma oração quando o tema pedir; nos temas de crase, ortografia e concordância, a frase pode trazer uma lacuna indicada por ___ para completar, ou um trecho entre aspas para julgar). Varie os contextos das frases (cotidiano, trabalho, natureza, cidade, estudo) e não use frases de livros didáticos decoradas.\n- question: a pergunta sobre a frase, citando a palavra ou trecho analisado entre aspas quando fizer sentido (ex.: "Na frase, qual palavra é o verbo?", "Que tipo de oração é a destacada?").\n- options: exatamente 4 alternativas, cada uma com text (a alternativa) e why. Na alternativa CORRETA, why explica por que ela está certa; em CADA alternativa errada, why explica especificamente por que ELA está errada naquela frase (o erro conceitual de quem a escolhe) — nunca um genérico "está errada".\n- answer: índice de 0 a 3 da alternativa correta. Varie a posição da correta ao longo do pack.\n- explanation: a explicação da resposta certa (2 a 4 frases), ensinando a regra ou o raciocínio para reconhecer o caso em outras frases.\n\nRegras: UMA única alternativa correta por questão; alternativas erradas plausíveis (erros reais de quem estuda o tema), nunca absurdas ou cômicas; nenhuma alternativa repetida dentro da questão; nenhuma frase repetida dentro do pack; a análise gramatical precisa estar impecável — se uma frase admitir duas leituras defensáveis, troque a frase.${strict ? "\nATENÇÃO: a tentativa anterior saiu fora do formato. Confira: exatamente 10 questões, na ordem dos temas, 4 alternativas por questão sem repetição, frases todas diferentes e explanation/why dentro dos limites de tamanho." : ""}${avoidText}`,
-            { system, schema: z.object({ questions: z.array(phraseQuestionGen).length(COUNT) }), timeout_secs: 240 }
-          );
-          const seen = new Set<string>();
-          for (const q of out.questions) {
-            const key = q.phrase.trim().toLowerCase();
-            if (seen.has(key) || existingKeys.has(key)) throw new Error("frase repetida");
-            seen.add(key);
-            if (new Set(q.options.map(o => o.text.trim().toLowerCase())).size !== q.options.length) {
-              throw new Error("alternativa repetida");
-            }
-          }
-          const now = new Date();
-          await db.insert(schema.phraseQuestions).values(out.questions.map((q, i) => ({
-            pack,
-            topic: topics[i]!.label,
-            phrase: q.phrase.trim(),
-            question: q.question.trim(),
-            optionsJson: JSON.stringify(q.options),
-            answer: q.answer,
-            explanation: q.explanation.trim(),
-            createdAt: now,
-          })));
-          ctx.invalidateQueries();
-          return { pack, created: out.questions.length };
-        } catch (e) {
-          lastError = (e instanceof Error ? `${e.name}: ${e.message}` : String(e)).slice(0, 300);
-        }
+      const rows = await db.select().from(schema.phraseQuestions).orderBy(asc(schema.phraseQuestions.id));
+      const questions = rows.map(r => ({ ...phraseQuestionToOut(r), archived: r.deletedAt !== null }));
+      return { questions, total: questions.length };
+    },
+  }),
+
+  generatePhrasePack: defineAction({
+    description: "Inicia em segundo plano, no servidor, a criação de um novo pack de 10 questões sobre frases de português (temas em rotação, cobrindo toda a matéria), somando às questões existentes sem apagar nenhuma. Retorna na hora o andamento (generation): a geração continua mesmo se o aluno sair da tela, trocar de aba ou fechar o espaço, e o resultado aparece em listPhraseQuestions. Se já houver um pack gerando, não duplica nem reinicia.",
+    request: z.object({}),
+    response: phrasePackGenStatusOut,
+    async handler(ctx): Promise<PhrasePackGenStatus> {
+      const current = await getPhrasePackGenJob(ctx);
+      // Já gerando (e não é um trabalho velho travado): não duplica nem
+      // reinicia — sair e voltar para a tela nunca recomeça a geração.
+      if (current && current.status === "running" && Date.now() - current.startedAt.getTime() < 25 * 60 * 1000) {
+        return phrasePackGenStatus(ctx);
       }
-      throw new Error(`Não consegui gerar o pack agora (${lastError}). Tenta de novo em alguns segundos.`);
+      const db = ctx.db<typeof schema>();
+      // Número do pack reservado: nunca reaproveita número de pack já
+      // criado (mesmo que as questões dele tenham sido apagadas da lista);
+      // um pack que falhou antes de gravar qualquer questão reaproveita o
+      // próprio número na nova tentativa, sem deixar buraco nem duplicar.
+      const maxRows = await db.select({ m: sql<number>`coalesce(max(pack), 0)` }).from(schema.phraseQuestions);
+      const existingMax = Number(maxRows[0]?.m ?? 0);
+      const prevPack = current?.pack ?? 0;
+      const pack = current && current.status === "error" && prevPack > existingMax
+        ? prevPack
+        : Math.max(existingMax, prevPack) + 1;
+      const now = new Date();
+      const token = `${now.getTime().toString(36)}-${Math.floor(Math.random() * 1e9).toString(36)}`;
+      await savePhrasePackGenJob(ctx, {
+        status: "running", token, taskId: "", message: "", pack, created: 0, startedAt: now,
+      });
+      const spawn = await ctx.agent.spawnTask(
+        `Tarefa em segundo plano do espaço Estudos para Concursos: gerar um novo pack de questões sobre frases de português para o aluno. Faça SOMENTE isto, nesta ordem:\n1. Chame a ação generatePhrasePackStep com o argumento {"token": "${token}"}.\n2. Se a chamada falhar, chame a mesma ação mais uma vez, com o mesmo argumento.\n3. Encerre a tarefa depois disso, tenha dado certo ou não.\nNão pesquise nada, não leia arquivos, não envie mensagens e não chame nenhuma outra ação.`,
+        { expectsAction: "generatePhrasePackStep", dedupeKey: `phrase-pack-gen-${token}` }
+      );
+      if (!spawn.ok) {
+        await savePhrasePackGenJob(ctx, { status: "error", message: "Não consegui iniciar a geração em segundo plano. Toque em tentar de novo." });
+        return phrasePackGenStatus(ctx);
+      }
+      await savePhrasePackGenJob(ctx, { taskId: spawn.taskId });
+      return phrasePackGenStatus(ctx);
+    },
+  }),
+
+  phrasePackGenerationStatus: defineAction({
+    description: "Retorna o andamento da geração do novo pack de questões sobre frases em segundo plano: gerando, pronto (com o número do pack e quantas questões entraram) ou erro com caminho para tentar de novo.",
+    request: z.object({}),
+    response: phrasePackGenStatusOut,
+    async handler(ctx): Promise<PhrasePackGenStatus> {
+      return phrasePackGenStatus(ctx);
+    },
+  }),
+
+  generatePhrasePackStep: defineAction({
+    description: "Passo da geração do pack de questões sobre frases em segundo plano (chamado pela tarefa do agente): gera as 10 questões inéditas dos próximos temas em rotação e grava somando às existentes, sem apagar nem trocar questões já respondidas. Idempotente pelo token do trabalho: chamar de novo depois de pronto não duplica o pack.",
+    request: z.object({ token: z.string().min(1).max(80) }),
+    response: z.object({ ok: z.boolean(), status: z.string(), generated: z.number() }),
+    async handler(ctx, args): Promise<{ ok: boolean; status: string; generated: number }> {
+      const job = await getPhrasePackGenJob(ctx);
+      if (!job || job.token !== args.token) return { ok: false, status: "stale", generated: 0 };
+      if (job.status === "done") return { ok: true, status: "done", generated: 0 };
+      if (job.status !== "running") return { ok: false, status: job.status, generated: 0 };
+      try {
+        const generated = await generatePhrasePackQuestions(ctx, job.pack);
+        ctx.invalidateQueries();
+        return { ok: true, status: "done", generated };
+      } catch (e) {
+        const detail = (e instanceof Error ? e.message : String(e)).slice(0, 300);
+        await savePhrasePackGenJob(ctx, { status: "error", message: `Não consegui gerar o pack agora. Toque em tentar de novo — nenhuma questão foi repetida. | ${detail}` });
+        ctx.invalidateQueries();
+        return { ok: false, status: "error", generated: 0 };
+      }
+    },
+  }),
+
+  ackPhrasePackGeneration: defineAction({
+    description: "Confirma que a tela já mostrou o pack pronto da geração em segundo plano, liberando o aviso de pronto (as questões continuam na lista). Idempotente pelo token.",
+    request: z.object({ token: z.string().min(1).max(80) }),
+    response: phrasePackGenStatusOut,
+    async handler(ctx, args): Promise<PhrasePackGenStatus> {
+      const job = await getPhrasePackGenJob(ctx);
+      if (job && job.token === args.token && job.status === "done") {
+        await savePhrasePackGenJob(ctx, { status: "idle", token: "", taskId: "", message: "", created: 0 });
+      }
+      return phrasePackGenStatus(ctx);
     },
   }),
 
@@ -3132,7 +3357,7 @@ export const Actions = {
       const db = ctx.db<typeof schema>();
       const rows = await db.select().from(schema.phraseQuestions).where(eq(schema.phraseQuestions.id, args.id));
       const row = rows[0];
-      if (!row) throw new Error("Questão não encontrada.");
+      if (!row || row.deletedAt !== null) throw new Error("Questão não encontrada.");
       if (row.selected !== null) throw new Error("Essa questão já foi respondida.");
       await db.update(schema.phraseQuestions)
         .set({ selected: args.selected, answeredAt: new Date() })
@@ -3143,16 +3368,16 @@ export const Actions = {
   }),
 
   deleteAnsweredPhraseQuestions: defineAction({
-    description: "Apaga as questões sobre frases já resolvidas (respondidas), mantendo as pendentes.",
+    description: "Apaga da lista as questões sobre frases já resolvidas (respondidas), mantendo as pendentes. As apagadas ficam arquivadas no servidor (deleted_at) para continuarem na exportação completa ao repositório (exportPhraseQuestions) — nenhuma questão gerada se perde.",
     request: z.object({}),
     response: z.object({ deleted: z.number() }),
     async handler(ctx): Promise<{ deleted: number }> {
       const db = ctx.db<typeof schema>();
-      const rows = await db.select({ n: sql<number>`count(*)` }).from(schema.phraseQuestions)
-        .where(isNotNull(schema.phraseQuestions.selected));
+      const where = and(isNotNull(schema.phraseQuestions.selected), isNull(schema.phraseQuestions.deletedAt));
+      const rows = await db.select({ n: sql<number>`count(*)` }).from(schema.phraseQuestions).where(where);
       const deleted = Number(rows[0]?.n ?? 0);
       if (deleted > 0) {
-        await db.delete(schema.phraseQuestions).where(isNotNull(schema.phraseQuestions.selected));
+        await db.update(schema.phraseQuestions).set({ deletedAt: new Date() }).where(where);
         ctx.invalidateQueries();
       }
       return { deleted };

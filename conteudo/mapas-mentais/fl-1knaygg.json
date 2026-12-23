@@ -1,0 +1,35 @@
+{
+  "center": "Significado de SQL",
+  "branches": [
+    {
+      "title": "Objetivo da aula",
+      "points": [
+        "Fixar o significado da sigla SQL",
+        "Expandir corretamente, palavra por palavra",
+        "Não trocar a ordem das palavras"
+      ]
+    },
+    {
+      "title": "Significado completo",
+      "points": [
+        "SQL: Structured Query Language",
+        "Em português: linguagem de consulta estruturada"
+      ]
+    },
+    {
+      "title": "Letra por letra",
+      "points": [
+        "S corresponde a Structured",
+        "Q corresponde a Query",
+        "L corresponde a Language"
+      ]
+    },
+    {
+      "title": "Como memorizar",
+      "points": [
+        "Repetir: SQL — Structured Query Language",
+        "Ordem das palavras segue as letras"
+      ]
+    }
+  ]
+}
