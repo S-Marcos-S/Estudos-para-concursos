@@ -1,0 +1,42 @@
+{
+  "center": "Tecido Muscular e Nervoso",
+  "branches": [
+    {
+      "title": "Tecido Muscular",
+      "points": [
+        "Actina e miosina: base da contração",
+        "Actina desliza sobre a miosina"
+      ]
+    },
+    {
+      "title": "Tipos Musculares",
+      "points": [
+        "Estriado esquelético: contração voluntária",
+        "Estriado cardíaco: presente no coração"
+      ]
+    },
+    {
+      "title": "Tecido Nervoso",
+      "points": [
+        "Recebe estímulos",
+        "Interpreta estímulos recebidos",
+        "Responde aos estímulos"
+      ]
+    },
+    {
+      "title": "Sistema Nervoso",
+      "points": [
+        "Dividido em parte central",
+        "Dividido em parte periférica"
+      ]
+    },
+    {
+      "title": "Neurônios",
+      "points": [
+        "Possui corpo celular",
+        "Possui axônio e dendritos",
+        "Bomba sódio-potássio mantém polarização"
+      ]
+    }
+  ]
+}

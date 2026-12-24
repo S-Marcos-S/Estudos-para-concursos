@@ -1,0 +1,39 @@
+{
+  "center": "Reino Fungi",
+  "branches": [
+    {
+      "title": "Características gerais",
+      "points": [
+        "Heterótrofos, sem pigmento fotossintetizante",
+        "Parede celular de quitina",
+        "Decomposição no último nível trófico"
+      ]
+    },
+    {
+      "title": "Estrutura e reprodução",
+      "points": [
+        "Hifas cenocíticas ou septadas",
+        "Conjunto de hifas forma micélio",
+        "Reprodução por brotamento ou esporulação",
+        "Também ocorre reprodução sexuada"
+      ]
+    },
+    {
+      "title": "Grupos de fungos",
+      "points": [
+        "Ficomicetos",
+        "Ascomicetos: fonte da penicilina",
+        "Basidiomicetos",
+        "Deuteromicetos: exemplo Candida"
+      ]
+    },
+    {
+      "title": "Associações mutualistas",
+      "points": [
+        "Líquens são associações mutualistas",
+        "Micorrizas associadas às raízes",
+        "Líquens indicam poluição"
+      ]
+    }
+  ]
+}

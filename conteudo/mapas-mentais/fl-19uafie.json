@@ -1,0 +1,43 @@
+{
+  "center": "Tecido Conjuntivo",
+  "branches": [
+    {
+      "title": "Conjuntivo propriamente dito",
+      "points": [
+        "Células: fibroblastos, macrófagos, adipócitos, plasmócitos",
+        "Também mastócitos e neutrófilos",
+        "Fibras colágenas, reticulares e elásticas",
+        "Classificação: frouxo e denso"
+      ]
+    },
+    {
+      "title": "Tecido cartilaginoso",
+      "points": [
+        "Cartilagem hialina é a mais frequente",
+        "Presente no disco epifisário",
+        "Traqueia, brônquios e superfícies articulares"
+      ]
+    },
+    {
+      "title": "Tecido ósseo",
+      "points": [
+        "Células: osteoblastos, osteócitos e osteoclastos",
+        "Matriz com colágeno e hidroxiapatita"
+      ]
+    },
+    {
+      "title": "Tecido sanguíneo",
+      "points": [
+        "Proteínas: albumina e fibrinogênio",
+        "Elementos: hemácias, leucócitos e plaquetas"
+      ]
+    },
+    {
+      "title": "Tecido adiposo",
+      "points": [
+        "Lipólise mediada por glucagon, cortisol, adrenalina",
+        "Insulina estimula síntese de ácidos graxos"
+      ]
+    }
+  ]
+}

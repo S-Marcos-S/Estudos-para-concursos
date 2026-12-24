@@ -1,0 +1,54 @@
+{
+  "center": "Sistema urinário",
+  "branches": [
+    {
+      "title": "Função geral",
+      "points": [
+        "Formado por rins e vias urinárias",
+        "Filtra impurezas do sangue",
+        "Elimina impurezas do sangue"
+      ]
+    },
+    {
+      "title": "Rins",
+      "points": [
+        "Formato de grão de feijão",
+        "Situados nas fossas lombares",
+        "Purificam o sangue",
+        "Néfron é a unidade funcional"
+      ]
+    },
+    {
+      "title": "Formação da urina",
+      "points": [
+        "Filtração glomerular",
+        "Reabsorção tubular",
+        "Controle pelo ADH",
+        "Controle pela aldosterona"
+      ]
+    },
+    {
+      "title": "Urina primária",
+      "points": [
+        "Água, aminoácidos e glicose",
+        "Sais e ureia",
+        "Glicose alta pode indicar diabetes"
+      ]
+    },
+    {
+      "title": "Vias urinárias",
+      "points": [
+        "Incluem os ureteres",
+        "Incluem a bexiga",
+        "Incluem a uretra"
+      ]
+    },
+    {
+      "title": "Doenças associadas",
+      "points": [
+        "Nefrite e cálculos",
+        "Cistite e uretrite"
+      ]
+    }
+  ]
+}

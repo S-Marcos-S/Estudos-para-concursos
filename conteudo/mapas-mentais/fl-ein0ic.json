@@ -1,0 +1,55 @@
+{
+  "center": "Sistema endócrino",
+  "branches": [
+    {
+      "title": "Função e integração",
+      "points": [
+        "Produz hormônios",
+        "Atua junto ao sistema nervoso",
+        "Hipotálamo integra os dois sistemas"
+      ]
+    },
+    {
+      "title": "Tipos de glândulas",
+      "points": [
+        "Podem ser exócrinas",
+        "Podem ser endócrinas",
+        "Podem ser mistas",
+        "Pâncreas é exemplo de mista"
+      ]
+    },
+    {
+      "title": "Hipófise",
+      "points": [
+        "Divide-se em adeno-hipófise",
+        "Divide-se em neuro-hipófise",
+        "Prolactina: produção de leite"
+      ]
+    },
+    {
+      "title": "Tireoide",
+      "points": [
+        "Produz T3 e T4 com iodo",
+        "Produz também calcitonina",
+        "Hiper: acelera o metabolismo",
+        "Hipo: tende a engordar"
+      ]
+    },
+    {
+      "title": "Pâncreas e supra-renais",
+      "points": [
+        "Pâncreas produz insulina",
+        "Pâncreas produz glucagon",
+        "Supra-renais produzem adrenalina"
+      ]
+    },
+    {
+      "title": "Testículos e ovários",
+      "points": [
+        "Testículos produzem testosterona",
+        "Ovários produzem estrogênio",
+        "Ovários produzem progesterona"
+      ]
+    }
+  ]
+}

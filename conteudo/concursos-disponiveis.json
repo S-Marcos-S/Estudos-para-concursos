@@ -39,19 +39,6 @@
     "source_name": "Instituto Consulplan"
   },
   {
-    "org": "Conselho Regional de Farmácia de Minas Gerais (CRF-MG)",
-    "role": "210 vagas/cadastro de reserva, sendo 204 de cadastro de reserva – Edital nº 001/2026",
-    "city": "Belo Horizonte",
-    "uf": "MG",
-    "scope": "estadual",
-    "registration_start": "2026-11-26",
-    "registration_end": "2026-12-21",
-    "exam_date": null,
-    "registration_url": "https://institutoibest.selecao.net.br/informacoes/63",
-    "source_url": "https://institutoibest.selecao.net.br/informacoes/63",
-    "source_name": "Instituto Ibest"
-  },
-  {
     "org": "Instituto Federal de Educação, Ciência e Tecnologia de Goiás (IFG)",
     "role": "36 vagas de Técnico-Administrativo em Educação (níveis médio, médio/técnico e superior) – Edital nº 001/2026",
     "city": "Goiânia",
@@ -72,10 +59,10 @@
     "scope": "outro",
     "registration_start": "2026-11-30",
     "registration_end": "2026-12-28",
-    "exam_date": null,
+    "exam_date": "2027-01-31",
     "registration_url": null,
     "source_url": "https://www.acheconcursos.com.br/imagens/anexo/64561/edital.pdf",
-    "source_name": "Edital da Câmara de Nova Módica (PDF)"
+    "source_name": "Edital nº 01/2026 – Câmara Municipal de Nova Módica"
   },
   {
     "org": "Câmara Municipal de Senhora de Oliveira",
@@ -88,7 +75,7 @@
     "exam_date": null,
     "registration_url": "https://portal.ribeiroamaral.com.br/concurso/219691e8-5421-4cb2-b57d-7a48111ee081",
     "source_url": "https://portal.ribeiroamaral.com.br/concurso/219691e8-5421-4cb2-b57d-7a48111ee081",
-    "source_name": "Ribeiro Amaral"
+    "source_name": "Ribeiro Amaral Assessoria e Consultoria"
   },
   {
     "org": "Prefeitura de Bocaiúva – Hospital Municipal Dr. Gil Alves",
@@ -101,7 +88,7 @@
     "exam_date": "2027-01-31",
     "registration_url": "https://www.cotec.fadenor.com.br/informacoes/34/",
     "source_url": "https://www.cotec.fadenor.com.br/informacoes/34/",
-    "source_name": "COTEC/Fadenor"
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Prefeitura de São Pedro da União",
@@ -124,10 +111,10 @@
     "scope": "outro",
     "registration_start": "2026-11-30",
     "registration_end": "2026-12-29",
-    "exam_date": null,
+    "exam_date": "2027-01-17",
     "registration_url": null,
     "source_url": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24388/?file=site/anexos/758/00%20-%20EDITAL%20N%BA%2001-2026%20-%20CONCURSO%20C%C2MARA%20DE%20LAJINHA-MG%2030%20dias.pdf",
-    "source_name": "IBGP"
+    "source_name": "IBGP Concursos"
   },
   {
     "org": "Prefeitura de São Romão",
@@ -139,8 +126,8 @@
     "registration_end": "2026-12-30",
     "exam_date": null,
     "registration_url": null,
-    "source_url": "https://candidato.imeso.com.br/editais-abertos",
-    "source_name": "IMESO"
+    "source_url": "https://saoromao.mg.gov.br/wp-content/uploads/2026/09/EXTRATO-DE-EDITAL-DE-PROCESSO-SELETIVO-No-001-2.pdf",
+    "source_name": "Prefeitura de São Romão"
   },
   {
     "org": "Universidade Federal de Lavras (UFLA)",
@@ -202,10 +189,10 @@
     "scope": "outro",
     "registration_start": "2026-12-14",
     "registration_end": "2027-01-14",
-    "exam_date": "2027-02-14",
+    "exam_date": null,
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=792",
-    "source_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=792",
-    "source_name": "IBGP Concursos"
+    "source_url": "https://camaracapelanova.mg.gov.br/sem-categoria/saiu-o-edital-concurso-publico-da-camara-municipal-de-capela-nova/",
+    "source_name": "Câmara Municipal de Capela Nova"
   },
   {
     "org": "Prefeitura de Cláudio",
@@ -217,8 +204,8 @@
     "registration_end": "2027-01-15",
     "exam_date": null,
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
-    "source_url": "https://www.claudio.mg.gov.br/portal/editais/0/3/2293",
-    "source_name": "Prefeitura de Cláudio"
+    "source_url": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/23850/?file=site/anexos/695/Retifica%E7%E3o%2001%20-%20Edital%20n%BA%2001-2026_Cl%E1udio.pdf",
+    "source_name": "IBGP Concursos"
   },
   {
     "org": "Prefeitura de Patis",
@@ -231,7 +218,7 @@
     "exam_date": "2027-01-31",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/35/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/35/",
-    "source_name": "COTEC/Fadenor"
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Prefeitura de Santa Luzia",
@@ -244,7 +231,20 @@
     "exam_date": "2027-03-14",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/36/",
     "source_url": "https://anexos-r2.selecao.net.br/uploads/846/concursos/36/anexos/542cfb97-7429-4b2c-b522-3c0704e552a9.pdf",
-    "source_name": "Prefeitura de Santa Luzia – Edital 01/2026 (COTEC/Fadenor)"
+    "source_name": "COTEC/Fadenor"
+  },
+  {
+    "org": "Conselho Regional de Farmácia de Minas Gerais (CRF-MG)",
+    "role": "210 vagas/cadastro de reserva, sendo 204 de cadastro de reserva – Edital nº 001/2026",
+    "city": "Belo Horizonte",
+    "uf": "MG",
+    "scope": "estadual",
+    "registration_start": "2026-12-23",
+    "registration_end": "2027-01-17",
+    "exam_date": "2027-02-21",
+    "registration_url": "https://institutoibest.selecao.net.br/informacoes/63",
+    "source_url": "https://institutoibest.selecao.net.br/informacoes/63",
+    "source_name": "Instituto Ibest"
   },
   {
     "org": "Instituto Federal Fluminense (IFFluminense)",
@@ -309,7 +309,7 @@
     "exam_date": "2027-02-21",
     "registration_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
-    "source_name": "ELO Assessoria"
+    "source_name": "ELO Assessoria em Serviços Públicos"
   },
   {
     "org": "Agência Nacional de Proteção de Dados (ANPD)",
@@ -322,7 +322,7 @@
     "exam_date": "2027-04-18",
     "registration_url": "https://www.cebraspe.org.br/concursos/anpd_26",
     "source_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
-    "source_name": "ANPD (gov.br)"
+    "source_name": "ANPD"
   },
   {
     "org": "Prefeitura de Paraguaçu",
@@ -374,7 +374,7 @@
     "exam_date": "2027-03-21",
     "registration_url": null,
     "source_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
-    "source_name": "Receita Federal (gov.br)"
+    "source_name": "Receita Federal"
   },
   {
     "org": "Câmara Municipal de Estrela do Sul",
@@ -404,12 +404,12 @@
   },
   {
     "org": "Universidade Federal de Minas Gerais (UFMG) – Instituto de Ciências Agrárias",
-    "role": "1 vaga de Professor Assistente (Magistério Superior), área de Física, doutorado em Física ou afins, vaga reservada a PcD – Edital nº 2867/2026",
+    "role": "1 vaga de Professor Assistente (Magistério Superior), área de Gestão de Pessoas, doutorado em Administração ou áreas afins, ampla concorrência – Edital nº 2865/2026",
     "city": "Montes Claros",
     "uf": "MG",
     "scope": "federal",
-    "registration_start": "2026-12-21",
-    "registration_end": "2027-02-18",
+    "registration_start": "2026-12-22",
+    "registration_end": "2027-02-19",
     "exam_date": null,
     "registration_url": null,
     "source_url": "https://www.ufmg.br/montesclaros/concursos/",
@@ -491,7 +491,7 @@
     "exam_date": "2027-06-06",
     "registration_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
     "source_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
-    "source_name": "COTEC/Fadenor"
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Câmara Municipal de Juvenília",
@@ -502,8 +502,8 @@
     "registration_start": "2027-03-04",
     "registration_end": "2027-04-02",
     "exam_date": "2027-06-06",
-    "registration_url": null,
-    "source_url": "https://cursosdoportal.com.br/noticias/concurso-camara-de-juvenilia-mg-edital-6-vagas",
-    "source_name": "Cursos do Portal"
+    "registration_url": "https://cotec.fadenor.com.br/informacoes/42/",
+    "source_url": "https://cotec.fadenor.com.br/informacoes/42/",
+    "source_name": "COTEC/FADENOR"
   }
 ]

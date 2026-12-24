@@ -2,10 +2,11 @@
   "contagens": {
     "aulas_flashcards": 335,
     "aulas_em_voz": 8,
-    "mapas_mentais": 312,
+    "mapas_mentais": 336,
     "concursos_disponiveis": 39,
     "frases": 30,
-    "aulas_com_questoes": 4
+    "aulas_com_questoes": 4,
+    "flashcards_importados": 11393
   },
   "aulas_flashcards": [
     {
@@ -2419,5 +2420,138 @@
       "status": "ready",
       "arquivo": "conteudo/aulas-em-voz/voz-lg-1-proposicoes-e-conectivos-logicos.md"
     }
-  ]
+  ],
+  "flashcards_importados_por_grupo": [
+    {
+      "grupo": "ENEM · Biologia",
+      "total": 1817,
+      "arquivo": "conteudo/flashcards-importados/enem-biologia.json"
+    },
+    {
+      "grupo": "ENEM · Filosofia e Sociologia",
+      "total": 694,
+      "arquivo": "conteudo/flashcards-importados/enem-filosofia-e-sociologia.json"
+    },
+    {
+      "grupo": "ENEM · Física",
+      "total": 865,
+      "arquivo": "conteudo/flashcards-importados/enem-fisica.json"
+    },
+    {
+      "grupo": "ENEM · Geografia",
+      "total": 1046,
+      "arquivo": "conteudo/flashcards-importados/enem-geografia.json"
+    },
+    {
+      "grupo": "ENEM · História",
+      "total": 1275,
+      "arquivo": "conteudo/flashcards-importados/enem-historia.json"
+    },
+    {
+      "grupo": "ENEM · Linguagens",
+      "total": 257,
+      "arquivo": "conteudo/flashcards-importados/enem-linguagens.json"
+    },
+    {
+      "grupo": "ENEM · Matemática",
+      "total": 574,
+      "arquivo": "conteudo/flashcards-importados/enem-matematica.json"
+    },
+    {
+      "grupo": "ENEM · Química",
+      "total": 930,
+      "arquivo": "conteudo/flashcards-importados/enem-quimica.json"
+    },
+    {
+      "grupo": "Engenharia de Software",
+      "total": 9,
+      "arquivo": "conteudo/flashcards-importados/engenharia-de-software.json"
+    },
+    {
+      "grupo": "Inglês",
+      "total": 34,
+      "arquivo": "conteudo/flashcards-importados/ingles.json"
+    },
+    {
+      "grupo": "Inglês · Falsos Cognatos",
+      "total": 91,
+      "arquivo": "conteudo/flashcards-importados/ingles-falsos-cognatos.json"
+    },
+    {
+      "grupo": "Outros · Acronyms",
+      "total": 1,
+      "arquivo": "conteudo/flashcards-importados/outros-acronyms.json"
+    },
+    {
+      "grupo": "Outros · Cyber security",
+      "total": 5,
+      "arquivo": "conteudo/flashcards-importados/outros-cyber-security.json"
+    },
+    {
+      "grupo": "Outros · Math",
+      "total": 1,
+      "arquivo": "conteudo/flashcards-importados/outros-math.json"
+    },
+    {
+      "grupo": "Outros · Receitas",
+      "total": 2,
+      "arquivo": "conteudo/flashcards-importados/outros-receitas.json"
+    },
+    {
+      "grupo": "Outros · SQL",
+      "total": 1,
+      "arquivo": "conteudo/flashcards-importados/outros-sql.json"
+    },
+    {
+      "grupo": "Português · Gramática",
+      "total": 343,
+      "arquivo": "conteudo/flashcards-importados/portugues-gramatica.json"
+    },
+    {
+      "grupo": "Português · Questões",
+      "total": 614,
+      "arquivo": "conteudo/flashcards-importados/portugues-questoes.json"
+    },
+    {
+      "grupo": "Vestibular · Ciências Humanas",
+      "total": 783,
+      "arquivo": "conteudo/flashcards-importados/vestibular-ciencias-humanas.json"
+    },
+    {
+      "grupo": "Vestibular · Ciências da Natureza",
+      "total": 1450,
+      "arquivo": "conteudo/flashcards-importados/vestibular-ciencias-da-natureza.json"
+    },
+    {
+      "grupo": "Vestibular · Erros de Simulados",
+      "total": 23,
+      "arquivo": "conteudo/flashcards-importados/vestibular-erros-de-simulados.json"
+    },
+    {
+      "grupo": "Vestibular · FCMMG",
+      "total": 40,
+      "arquivo": "conteudo/flashcards-importados/vestibular-fcmmg.json"
+    },
+    {
+      "grupo": "Vestibular · Linguagens",
+      "total": 104,
+      "arquivo": "conteudo/flashcards-importados/vestibular-linguagens.json"
+    },
+    {
+      "grupo": "Vestibular · Matemática",
+      "total": 381,
+      "arquivo": "conteudo/flashcards-importados/vestibular-matematica.json"
+    },
+    {
+      "grupo": "Vestibular · Vestibulares Tradicionais",
+      "total": 53,
+      "arquivo": "conteudo/flashcards-importados/vestibular-vestibulares-tradicionais.json"
+    }
+  ],
+  "pastas": {
+    "aulas-flashcards": "aulas geradas dos flashcards, por matéria",
+    "aulas-em-voz": "roteiros/transcrições das aulas em voz (MP3 fora, binário)",
+    "mapas-mentais": "mapas mentais das aulas",
+    "flashcards-importados": "flashcards brutos importados, JSON por grupo"
+  }
 }

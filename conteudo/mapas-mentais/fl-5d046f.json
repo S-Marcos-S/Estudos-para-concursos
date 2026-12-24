@@ -1,0 +1,41 @@
+{
+  "center": "Ciclo Celular",
+  "branches": [
+    {
+      "title": "DNA e RNA",
+      "points": [
+        "Transcrição: DNA transcrito em RNA",
+        "RNA origina proteínas",
+        "Tradução é síntese de proteínas"
+      ]
+    },
+    {
+      "title": "Replicação",
+      "points": [
+        "Autoduplicação do DNA",
+        "Duplicação semiconservativa"
+      ]
+    },
+    {
+      "title": "Interfase",
+      "points": [
+        "Fases G1, S e G2",
+        "Fase S duplica material genético"
+      ]
+    },
+    {
+      "title": "Mitose",
+      "points": [
+        "Sequência: prófase e metáfase",
+        "Depois: anáfase e telófase"
+      ]
+    },
+    {
+      "title": "Meiose",
+      "points": [
+        "Possui etapa equacional",
+        "Etapa equacional separa cromátides-irmãs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "center": "Proteínas e Vitaminas",
+  "branches": [
+    {
+      "title": "B1 Tiamina",
+      "points": [
+        "Falta gera beribéri",
+        "Auxilia o metabolismo",
+        "Auxilia sistema nervoso",
+        "Auxilia os músculos"
+      ]
+    },
+    {
+      "title": "Vitamina C",
+      "points": [
+        "Hidroxilação do colágeno",
+        "Ação antioxidante",
+        "Falta gera escorbuto"
+      ]
+    },
+    {
+      "title": "Vitaminas Hidrossolúveis",
+      "points": [
+        "Incluem o complexo B",
+        "Incluem a vitamina C"
+      ]
+    },
+    {
+      "title": "B9 e B12",
+      "points": [
+        "B9 é ácido fólico",
+        "Falta de B9: anemia megaloblástica",
+        "B12 é cianocobalamina"
+      ]
+    },
+    {
+      "title": "Vitamina E",
+      "points": [
+        "Sinônimo: tocoferol",
+        "Ação antioxidante",
+        "Falta gera anemia",
+        "Falta gera catarata",
+        "Falta gera disfunção neurológica"
+      ]
+    }
+  ]
+}

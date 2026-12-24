@@ -1,0 +1,55 @@
+{
+  "center": "Citologia: organelas e células",
+  "branches": [
+    {
+      "title": "Vacúolo central e plastos",
+      "points": [
+        "Cloroplasto é um cromoplasto",
+        "Exclusivos da célula vegetal, não da animal"
+      ]
+    },
+    {
+      "title": "Lisossomos",
+      "points": [
+        "Digestão intracelular",
+        "Realizam autólise"
+      ]
+    },
+    {
+      "title": "Centríolos",
+      "points": [
+        "Separam o material genético",
+        "Formam cílios e flagelos"
+      ]
+    },
+    {
+      "title": "Citosol e peroxissomos",
+      "points": [
+        "Citosol: água, macromoléculas e sais",
+        "Peroxissomos contêm catalase",
+        "Catalase digere água oxigenada"
+      ]
+    },
+    {
+      "title": "Complexo de Golgi",
+      "points": [
+        "Secreta e armazena",
+        "Forma acrossomas e lisossomos"
+      ]
+    },
+    {
+      "title": "Citoesqueleto",
+      "points": [
+        "Participa da ciclose",
+        "Participa da movimentação"
+      ]
+    },
+    {
+      "title": "Membrana e exocitose",
+      "points": [
+        "Membrana plasmática presente em procarióticas e eucarióticas",
+        "Exocitose: saída de macromoléculas"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "center": "Embriologia e desenvolvimento",
+  "branches": [
+    {
+      "title": "Segmentação dos mamíferos",
+      "points": [
+        "Ocorre de forma holoblástica",
+        "Blastômeros são células da segmentação"
+      ]
+    },
+    {
+      "title": "Tipos de ovos",
+      "points": [
+        "Isolécitos possuem pouco vitelo",
+        "Isolécitos têm segmentação holoblástica igual",
+        "Mesolécito possui vitelo intermediário"
+      ]
+    },
+    {
+      "title": "Membranas embrionárias",
+      "points": [
+        "Cório envolve embrião e anexos",
+        "Alantoide participa das trocas gasosas",
+        "Saco vitelínico nutre o embrião",
+        "Placenta liga embrião à parede uterina"
+      ]
+    },
+    {
+      "title": "Desenvolvimento embrionário",
+      "points": [
+        "Começa com a segmentação",
+        "Arquêntero origina o tubo digestório"
+      ]
+    },
+    {
+      "title": "Nêurula",
+      "points": [
+        "Inicia com o tubo neural",
+        "É etapa do desenvolvimento embrionário"
+      ]
+    },
+    {
+      "title": "Parto humano",
+      "points": [
+        "Ocorre após o desenvolvimento embrionário",
+        "Marca o nascimento do bebê"
+      ]
+    }
+  ]
+}

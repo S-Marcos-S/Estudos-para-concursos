@@ -1,0 +1,38 @@
+{
+  "center": "Água, Sais, Glicídios e Lipídios",
+  "branches": [
+    {
+      "title": "Água",
+      "points": [
+        "Molécula dipolo",
+        "Oxigênio negativo, hidrogênios positivos",
+        "Ângulo de 104,5 graus"
+      ]
+    },
+    {
+      "title": "Sais Minerais",
+      "points": [
+        "Sódio: cátion extracelular",
+        "Sódio mantém equilíbrio osmótico",
+        "Ferro compõe mioglobina e hemoglobina"
+      ]
+    },
+    {
+      "title": "Glicídios",
+      "points": [
+        "Também chamados carboidratos",
+        "Monossacarídios: 3 a 7 carbonos",
+        "Polissacarídios: polímeros grandes"
+      ]
+    },
+    {
+      "title": "Lipídios",
+      "points": [
+        "Insolúveis em água",
+        "Gordura saturada aumenta LDL e aterosclerose",
+        "Colesterol bom é HDL",
+        "Insaturadas ômega-3 e ômega-6 reduzem colesterol"
+      ]
+    }
+  ]
+}

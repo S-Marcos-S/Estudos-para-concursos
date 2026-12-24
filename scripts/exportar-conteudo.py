@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Exporta o espaço Estudos para Concursos para este repositório (staging).
 
-Copia o código-fonte do espaço e exporta, somente leitura do app.db, o
-conteúdo gerado automaticamente: aulas dos flashcards, roteiros das aulas
-em voz (sem os MP3), mapas mentais, concursos disponíveis, packs de frases
-e questões extras das aulas. Não exporta progresso, respostas, chat,
-flashcards brutos importados nem qualquer dado pessoal.
+Copia o código-fonte do espaço e exporta, somente leitura do app.db, todo o
+conteúdo do espaço, organizado em conteudo/: aulas dos flashcards, roteiros
+das aulas em voz (sem os MP3, binários), mapas mentais, concursos
+disponíveis, packs de frases, questões extras das aulas e flashcards brutos
+importados (por grupo). Pedido do Marcos em 24/12/2026: mandar tudo que
+falta, exceto histórico de respostas e progresso — progresso, respostas,
+simulados e chat continuam fora por decisão dele. Não exporta credenciais,
+tokens de tarefas nem os MP3.
 
 Uso: python3 scripts/exportar-conteudo.py
 Variáveis opcionais: ESPACO_DIR (padrão ~/workspace/ts-spaces/estudos-para-concursos)
@@ -218,10 +221,40 @@ def exportar() -> dict:
              json.dumps(extras, ensure_ascii=False, indent=2) + "\n")
     resumo["aulas_com_questoes"] = len(extras)
 
+    # Flashcards brutos importados, um JSON por grupo (sem progresso pessoal)
+    pasta = conteudo / "flashcards-importados"
+    manter, indice_grupos, total_cartoes = set(), [], 0
+    grupos = {}
+    for r in con.execute(
+            "SELECT id, deck, group_name, topic, front, back, image, "
+            "image_back, tags, notetype FROM anki_flashcards "
+            "ORDER BY group_name, topic, id"):
+        grupos.setdefault(r["group_name"], []).append(dict(r))
+    for grupo in sorted(grupos):
+        caminho = pasta / f"{slug(grupo)}.json"
+        manter.add(caminho)
+        escrever(caminho, json.dumps(
+            {"grupo": grupo, "total": len(grupos[grupo]),
+             "cartoes": grupos[grupo]},
+            ensure_ascii=False, indent=2) + "\n")
+        indice_grupos.append({
+            "grupo": grupo, "total": len(grupos[grupo]),
+            "arquivo": str(caminho.relative_to(REPO))})
+        total_cartoes += len(grupos[grupo])
+    limpar_gerados(pasta, manter)
+    resumo["flashcards_importados"] = total_cartoes
+
     escrever(conteudo / "indice.json", json.dumps({
         "contagens": resumo,
         "aulas_flashcards": indice_aulas,
         "aulas_em_voz": indice_voz,
+        "flashcards_importados_por_grupo": indice_grupos,
+        "pastas": {
+            "aulas-flashcards": "aulas geradas dos flashcards, por matéria",
+            "aulas-em-voz": "roteiros/transcrições das aulas em voz (MP3 fora, binário)",
+            "mapas-mentais": "mapas mentais das aulas",
+            "flashcards-importados": "flashcards brutos importados, JSON por grupo",
+        },
     }, ensure_ascii=False, indent=2) + "\n")
     con.close()
     return resumo

@@ -1,0 +1,42 @@
+{
+  "center": "Sistema Reprodutor e Contracepção",
+  "branches": [
+    {
+      "title": "Sistema Reprodutor Feminino",
+      "points": [
+        "Ovários e tubas uterinas",
+        "Útero e vagina"
+      ]
+    },
+    {
+      "title": "Ovários e Hormônios",
+      "points": [
+        "Produzem óvulos",
+        "Produzem estrógeno",
+        "Produzem progesterona"
+      ]
+    },
+    {
+      "title": "Menstruação e Ovulação",
+      "points": [
+        "Descamação do endométrio",
+        "Uma vez a cada ciclo"
+      ]
+    },
+    {
+      "title": "Sistema Masculino",
+      "points": [
+        "Testículos produzem testosterona",
+        "Espermatozoides armazenados no epidídimo"
+      ]
+    },
+    {
+      "title": "Métodos Contraceptivos",
+      "points": [
+        "Hormonais e de barreira",
+        "Naturais e mecânicos",
+        "Definitivos"
+      ]
+    }
+  ]
+}

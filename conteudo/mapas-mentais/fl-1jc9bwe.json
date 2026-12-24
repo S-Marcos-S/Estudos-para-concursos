@@ -1,0 +1,40 @@
+{
+  "center": "Metabolismo Celular",
+  "branches": [
+    {
+      "title": "Fermentação",
+      "points": [
+        "Anaeróbia, ocorre no citosol",
+        "Decomposição incompleta",
+        "Lática: produz lactato",
+        "Alcoólica: produz etanol + CO2"
+      ]
+    },
+    {
+      "title": "Respiração Celular",
+      "points": [
+        "Glicólise anaeróbia no citoplasma",
+        "Ciclo de Krebs aeróbio",
+        "Krebs: 6 NADH, 2 FADH2, 2 ATP",
+        "Krebs libera 4 CO2",
+        "Maior energia na cadeia respiratória"
+      ]
+    },
+    {
+      "title": "Fotossíntese",
+      "points": [
+        "Ocorre nos plastos",
+        "Libera oxigênio, produz carboidratos",
+        "Fase clara é fotoquímica",
+        "Clorofila no tilacoide"
+      ]
+    },
+    {
+      "title": "Quimiossíntese",
+      "points": [
+        "Ocorre sem luz",
+        "Oxidação de inorgânicos"
+      ]
+    }
+  ]
+}

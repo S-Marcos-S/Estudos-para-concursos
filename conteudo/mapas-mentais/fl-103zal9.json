@@ -1,0 +1,54 @@
+{
+  "center": "Origem da Vida",
+  "branches": [
+    {
+      "title": "Abiogênese",
+      "points": [
+        "Geração espontânea defendida por Aristóteles",
+        "Teoria contestada por Pasteur"
+      ]
+    },
+    {
+      "title": "Hipótese heterotrófica",
+      "points": [
+        "Proposta de Oparin e Haldane",
+        "Envolve atmosfera primitiva",
+        "Envolve fermentação",
+        "Envolve coacervados"
+      ]
+    },
+    {
+      "title": "Teorias evolutivas",
+      "points": [
+        "Fixismo: seres imutáveis",
+        "Lamarck: uso e desuso",
+        "Lamarck: herança dos caracteres adquiridos",
+        "Darwin: seleção natural",
+        "Indivíduos vantajosos vivem e se reproduzem mais"
+      ]
+    },
+    {
+      "title": "Mutação e recombinação",
+      "points": [
+        "Mutação gênica: único surgimento de novos genes",
+        "Recombinação gênica rearranja genes",
+        "Via crossing-over e segregação independente"
+      ]
+    },
+    {
+      "title": "Estruturas homólogas e análogas",
+      "points": [
+        "Homólogas: mesmo ancestral e origem embrionária",
+        "Análogas: mesma função por convergência evolutiva"
+      ]
+    },
+    {
+      "title": "Especiação",
+      "points": [
+        "Envolve isolamento reprodutivo",
+        "Isolamento reprodutivo pré-zigótico",
+        "Isolamento reprodutivo pós-zigótico"
+      ]
+    }
+  ]
+}

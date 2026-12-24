@@ -1,0 +1,54 @@
+{
+  "center": "Sistema Respiratório",
+  "branches": [
+    {
+      "title": "Funções",
+      "points": [
+        "Trocas gasosas",
+        "Regulação de temperatura",
+        "Regulação do pH do sangue",
+        "Liberação de água"
+      ]
+    },
+    {
+      "title": "Componentes",
+      "points": [
+        "Pulmões, fossas nasais e boca",
+        "Faringe, laringe, traqueia e brônquios"
+      ]
+    },
+    {
+      "title": "Vias aéreas",
+      "points": [
+        "Ar filtrado, aquecido e umidificado",
+        "Laringe: fonação",
+        "Epiglote separa laringe do esôfago"
+      ]
+    },
+    {
+      "title": "Pulmões",
+      "points": [
+        "Três lobos à direita",
+        "Dois lobos à esquerda",
+        "Possuem pleura",
+        "Árvore brônquica até os alvéolos"
+      ]
+    },
+    {
+      "title": "Ventilação",
+      "points": [
+        "Inspiração e expiração",
+        "Diafragma: nervo frênico",
+        "Controle pelo bulbo"
+      ]
+    },
+    {
+      "title": "Hematose",
+      "points": [
+        "Nos alvéolos, por difusão",
+        "Hipoventilação diminui o pH",
+        "Hiperventilação aumenta o pH"
+      ]
+    }
+  ]
+}

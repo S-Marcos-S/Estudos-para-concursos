@@ -1,0 +1,50 @@
+{
+  "center": "Ecologia: ecobiose e biosfera",
+  "branches": [
+    {
+      "title": "Biosfera e biociclos",
+      "points": [
+        "Ecobiose: seres vivos e meio ambiente",
+        "Conceitos: biótopo e espécies",
+        "Talassociclo: ambiente marinho",
+        "Limnociclo: águas doces",
+        "Epinociclo: ambiente terrestre"
+      ]
+    },
+    {
+      "title": "Talassociclo",
+      "points": [
+        "Presença de plâncton, nécton e bentos",
+        "Zona afótica é a mais profunda"
+      ]
+    },
+    {
+      "title": "Cadeia alimentar",
+      "points": [
+        "Vai de produtores a decompositores",
+        "Energia flui unidirecional e decrescente"
+      ]
+    },
+    {
+      "title": "Produtividade e pirâmides",
+      "points": [
+        "Primária é realizada pelos autotróficos",
+        "Tipos: número, biomassa ou energia"
+      ]
+    },
+    {
+      "title": "Relações ecológicas",
+      "points": [
+        "Homotípicas ou heterotípicas",
+        "Harmônicas ou desarmônicas"
+      ]
+    },
+    {
+      "title": "Sucessão",
+      "points": [
+        "Pode ser primária",
+        "Pode ser secundária"
+      ]
+    }
+  ]
+}

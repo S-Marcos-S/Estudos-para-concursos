@@ -1,0 +1,53 @@
+{
+  "center": "Reino Animalia: Poríferos a Agnatos",
+  "branches": [
+    {
+      "title": "Visão geral",
+      "points": [
+        "Animais heterótrofos",
+        "Nove filos principais",
+        "Vertebrados: agnatos e gnatostomados"
+      ]
+    },
+    {
+      "title": "Poríferos e cnidários",
+      "points": [
+        "Poríferos sem tecidos",
+        "Poríferos sem sistema nervoso",
+        "Cnidários com cnidócitos",
+        "Cnidários com gastrulação"
+      ]
+    },
+    {
+      "title": "Platelmintos e nematelmintos",
+      "points": [
+        "Platelmintos: Turbellaria, Trematoda e Cestoda",
+        "Nematelmintos com digestório completo"
+      ]
+    },
+    {
+      "title": "Artrópodes e equinodermas",
+      "points": [
+        "Artrópodes: exoesqueleto de quitina",
+        "Equinodermas: presença de espinhos"
+      ]
+    },
+    {
+      "title": "Agnatos e gnatostomados",
+      "points": [
+        "Agnatos sem mandíbula",
+        "Gnatostomados: condrictes e osteíctes",
+        "Gnatostomados: anfíbios e répteis",
+        "Gnatostomados: aves e mamíferos"
+      ]
+    },
+    {
+      "title": "Condrictes em destaque",
+      "points": [
+        "Esqueleto cartilaginoso",
+        "Sem bexiga natatória",
+        "Grupo dos gnatostomados"
+      ]
+    }
+  ]
+}

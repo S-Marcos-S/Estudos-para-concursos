@@ -1,0 +1,46 @@
+{
+  "center": "Fundamentos da Genética",
+  "branches": [
+    {
+      "title": "Conceitos Básicos",
+      "points": [
+        "Gene é unidade; lócus, seu local no cromossomo",
+        "Alelos: segmentos homólogos de DNA",
+        "Cariótipo: conjunto de cromossomos da espécie",
+        "Cromossomos sexuais: X e Y",
+        "Genótipo + meio = fenótipo"
+      ]
+    },
+    {
+      "title": "Leis de Mendel",
+      "points": [
+        "Primeira lei: segregação dos fatores",
+        "Segunda lei: segregação independente",
+        "Diibridismo: dois pares de alelos"
+      ]
+    },
+    {
+      "title": "Herança Ligada ao Sexo",
+      "points": [
+        "Holândricos: genes localizados no Y",
+        "Hemofilia: ligada ao X",
+        "Daltonismo: ligado ao X"
+      ]
+    },
+    {
+      "title": "Grupos Sanguíneos",
+      "points": [
+        "Sangue AB: receptor universal",
+        "Eritroblastose fetal: mãe Rh-, pai Rh+"
+      ]
+    },
+    {
+      "title": "Biotecnologia",
+      "points": [
+        "PCR usa DNA polimerase",
+        "Clonagem natural ocorre por mitose",
+        "Dolly: primeiro animal clonado"
+      ]
+    }
+  ]
+}

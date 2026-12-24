@@ -1,0 +1,50 @@
+{
+  "center": "Reino Protista",
+  "branches": [
+    {
+      "title": "Características gerais",
+      "points": [
+        "Seres eucariontes",
+        "Algas unicelulares e pluricelulares",
+        "Inclui também protozoários",
+        "Maioria aeróbios",
+        "Heterótrofos ou autótrofos"
+      ]
+    },
+    {
+      "title": "Grupos de algas",
+      "points": [
+        "Euglenófitas e crisófitas",
+        "Pirrófitas e clorófitas",
+        "Feófitas e rodófitas",
+        "Total: seis grupos"
+      ]
+    },
+    {
+      "title": "Usos e produtos",
+      "points": [
+        "Feófitas pardas: fonte de algina",
+        "Diatomitos de sílica",
+        "Uso em abrasivos e cosméticos"
+      ]
+    },
+    {
+      "title": "Classificação dos protozoários",
+      "points": [
+        "São unicelulares",
+        "Critério: tipo de locomoção",
+        "Sarcodíneos e flagelados",
+        "Ciliados e esporozoários"
+      ]
+    },
+    {
+      "title": "Doenças",
+      "points": [
+        "Giardíase e amebíase",
+        "Doença de Chagas",
+        "Leishmaniose",
+        "Malária pelo mosquito-prego"
+      ]
+    }
+  ]
+}

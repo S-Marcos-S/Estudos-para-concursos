@@ -1,0 +1,48 @@
+{
+  "center": "Reino Animalia: Cordados Gnatostomados",
+  "branches": [
+    {
+      "title": "Anfíbios",
+      "points": [
+        "Primeiros vertebrados terrestres",
+        "Larva branquial",
+        "Anuros: sem cauda",
+        "Urodelas: caudadas",
+        "Ápodas: sem membros"
+      ]
+    },
+    {
+      "title": "Répteis",
+      "points": [
+        "Pele seca",
+        "Respiração pulmonar",
+        "Fecundação interna",
+        "Ordens: Chelonia, Squamata e Crocodilia"
+      ]
+    },
+    {
+      "title": "Osteíctes",
+      "points": [
+        "Esqueleto ósseo",
+        "Bexiga natatória"
+      ]
+    },
+    {
+      "title": "Aves",
+      "points": [
+        "Bípedes e endotérmicas",
+        "Possuem penas",
+        "Ossos pneumáticos"
+      ]
+    },
+    {
+      "title": "Mamíferos",
+      "points": [
+        "Respiração pulmonar",
+        "Prototheria: ovíparos",
+        "Metatheria: placenta pouco desenvolvida",
+        "Eutheria: digestório completo"
+      ]
+    }
+  ]
+}

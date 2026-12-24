@@ -1,0 +1,43 @@
+{
+  "center": "Sistema Circulatório",
+  "branches": [
+    {
+      "title": "Composição e função",
+      "points": [
+        "Formado por sangue, vasos e coração",
+        "Transporta nutrientes e oxigênio"
+      ]
+    },
+    {
+      "title": "Câmaras do coração",
+      "points": [
+        "Dois átrios e dois ventrículos",
+        "Lado direito: sangue venoso",
+        "Lado esquerdo: sangue arterial"
+      ]
+    },
+    {
+      "title": "Válvulas cardíacas",
+      "points": [
+        "Tricúspide: átrio direito → ventrículo direito",
+        "Bicúspide/mitral: átrio esquerdo → ventrículo esquerdo"
+      ]
+    },
+    {
+      "title": "Células sanguíneas",
+      "points": [
+        "Hemácias: discos bicôncavos com hemoglobina",
+        "Hemácias associadas à medula óssea",
+        "Leucócitos: tamanho maior"
+      ]
+    },
+    {
+      "title": "Capilares e circulação",
+      "points": [
+        "Uma única camada celular",
+        "Camada celular é o endotélio",
+        "Pequena circulação começa no ventrículo direito"
+      ]
+    }
+  ]
+}

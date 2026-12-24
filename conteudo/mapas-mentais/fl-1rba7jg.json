@@ -1,0 +1,50 @@
+{
+  "center": "Reino Plantae",
+  "branches": [
+    {
+      "title": "Características Gerais",
+      "points": [
+        "Autótrofos fotossintetizantes",
+        "Parede celular de celulose",
+        "Cloroplastos realizam fotossíntese"
+      ]
+    },
+    {
+      "title": "Metagênese",
+      "points": [
+        "Esporos formados por meiose",
+        "Gametas formados por mitose"
+      ]
+    },
+    {
+      "title": "Classificação",
+      "points": [
+        "Criptógamas: sem flores nem sementes",
+        "Fanerógamas: gimnospermas e angiospermas"
+      ]
+    },
+    {
+      "title": "Briófitas e Pteridófitas",
+      "points": [
+        "Briófitas: rizoides, cauloides e filoides",
+        "Pteridófitas: folhas, caules e raízes verdadeiras"
+      ]
+    },
+    {
+      "title": "Tecidos e Funções",
+      "points": [
+        "Clorênquima realiza fotossíntese",
+        "Floema conduz nutrientes orgânicos",
+        "Lenticelas permitem trocas gasosas"
+      ]
+    },
+    {
+      "title": "Fruto e Fitormônios",
+      "points": [
+        "Fruto deriva do ovário",
+        "Auxinas, etileno e citocininas",
+        "Giberelinas e ácido abscísico"
+      ]
+    }
+  ]
+}

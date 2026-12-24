@@ -1,0 +1,44 @@
+{
+  "center": "Vírus: estrutura e viroses",
+  "branches": [
+    {
+      "title": "Estrutura viral",
+      "points": [
+        "Não possuem células",
+        "Capsídeo proteico e material genético",
+        "Capsídeo protege e reconhece célula-alvo"
+      ]
+    },
+    {
+      "title": "Reprodução viral",
+      "points": [
+        "Injeção do material genético na célula-alvo",
+        "Ciclo lítico destrói a célula",
+        "Ciclo lisogênico mantém a estrutura"
+      ]
+    },
+    {
+      "title": "Viroses",
+      "points": [
+        "Gripe, catapora e dengue",
+        "Febre amarela e poliomielite",
+        "Varíola e AIDS"
+      ]
+    },
+    {
+      "title": "HIV e AIDS",
+      "points": [
+        "AIDS é causada pelo HIV",
+        "HIV é um retrovírus",
+        "Atinge os linfócitos T"
+      ]
+    },
+    {
+      "title": "Vacinação",
+      "points": [
+        "Previne poliomielite e febre amarela",
+        "Previne catapora e varíola"
+      ]
+    }
+  ]
+}

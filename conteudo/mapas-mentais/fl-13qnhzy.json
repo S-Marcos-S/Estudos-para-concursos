@@ -1,0 +1,44 @@
+{
+  "center": "Histologia e Tecido Epitelial",
+  "branches": [
+    {
+      "title": "Características e Organização",
+      "points": [
+        "Células justapostas e pouco diferenciadas",
+        "Alta divisão mitótica",
+        "Nutrição por difusão pela membrana basal",
+        "Origem relacionada aos folhetos embrionários"
+      ]
+    },
+    {
+      "title": "Epitélio de Revestimento",
+      "points": [
+        "Simples facilita as trocas",
+        "Estratificado voltado à proteção",
+        "Pavimentoso estratificado reveste a epiderme"
+      ]
+    },
+    {
+      "title": "Epitélio Glandular",
+      "points": [
+        "Classificação pelo número de células",
+        "Classificação pelo modo de secreção",
+        "Classificação pelo local de secreção"
+      ]
+    },
+    {
+      "title": "Modos de Secreção",
+      "points": [
+        "Holócrinas perdem a célula inteira",
+        "Merócrinas secretam por exocitose"
+      ]
+    },
+    {
+      "title": "Tipos de Glândulas",
+      "points": [
+        "Endócrinas liberam no sangue",
+        "Exócrinas liberam por ductos"
+      ]
+    }
+  ]
+}

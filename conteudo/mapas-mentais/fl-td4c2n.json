@@ -1,0 +1,41 @@
+{
+  "center": "Reino Monera",
+  "branches": [
+    {
+      "title": "Quem são",
+      "points": [
+        "Bactérias são procariontes",
+        "Cianobactérias são procariontes",
+        "Primeiros fósseis da natureza"
+      ]
+    },
+    {
+      "title": "Estrutura celular",
+      "points": [
+        "DNA localizado no nucleoide",
+        "Possuem plasmídeos",
+        "Parede de peptidoglicano",
+        "Cápsula ligada à virulência"
+      ]
+    },
+    {
+      "title": "Reprodução e genética",
+      "points": [
+        "Reprodução assexuada",
+        "Troca genética por conjugação",
+        "Troca genética por transformação",
+        "Troca genética por transdução"
+      ]
+    },
+    {
+      "title": "Importância e saúde",
+      "points": [
+        "Úteis na fermentação",
+        "Úteis na decomposição",
+        "Úteis em medicamentos",
+        "Úteis no controle biológico",
+        "Bacterioses tratadas com antibióticos"
+      ]
+    }
+  ]
+}
