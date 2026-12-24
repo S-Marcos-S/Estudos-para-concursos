@@ -1,0 +1,30 @@
+{
+  "grupo": "Outros · Receitas",
+  "total": 2,
+  "cartoes": [
+    {
+      "id": "tCYW`b>emg",
+      "deck": "Receitas::Pratos",
+      "group_name": "Outros · Receitas",
+      "topic": "Pratos",
+      "front": "Linguiça acebolada com orégano",
+      "back": "1 linguiça calabresa\n2 colheres de chá de orégano\n1 cebola cortada em rodelas\n2 colheres de sopa de azeite\nÁgua para ferver a linguiça\n\nCorte a lingüiça em rodelas finas.\n\nColoque em água suficiente para cobrir a lingüiça e leve ao fogo, quando começar a ferver escorra a água.\n\nColoque em uma frigideira o azeite e a cebola, acrescente a lingüiça e frite.\n\nColoque o orégano e sirva em seguida",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic"
+    },
+    {
+      "id": "wfD_JWby`?",
+      "deck": "Receitas",
+      "group_name": "Outros · Receitas",
+      "topic": "Receitas",
+      "front": "Macarrão com calabresa na panela de pressão",
+      "back": "1 pacote de macarrão penne, parafuso, ou gravatinha\n1 caixinha de extrato/polpa/molho de tomate\n2 caixinhas (a mesma medida da caixinha do molho) de água\n1 cebola média picada\n1 lata de creme de leite\n3 gomos de calabresa picados em rodelas finas\nÓleo ou azeite para refogar a cebola e a calabresa\nSal a gosto\n\nEm uma panela de pressão, doure a cebola e a calabresa.\nApós dourar, adicione o sal, o molho, as 2 medidas de água, o macarrão e o creme de leite.\nSe o macarrão não estiver completamente coberto, coloque mais água.\nMisturar bem, adicionar o sal e fechar a panela.\nContar 5 minutos a partir do momento em que a panela fizer pressão.\nPolvilhe queijo ralado e bom apetite.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    }
+  ]
+}

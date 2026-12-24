@@ -1,0 +1,114 @@
+{
+  "grupo": "Engenharia de Software",
+  "total": 9,
+  "cartoes": [
+    {
+      "id": "E$`[s`#b,/",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Abordagem modular",
+      "back": "os documentos arquiteturais devem adotar uma abordagem modular, destacando as diferentes partes do sistema e suas interações. Isso permite uma compreensão clara da estrutura do sistema, identificando componentes, módulos e camadas envolvidas. A abordagem modular facilita a manutenção e a evolução do sistema, pois as partes podem ser modificadas independentemente umas das outras.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "P-Y]`@d9;;",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Fluxo de dados",
+      "back": "Mostra como os dados são processados e movimentados dentro do sistema.\nEx: Em um sistema de gerenciamento de estoque, o fluxo de dados pode descrever como os pedidos de compra são recebidos, processados e registrados no banco de dados.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "lk_6Hpbr&P",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Documentação de interfaces",
+      "back": "Descreve como os diferentes componentes se comunicam entre si.\nEx: No sistema de comércio eletrônico, pode haver uma interface entre o aplicativo de front-end e o servidor web, definindo os métodos e parâmetros necessários para a troca de informações.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "niq`I,AB-{",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Diagrama de arquitetura",
+      "back": "Mostra a organização dos componentes do sistema e suas relações.\nEx: Um sistema de comércio eletrônico, o diagrama de arquitetura pode incluir componentes como banco de dados, servidor web, aplicativo de front-end e sistemas externos de pagamento.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "r7]K$v~Adh",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Clareza e compreensibilidade",
+      "back": "os documentos arquiteturais devem ser elaborados de forma clara e compreensível para todos os envolvidos no projeto, independentemente do nível de conhecimento técnico. A linguagem utilizada deve ser acessível, evitando jargões e terminologia técnica complexa, permitindo que desenvolvedores, gerentes de projeto e clientes entendam facilmente a arquitetura do sistema.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "rvRz[Qe_T`",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Coerência e consistência",
+      "back": "os documentos arquiteturais devem manter coerência e consistência interna. As informações apresentadas nos diferentes documentos e diagramas devem estar alinhadas e não apresentar contradições. Isso garante a confiabilidade da documentação como referência para o sistema em desenvolvimento.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "v>n*!vDHS%",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Integração com outros artefatos",
+      "back": "os documentos arquiteturais devem ser integrados a outros artefatos e documentos relacionados ao desenvolvimento do software, como requisitos, casos de uso, diagramas de sequência e planos de testes. Essa integração proporciona uma visão completa do sistema e garante consistência entre as diferentes partes do processo de desenvolvimento.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "vMN$8x1}ai",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Atualização e precisão",
+      "back": "os documentos arquiteturais devem ser atualizados conforme o sistema evolui. É importante refletir as mudanças nos requisitos, funcionalidades e componentes na documentação. Manter a documentação atualizada garante sua relevância e precisão, evitando inconsistências entre a documentação e o sistema real.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "x}C#9M_3Db",
+      "deck": "Eng. Software::Arquitetura de software 5°S",
+      "group_name": "Engenharia de Software",
+      "topic": "Arquitetura de software 5°S",
+      "front": "Modelo de componentes",
+      "back": "Descreve os diferentes componentes do sistema e suas interações.\nEx: Em uma rede social, o modelo de componentes pode incluir componentes como perfil do usuário, feed de notícias, sistema de mensagens e sistema de busca.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    }
+  ]
+}
