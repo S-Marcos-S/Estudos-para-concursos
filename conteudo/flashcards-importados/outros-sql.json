@@ -1,0 +1,18 @@
+{
+  "grupo": "Outros · SQL",
+  "total": 1,
+  "cartoes": [
+    {
+      "id": "PUmYW.&YN8",
+      "deck": "SQL",
+      "group_name": "Outros · SQL",
+      "topic": "SQL",
+      "front": "SQL stands for...",
+      "back": "Structured Query Language",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    }
+  ]
+}
