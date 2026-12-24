@@ -59,7 +59,7 @@
     "scope": "federal",
     "registration_start": "2026-11-24",
     "registration_end": "2026-12-23",
-    "exam_date": null,
+    "exam_date": "2027-02-14",
     "registration_url": "https://www.institutoaocp.org.br/concursos/724",
     "source_url": "https://www.institutoaocp.org.br/concursos/724",
     "source_name": "Instituto AOCP"
@@ -98,10 +98,10 @@
     "scope": "prefeitura",
     "registration_start": "2026-11-27",
     "registration_end": "2026-12-28",
-    "exam_date": null,
+    "exam_date": "2027-01-31",
     "registration_url": "https://www.cotec.fadenor.com.br/informacoes/34/",
     "source_url": "https://www.cotec.fadenor.com.br/informacoes/34/",
-    "source_name": "COTEC/FADENOR"
+    "source_name": "COTEC/Fadenor"
   },
   {
     "org": "Prefeitura de São Pedro da União",
@@ -135,25 +135,12 @@
     "city": "São Romão",
     "uf": "MG",
     "scope": "prefeitura",
-    "registration_start": null,
+    "registration_start": "2026-11-30",
     "registration_end": "2026-12-30",
     "exam_date": null,
     "registration_url": null,
     "source_url": "https://candidato.imeso.com.br/editais-abertos",
     "source_name": "IMESO"
-  },
-  {
-    "org": "Prefeitura de Cláudio",
-    "role": "35 vagas efetivas na rede municipal de ensino, nível superior (Pedagogo/Professor) – Edital nº 01/2026",
-    "city": "Cláudio",
-    "uf": "MG",
-    "scope": "prefeitura",
-    "registration_start": "2026-12-14",
-    "registration_end": "2027-01-04",
-    "exam_date": null,
-    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
-    "source_url": "https://www.claudio.mg.gov.br/portal/editais/0/3/2293",
-    "source_name": "Prefeitura de Cláudio"
   },
   {
     "org": "Universidade Federal de Lavras (UFLA)",
@@ -215,10 +202,23 @@
     "scope": "outro",
     "registration_start": "2026-12-14",
     "registration_end": "2027-01-14",
-    "exam_date": null,
+    "exam_date": "2027-02-14",
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=792",
     "source_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=792",
-    "source_name": "IBGP"
+    "source_name": "IBGP Concursos"
+  },
+  {
+    "org": "Prefeitura de Cláudio",
+    "role": "35 vagas efetivas na rede municipal de ensino, nível superior (Pedagogo/Professor) – Edital nº 01/2026",
+    "city": "Cláudio",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": "2026-12-16",
+    "registration_end": "2027-01-15",
+    "exam_date": null,
+    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
+    "source_url": "https://www.claudio.mg.gov.br/portal/editais/0/3/2293",
+    "source_name": "Prefeitura de Cláudio"
   },
   {
     "org": "Prefeitura de Patis",
@@ -228,10 +228,10 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-18",
     "registration_end": "2027-01-15",
-    "exam_date": null,
+    "exam_date": "2027-01-31",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/35/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/35/",
-    "source_name": "COTEC/FADENOR"
+    "source_name": "COTEC/Fadenor"
   },
   {
     "org": "Prefeitura de Santa Luzia",
@@ -244,7 +244,7 @@
     "exam_date": "2027-03-14",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/36/",
     "source_url": "https://anexos-r2.selecao.net.br/uploads/846/concursos/36/anexos/542cfb97-7429-4b2c-b522-3c0704e552a9.pdf",
-    "source_name": "COTEC/FADENOR"
+    "source_name": "Prefeitura de Santa Luzia – Edital 01/2026 (COTEC/Fadenor)"
   },
   {
     "org": "Instituto Federal Fluminense (IFFluminense)",
@@ -257,7 +257,20 @@
     "exam_date": null,
     "registration_url": "https://www.institutoaocp.org.br/concursos/732",
     "source_url": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
-    "source_name": "Instituto Federal Fluminense (IFFluminense)"
+    "source_name": "IFFluminense"
+  },
+  {
+    "org": "Prefeitura de Lagoa Santa",
+    "role": "79 vagas efetivas e cadastro de reserva em diversos cargos – Edital nº 01/2026",
+    "city": "Lagoa Santa",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": "2026-12-16",
+    "registration_end": "2027-01-18",
+    "exam_date": "2027-02-21",
+    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=791",
+    "source_url": "https://www.lagoasanta.mg.gov.br/concursos-e-processos-seletivos/12776-concurso-publico-001-2026",
+    "source_name": "Prefeitura de Lagoa Santa"
   },
   {
     "org": "Prefeitura de Belo Horizonte – Secretaria Municipal de Educação (SMED)",
@@ -283,7 +296,7 @@
     "exam_date": "2027-02-14",
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=802",
     "source_url": "https://editais.radardeconcursos.com/prefeitura-de-santa-rita-de-jacutinga-santa-rita-de-jacutinga/11f13125347761be.pdf",
-    "source_name": "IBGP Concursos (edital)"
+    "source_name": "Edital nº 01/2026 – Prefeitura de Santa Rita de Jacutinga (banca IBGP)"
   },
   {
     "org": "Prefeitura de Santana dos Montes",
@@ -293,7 +306,7 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-23",
     "registration_end": "2027-01-21",
-    "exam_date": null,
+    "exam_date": "2027-02-21",
     "registration_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_name": "ELO Assessoria"
@@ -307,7 +320,7 @@
     "registration_start": "2026-12-28",
     "registration_end": "2027-01-25",
     "exam_date": "2027-04-18",
-    "registration_url": null,
+    "registration_url": "https://www.cebraspe.org.br/concursos/anpd_26",
     "source_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
     "source_name": "ANPD (gov.br)"
   },
@@ -319,10 +332,10 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-28",
     "registration_end": "2027-01-27",
-    "exam_date": null,
+    "exam_date": "2027-02-28",
     "registration_url": null,
     "source_url": "https://anexos-r2.selecao.net.br/uploads/331/concursos/109/anexos/b0b0d7a1-96c5-4127-b6b7-967b30b4d805.pdf",
-    "source_name": "Instituto IBDO Projetos"
+    "source_name": "Município de Paraguaçu – Retificação nº 01 ao Edital 01/2026 (Instituto IBDO Projetos)"
   },
   {
     "org": "Câmara Municipal de Curral de Dentro",
@@ -345,7 +358,7 @@
     "scope": "federal",
     "registration_start": "2026-12-21",
     "registration_end": "2027-02-04",
-    "exam_date": null,
+    "exam_date": "2027-03-21",
     "registration_url": "https://access.selecao.net.br/informacoes/193/",
     "source_url": "https://access.selecao.net.br/informacoes/193/",
     "source_name": "Instituto ACCESS"
@@ -361,7 +374,7 @@
     "exam_date": "2027-03-21",
     "registration_url": null,
     "source_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
-    "source_name": "Receita Federal"
+    "source_name": "Receita Federal (gov.br)"
   },
   {
     "org": "Câmara Municipal de Estrela do Sul",
@@ -384,23 +397,23 @@
     "scope": "prefeitura",
     "registration_start": "2027-01-11",
     "registration_end": "2027-02-11",
-    "exam_date": null,
+    "exam_date": "2027-03-21",
     "registration_url": null,
     "source_url": "https://www.aguaboa.mg.gov.br/concursos-publicos/3/detalhes",
     "source_name": "Prefeitura de Água Boa"
   },
   {
     "org": "Universidade Federal de Minas Gerais (UFMG) – Instituto de Ciências Agrárias",
-    "role": "1 vaga de Professor Assistente (Magistério Superior), área de Gestão de Pessoas, doutorado em Administração ou afins – Edital nº 2865/2026",
+    "role": "1 vaga de Professor Assistente (Magistério Superior), área de Física, doutorado em Física ou afins, vaga reservada a PcD – Edital nº 2867/2026",
     "city": "Montes Claros",
     "uf": "MG",
     "scope": "federal",
-    "registration_start": "2026-12-22",
-    "registration_end": "2027-02-19",
+    "registration_start": "2026-12-21",
+    "registration_end": "2027-02-18",
     "exam_date": null,
     "registration_url": null,
     "source_url": "https://www.ufmg.br/montesclaros/concursos/",
-    "source_name": "UFMG – Campus Montes Claros (ICA)"
+    "source_name": "UFMG – Campus Montes Claros"
   },
   {
     "org": "Universidade Estadual de Montes Claros (Unimontes)",
@@ -462,7 +475,7 @@
     "scope": "estadual",
     "registration_start": "2027-01-26",
     "registration_end": "2027-03-08",
-    "exam_date": "2027-06-06",
+    "exam_date": "2027-05-16",
     "registration_url": "https://quadrix.org.br/informacoes/3081/",
     "source_url": "https://quadrix.org.br/informacoes/3081/",
     "source_name": "Instituto Quadrix"
@@ -475,10 +488,10 @@
     "scope": "outro",
     "registration_start": "2027-03-04",
     "registration_end": "2027-04-02",
-    "exam_date": null,
+    "exam_date": "2027-06-06",
     "registration_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
     "source_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
-    "source_name": "COTEC/FADENOR"
+    "source_name": "COTEC/Fadenor"
   },
   {
     "org": "Câmara Municipal de Juvenília",
@@ -491,19 +504,6 @@
     "exam_date": "2027-06-06",
     "registration_url": null,
     "source_url": "https://cursosdoportal.com.br/noticias/concurso-camara-de-juvenilia-mg-edital-6-vagas",
-    "source_name": "Portal Concursos"
-  },
-  {
-    "org": "Prefeitura de Lagoa Santa",
-    "role": "79 vagas efetivas e cadastro de reserva em diversos cargos – Edital nº 01/2026",
-    "city": "Lagoa Santa",
-    "uf": "MG",
-    "scope": "prefeitura",
-    "registration_start": null,
-    "registration_end": null,
-    "exam_date": null,
-    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=791",
-    "source_url": "https://www.lagoasanta.mg.gov.br/concursos-e-processos-seletivos/12776-concurso-publico-001-2026",
-    "source_name": "Prefeitura de Lagoa Santa"
+    "source_name": "Cursos do Portal"
   }
 ]
