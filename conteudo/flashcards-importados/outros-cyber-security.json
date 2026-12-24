@@ -1,0 +1,66 @@
+{
+  "grupo": "Outros · Cyber security",
+  "total": 5,
+  "cartoes": [
+    {
+      "id": "N}RUKW.m4c",
+      "deck": "Cyber security",
+      "group_name": "Outros · Cyber security",
+      "topic": "Cyber security",
+      "front": "SIEM tools",
+      "back": "An application that collects and analyzes log data to monitor critical activities in an organization.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "evhTowxM&h",
+      "deck": "Cyber security",
+      "group_name": "Outros · Cyber security",
+      "topic": "Cyber security",
+      "front": "Playbook",
+      "back": "A manual that provides details about any operational action, such as how to respond to a security incident.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "i#s%d^P?qN",
+      "deck": "Cyber security",
+      "group_name": "Outros · Cyber security",
+      "topic": "Cyber security",
+      "front": "Network protocol analyzer (packet sniffer)",
+      "back": "A tool designed to capture and analyze data traffic in a network.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "j:;&tL*-Af",
+      "deck": "Cyber security",
+      "group_name": "Outros · Cyber security",
+      "topic": "Cyber security",
+      "front": "Chain of custody",
+      "back": "The process of documenting evidence possession and control during an incident lifecycle.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    },
+    {
+      "id": "m!fYZ.5B!V",
+      "deck": "Cyber security",
+      "group_name": "Outros · Cyber security",
+      "topic": "Cyber security",
+      "front": "Order of volatility",
+      "back": "A sequence outlining the order of data that must be preserved from first to last, prioritizing volatile data.",
+      "image": null,
+      "image_back": null,
+      "tags": "",
+      "notetype": "Basic (and reversed card)"
+    }
+  ]
+}
