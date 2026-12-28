@@ -137,14 +137,14 @@
     "scope": "federal",
     "registration_start": "2026-12-04",
     "registration_end": "2027-01-04",
-    "exam_date": null,
+    "exam_date": "2027-01-25",
     "registration_url": "https://sig.ufla.br/modulos/publico/editais_servidores/inscricoes/index.php?cod_edital_servidor=136",
     "source_url": "https://sei.ufla.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=1022628&id_orgao_publicacao=0",
-    "source_name": "UFLA"
+    "source_name": "UFLA (SEI)"
   },
   {
-    "org": "Força Aérea Brasileira — Escola de Especialistas de Aeronáutica (EEAR) — EAGS 2028",
-    "role": "173 vagas, ensino médio + técnico da especialidade (exceto Música)",
+    "org": "Força Aérea Brasileira — Escola de Especialistas de Aeronáutica (EEAR)",
+    "role": "EAGS 2028 — 173 vagas, ensino médio + técnico da especialidade (exceto Música)",
     "city": "Guaratinguetá",
     "uf": "SP",
     "scope": "federal",
@@ -218,7 +218,7 @@
     "exam_date": null,
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
     "source_url": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/23850/?file=site/anexos/695/Retifica%E7%E3o%2001%20-%20Edital%20n%BA%2001-2026_Cl%E1udio.pdf",
-    "source_name": "IBGP (Retificação nº 01)"
+    "source_name": "IBGP"
   },
   {
     "org": "Prefeitura de Patis",
@@ -243,8 +243,8 @@
     "registration_end": "2027-01-15",
     "exam_date": "2027-03-14",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/36/",
-    "source_url": "https://anexos-r2.selecao.net.br/uploads/846/concursos/36/anexos/542cfb97-7429-4b2c-b522-3c0704e552a9.pdf",
-    "source_name": "COTEC/Fadenor (edital)"
+    "source_url": "https://cotec.fadenor.com.br/informacoes/36/",
+    "source_name": "COTEC/Fadenor"
   },
   {
     "org": "Conselho Regional de Farmácia de Minas Gerais (CRF-MG)",
@@ -254,7 +254,7 @@
     "scope": "outro",
     "registration_start": "2026-12-23",
     "registration_end": "2027-01-17",
-    "exam_date": null,
+    "exam_date": "2027-02-21",
     "registration_url": "https://institutoibest.selecao.net.br/informacoes/63",
     "source_url": "https://institutoibest.selecao.net.br/informacoes/63",
     "source_name": "Instituto Ibest"
@@ -270,7 +270,7 @@
     "exam_date": null,
     "registration_url": "https://www.institutoaocp.org.br/concursos/732",
     "source_url": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
-    "source_name": "Instituto Federal Fluminense (IFFluminense)"
+    "source_name": "IFFluminense"
   },
   {
     "org": "Prefeitura de Lagoa Santa",
@@ -296,7 +296,7 @@
     "exam_date": null,
     "registration_url": "https://smed-edu.pbh.gov.br/sigeps",
     "source_url": "https://prefeitura.pbh.gov.br/educacao/oportunidades-de-trabalho/concurso-publico-001-2026",
-    "source_name": "Prefeitura de Belo Horizonte / SMED"
+    "source_name": "Prefeitura de Belo Horizonte"
   },
   {
     "org": "Prefeitura de Santa Rita de Jacutinga",
@@ -319,7 +319,7 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-23",
     "registration_end": "2027-01-21",
-    "exam_date": null,
+    "exam_date": "2027-02-21",
     "registration_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_name": "ELO Assessoria"
@@ -335,7 +335,7 @@
     "exam_date": "2027-04-18",
     "registration_url": "https://www.cebraspe.org.br/concursos/anpd_26",
     "source_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
-    "source_name": "ANPD"
+    "source_name": "ANPD (gov.br)"
   },
   {
     "org": "Prefeitura de Paraguaçu",
@@ -345,10 +345,10 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-28",
     "registration_end": "2027-01-27",
-    "exam_date": null,
+    "exam_date": "2027-02-28",
     "registration_url": null,
-    "source_url": "https://anexos-r2.selecao.net.br/uploads/331/concursos/109/anexos/b0b0d7a1-96c5-4127-b6b7-967b30b4d805.pdf",
-    "source_name": "Município de Paraguaçu / Instituto IBDO Projetos"
+    "source_url": "https://paraguacu.mg.gov.br/site/paraguacu_abre_concurso_publico_com_100_vagas",
+    "source_name": "Prefeitura de Paraguaçu"
   },
   {
     "org": "Câmara Municipal de Curral de Dentro",
@@ -385,9 +385,9 @@
     "registration_start": "2026-12-21",
     "registration_end": "2027-02-04",
     "exam_date": "2027-03-21",
-    "registration_url": null,
-    "source_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
-    "source_name": "Receita Federal"
+    "registration_url": "https://conhecimento.fgv.br/concursos/rfb26",
+    "source_url": "https://www.in.gov.br/web/dou/-/edital-n-1-de-17-de-dezembro-de-2026-751082352",
+    "source_name": "Diário Oficial da União"
   },
   {
     "org": "Câmara Municipal de Estrela do Sul",
