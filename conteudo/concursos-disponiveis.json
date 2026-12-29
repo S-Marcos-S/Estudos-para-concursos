@@ -62,7 +62,7 @@
     "exam_date": "2027-01-31",
     "registration_url": null,
     "source_url": "https://www.acheconcursos.com.br/imagens/anexo/64561/edital.pdf",
-    "source_name": "Edital Câmara de Nova Módica (MB Gestão Pública)"
+    "source_name": "Edital nº 01/2026"
   },
   {
     "org": "Câmara Municipal de Senhora de Oliveira",
@@ -114,7 +114,7 @@
     "exam_date": "2027-01-17",
     "registration_url": null,
     "source_url": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/24388/?file=site/anexos/758/00%20-%20EDITAL%20N%BA%2001-2026%20-%20CONCURSO%20C%C2MARA%20DE%20LAJINHA-MG%2030%20dias.pdf",
-    "source_name": "IBGP (edital)"
+    "source_name": "IBGP Concursos"
   },
   {
     "org": "Prefeitura de São Romão",
@@ -137,7 +137,7 @@
     "scope": "federal",
     "registration_start": "2026-12-04",
     "registration_end": "2027-01-04",
-    "exam_date": "2027-01-25",
+    "exam_date": null,
     "registration_url": "https://sig.ufla.br/modulos/publico/editais_servidores/inscricoes/index.php?cod_edital_servidor=136",
     "source_url": "https://sei.ufla.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=1022628&id_orgao_publicacao=0",
     "source_name": "UFLA (SEI)"
@@ -165,8 +165,8 @@
     "registration_end": "2027-01-06",
     "exam_date": "2027-01-31",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/37/",
-    "source_url": "https://www.luislandia.mg.gov.br/publicacao-arquivo/8857/9339/",
-    "source_name": "Prefeitura de Luislândia"
+    "source_url": "https://cotec.fadenor.com.br/informacoes/37/",
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Conselho Federal de Educação Física (CONFEF)",
@@ -208,6 +208,19 @@
     "source_name": "Câmara Municipal de Capela Nova"
   },
   {
+    "org": "Instituto Federal de Educação, Ciência e Tecnologia de Goiás (IFG)",
+    "role": "63 vagas de Professor do Ensino Básico, Técnico e Tecnológico (EBTT), 34 áreas, 15 câmpus",
+    "city": "Goiânia",
+    "uf": "GO",
+    "scope": "federal",
+    "registration_start": "2026-12-17",
+    "registration_end": "2027-01-14",
+    "exam_date": "2027-03-07",
+    "registration_url": "https://www.institutoaocp.org.br/concursos/730",
+    "source_url": "https://www.ifg.edu.br/component/content/article/155-ifg/campus/aguas-lindas/noticias-campus-aguas-lindas/49088-comecam-nesta-quinta-feira-17-as-inscricoes-para-concurso-de-professores",
+    "source_name": "IFG"
+  },
+  {
     "org": "Prefeitura de Cláudio",
     "role": "35 vagas efetivas na rede municipal de ensino, nível superior (Pedagogo/Professor) – Edital nº 01/2026",
     "city": "Cláudio",
@@ -218,7 +231,7 @@
     "exam_date": null,
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
     "source_url": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/23850/?file=site/anexos/695/Retifica%E7%E3o%2001%20-%20Edital%20n%BA%2001-2026_Cl%E1udio.pdf",
-    "source_name": "IBGP"
+    "source_name": "IBGP Concursos"
   },
   {
     "org": "Prefeitura de Patis",
@@ -244,7 +257,7 @@
     "exam_date": "2027-03-14",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/36/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/36/",
-    "source_name": "COTEC/Fadenor"
+    "source_name": "COTEC/FADENOR"
   },
   {
     "org": "Conselho Regional de Farmácia de Minas Gerais (CRF-MG)",
@@ -254,7 +267,7 @@
     "scope": "outro",
     "registration_start": "2026-12-23",
     "registration_end": "2027-01-17",
-    "exam_date": "2027-02-21",
+    "exam_date": null,
     "registration_url": "https://institutoibest.selecao.net.br/informacoes/63",
     "source_url": "https://institutoibest.selecao.net.br/informacoes/63",
     "source_name": "Instituto Ibest"
@@ -267,7 +280,7 @@
     "scope": "federal",
     "registration_start": "2026-12-15",
     "registration_end": "2027-01-18",
-    "exam_date": null,
+    "exam_date": "2027-03-14",
     "registration_url": "https://www.institutoaocp.org.br/concursos/732",
     "source_url": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
     "source_name": "IFFluminense"
@@ -360,8 +373,8 @@
     "registration_end": "2027-01-30",
     "exam_date": "2027-03-07",
     "registration_url": "https://www.concurso.jmsbhz.com.br/concurso-publico/camara-municipal-de-curral-de-dentro/edital/001-2026/",
-    "source_url": "https://camaradecurraldedentro.mg.gov.br/transparencia/concursos/",
-    "source_name": "Câmara Municipal de Curral de Dentro"
+    "source_url": "https://www.concurso.jmsbhz.com.br/concurso-publico/camara-municipal-de-curral-de-dentro/edital/001-2026/",
+    "source_name": "JMS Tecnologia e Serviços"
   },
   {
     "org": "Instituto Federal do Sudeste de Minas Gerais (IF Sudeste MG)",
