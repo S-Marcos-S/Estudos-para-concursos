@@ -117,6 +117,19 @@
     "source_name": "IBGP Concursos"
   },
   {
+    "org": "Prefeitura de Antônio Prado de Minas",
+    "role": "32 vagas efetivas + cadastro de reserva, fundamental a superior – Edital nº 01/2026 (banca IBGP)",
+    "city": "Antônio Prado de Minas",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": "2026-11-03",
+    "registration_end": "2026-12-30",
+    "exam_date": null,
+    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=748",
+    "source_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=748",
+    "source_name": "IBGP Concursos"
+  },
+  {
     "org": "Prefeitura de São Romão",
     "role": "Cadastro de reserva para Agente Comunitário de Saúde (30 microáreas) e Agente de Combate às Endemias, nível médio, regime estatutário – Processo Seletivo Público, Edital nº 001/2026 (banca IMESO)",
     "city": "São Romão",
@@ -128,6 +141,19 @@
     "registration_url": null,
     "source_url": "https://saoromao.mg.gov.br/wp-content/uploads/2026/09/EXTRATO-DE-EDITAL-DE-PROCESSO-SELETIVO-No-001-2.pdf",
     "source_name": "Prefeitura de São Romão"
+  },
+  {
+    "org": "Câmara Municipal de Serranos",
+    "role": "3 vagas efetivas + cadastro de reserva: Agente Administrativo (médio), Auxiliar Técnico Legislativo (médio) e Contador (superior) – Edital nº 001/2026",
+    "city": "Serranos",
+    "uf": "MG",
+    "scope": "outro",
+    "registration_start": "2026-12-01",
+    "registration_end": "2027-01-04",
+    "exam_date": "2027-01-17",
+    "registration_url": null,
+    "source_url": "https://camaraserranos.mg.gov.br/concurso-publico-001-2026/",
+    "source_name": "Câmara Municipal de Serranos"
   },
   {
     "org": "Universidade Federal de Lavras (UFLA)",
@@ -241,7 +267,7 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-18",
     "registration_end": "2027-01-15",
-    "exam_date": "2027-01-31",
+    "exam_date": null,
     "registration_url": "https://cotec.fadenor.com.br/informacoes/35/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/35/",
     "source_name": "COTEC/FADENOR"
@@ -280,7 +306,7 @@
     "scope": "federal",
     "registration_start": "2026-12-15",
     "registration_end": "2027-01-18",
-    "exam_date": "2027-03-14",
+    "exam_date": null,
     "registration_url": "https://www.institutoaocp.org.br/concursos/732",
     "source_url": "https://portal1.iff.edu.br/nossos-campi/reitoria/noticias/iff-abre-concurso-publico-com-vagas-para-docente-e-administrativo",
     "source_name": "IFFluminense"
@@ -322,7 +348,7 @@
     "exam_date": "2027-02-14",
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=802",
     "source_url": "https://editais.radardeconcursos.com/prefeitura-de-santa-rita-de-jacutinga-santa-rita-de-jacutinga/11f13125347761be.pdf",
-    "source_name": "IBGP (edital)"
+    "source_name": "IBGP Concursos (edital)"
   },
   {
     "org": "Prefeitura de Santana dos Montes",
@@ -332,7 +358,7 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-23",
     "registration_end": "2027-01-21",
-    "exam_date": "2027-02-21",
+    "exam_date": null,
     "registration_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_url": "https://novo.eloassessoriaeservicos.com.br/concurso/130",
     "source_name": "ELO Assessoria"
@@ -348,7 +374,7 @@
     "exam_date": "2027-04-18",
     "registration_url": "https://www.cebraspe.org.br/concursos/anpd_26",
     "source_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
-    "source_name": "ANPD (gov.br)"
+    "source_name": "ANPD – gov.br"
   },
   {
     "org": "Prefeitura de Paraguaçu",
@@ -364,6 +390,19 @@
     "source_name": "Prefeitura de Paraguaçu"
   },
   {
+    "org": "Câmara Municipal de Caxambu",
+    "role": "5 vagas efetivas: Agente Legislativo (3, médio), Analista de Comunicação (1, superior), Analista Contábil (1, superior) – Edital nº 1/2026",
+    "city": "Caxambu",
+    "uf": "MG",
+    "scope": "outro",
+    "registration_start": "2026-12-28",
+    "registration_end": "2027-01-28",
+    "exam_date": "2027-03-07",
+    "registration_url": null,
+    "source_url": "https://camaracaxambu.mg.gov.br/v2/concurso-publico-de-provas-e-titulos/",
+    "source_name": "Câmara Municipal de Caxambu"
+  },
+  {
     "org": "Câmara Municipal de Curral de Dentro",
     "role": "5 vagas efetivas: Agente Administrativo (2, médio), Motorista (1, médio + CNH D), Auxiliar de Serviços Gerais (2, elementar) – Edital nº 001/2026",
     "city": "Curral de Dentro",
@@ -377,6 +416,19 @@
     "source_name": "JMS Tecnologia e Serviços"
   },
   {
+    "org": "Banco Central do Brasil",
+    "role": "100 vagas + cadastro de reserva de Auditor, superior (Edital nº 1/2026) e 50 vagas + cadastro de reserva de Técnico, nível médio (Edital nº 2/2026) – banca FGV",
+    "city": "Brasília",
+    "uf": "DF",
+    "scope": "federal",
+    "registration_start": "2027-01-04",
+    "registration_end": "2027-02-04",
+    "exam_date": "2027-04-11",
+    "registration_url": "https://conhecimento.fgv.br/concursos/bcb26",
+    "source_url": "https://www.in.gov.br/en/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951",
+    "source_name": "Diário Oficial da União"
+  },
+  {
     "org": "Instituto Federal do Sudeste de Minas Gerais (IF Sudeste MG)",
     "role": "28 vagas de Técnico-Administrativo em Educação, níveis médio/técnico e superior – Edital nº 10/2026",
     "city": "Juiz de Fora",
@@ -388,6 +440,19 @@
     "registration_url": "https://access.selecao.net.br/informacoes/193/",
     "source_url": "https://access.selecao.net.br/informacoes/193/",
     "source_name": "Instituto ACCESS"
+  },
+  {
+    "org": "Prefeitura de Pains",
+    "role": "14 vagas efetivas + cadastro de reserva: Fiscal Municipal (4, médio), Professor de Educação Básica I (10) e Professor de Educação Física (CR) – Edital nº 01/2026 (IBGP)",
+    "city": "Pains",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": "2027-01-06",
+    "registration_end": "2027-02-04",
+    "exam_date": "2027-03-07",
+    "registration_url": null,
+    "source_url": "https://www.ibgpconcursos.com.br/rest/concurso/download/edital/24794/?file=site/anexos/794/CRONOGRAMA_PAINS-MG-CONCURSO.pdf",
+    "source_name": "IBGP Concursos"
   },
   {
     "org": "Receita Federal do Brasil",
@@ -501,7 +566,7 @@
     "scope": "estadual",
     "registration_start": "2027-01-26",
     "registration_end": "2027-03-08",
-    "exam_date": "2027-05-16",
+    "exam_date": null,
     "registration_url": "https://quadrix.org.br/informacoes/3081/",
     "source_url": "https://quadrix.org.br/informacoes/3081/",
     "source_name": "Instituto Quadrix"
