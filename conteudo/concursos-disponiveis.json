@@ -163,7 +163,7 @@
     "scope": "federal",
     "registration_start": "2026-12-04",
     "registration_end": "2027-01-04",
-    "exam_date": "2027-01-25",
+    "exam_date": null,
     "registration_url": "https://sig.ufla.br/modulos/publico/editais_servidores/inscricoes/index.php?cod_edital_servidor=136",
     "source_url": "https://sei.ufla.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=1022628&id_orgao_publicacao=0",
     "source_name": "UFLA"
@@ -192,7 +192,7 @@
     "exam_date": "2027-01-31",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/37/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/37/",
-    "source_name": "COTEC-FADENOR"
+    "source_name": "COTEC/Fadenor"
   },
   {
     "org": "Conselho Federal de Educação Física (CONFEF)",
@@ -202,7 +202,7 @@
     "scope": "federal",
     "registration_start": "2026-12-02",
     "registration_end": "2027-01-11",
-    "exam_date": "2027-03-07",
+    "exam_date": null,
     "registration_url": "https://quadrix.org.br/informacoes/3077/",
     "source_url": "https://quadrix.org.br/informacoes/3077/",
     "source_name": "Instituto Quadrix"
@@ -257,7 +257,7 @@
     "exam_date": null,
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
     "source_url": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/23850/?file=site/anexos/695/Retifica%E7%E3o%2001%20-%20Edital%20n%BA%2001-2026_Cl%E1udio.pdf",
-    "source_name": "IBGP"
+    "source_name": "IBGP Concursos"
   },
   {
     "org": "Prefeitura de Patis",
@@ -270,7 +270,7 @@
     "exam_date": "2027-01-31",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/35/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/35/",
-    "source_name": "COTEC-FADENOR"
+    "source_name": "COTEC/Fadenor"
   },
   {
     "org": "Prefeitura de Santa Luzia",
@@ -345,10 +345,10 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-22",
     "registration_end": "2027-01-20",
-    "exam_date": "2027-02-14",
+    "exam_date": null,
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=802",
     "source_url": "https://editais.radardeconcursos.com/prefeitura-de-santa-rita-de-jacutinga-santa-rita-de-jacutinga/11f13125347761be.pdf",
-    "source_name": "Edital nº 01/2026, banca IBGP"
+    "source_name": "IBGP Concursos (edital)"
   },
   {
     "org": "Prefeitura de Santana dos Montes",
@@ -374,7 +374,7 @@
     "exam_date": "2027-04-18",
     "registration_url": "https://www.cebraspe.org.br/concursos/anpd_26",
     "source_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-edital-do-1o-concurso-publico-de-sua-historia-com-50-vagas-para-especialistas",
-    "source_name": "ANPD – gov.br"
+    "source_name": "ANPD (gov.br)"
   },
   {
     "org": "Prefeitura de Paraguaçu",
@@ -403,21 +403,21 @@
     "source_name": "Câmara Municipal de Caxambu"
   },
   {
-    "org": "Câmara Municipal de Curral de Dentro",
-    "role": "5 vagas efetivas: Agente Administrativo (2, médio), Motorista (1, médio + CNH D), Auxiliar de Serviços Gerais (2, elementar) – Edital nº 001/2026",
-    "city": "Curral de Dentro",
-    "uf": "MG",
-    "scope": "outro",
-    "registration_start": "2026-12-31",
-    "registration_end": "2027-01-30",
-    "exam_date": "2027-03-07",
-    "registration_url": "https://www.concurso.jmsbhz.com.br/concurso-publico/camara-municipal-de-curral-de-dentro/edital/001-2026/",
-    "source_url": "https://www.concurso.jmsbhz.com.br/concurso-publico/camara-municipal-de-curral-de-dentro/edital/001-2026/",
-    "source_name": "JMS Tecnologia e Serviços"
-  },
-  {
     "org": "Banco Central do Brasil",
     "role": "100 vagas + cadastro de reserva de Auditor, superior (Edital nº 1/2026) e 50 vagas + cadastro de reserva de Técnico, nível médio (Edital nº 2/2026) – banca FGV",
+    "city": "Brasília",
+    "uf": "DF",
+    "scope": "federal",
+    "registration_start": "2027-01-04",
+    "registration_end": "2027-02-04",
+    "exam_date": "2027-04-11",
+    "registration_url": "https://conhecimento.fgv.br/concursos/bcb26",
+    "source_url": "https://www.in.gov.br/en/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951",
+    "source_name": "Diário Oficial da União"
+  },
+  {
+    "org": "Banco Central do Brasil (BCB)",
+    "role": "100 vagas + cadastro de reserva de Auditor do Banco Central, nível superior em qualquer área – Edital nº 1/2026 (banca FGV)",
     "city": "Brasília",
     "uf": "DF",
     "scope": "federal",
@@ -488,19 +488,19 @@
     "scope": "prefeitura",
     "registration_start": "2027-01-11",
     "registration_end": "2027-02-11",
-    "exam_date": "2027-03-21",
+    "exam_date": null,
     "registration_url": null,
     "source_url": "https://www.aguaboa.mg.gov.br/concursos-publicos/3/detalhes",
     "source_name": "Prefeitura de Água Boa"
   },
   {
     "org": "Universidade Federal de Minas Gerais (UFMG) – Instituto de Ciências Agrárias",
-    "role": "1 vaga de Professor Assistente (Magistério Superior), área de Física, doutorado em Física ou áreas afins, vaga reservada a pessoa com deficiência – Edital nº 2867/2026",
+    "role": "1 vaga de Professor Assistente (Magistério Superior), área de Gestão de Pessoas, doutorado em Administração ou áreas afins, ampla concorrência – Edital nº 2865/2026",
     "city": "Montes Claros",
     "uf": "MG",
     "scope": "federal",
-    "registration_start": "2026-12-21",
-    "registration_end": "2027-02-18",
+    "registration_start": "2026-12-22",
+    "registration_end": "2027-02-19",
     "exam_date": null,
     "registration_url": null,
     "source_url": "https://www.ufmg.br/montesclaros/concursos/",
@@ -585,6 +585,32 @@
     "source_name": "Instituto Quadrix"
   },
   {
+    "org": "Câmara Municipal de Curral de Dentro",
+    "role": "5 vagas efetivas: Agente Administrativo (2, médio), Motorista (1, médio + CNH D), Auxiliar de Serviços Gerais (2, elementar) – Edital nº 001/2026",
+    "city": "Curral de Dentro",
+    "uf": "MG",
+    "scope": "outro",
+    "registration_start": "2027-02-15",
+    "registration_end": "2027-03-16",
+    "exam_date": "2027-04-25",
+    "registration_url": "https://www.concurso.jmsbhz.com.br/concurso-publico/camara-municipal-de-curral-de-dentro/edital/001-2026/",
+    "source_url": "https://www.concurso.jmsbhz.com.br/concurso-publico/camara-municipal-de-curral-de-dentro/edital/001-2026/",
+    "source_name": "JMS Tecnologia e Serviços"
+  },
+  {
+    "org": "Departamento de Estradas de Rodagem de Minas Gerais (DER-MG)",
+    "role": "155 vagas efetivas (médio e superior): Fiscal Assistente (40), Fiscal de Transportes e Obras Rodoviários (100) e Gestor (15) – Edital nº 01/2026 (IBGP); prova também em Montes Claros",
+    "city": "Belo Horizonte",
+    "uf": "MG",
+    "scope": "estadual",
+    "registration_start": "2027-03-01",
+    "registration_end": "2027-03-30",
+    "exam_date": "2027-05-02",
+    "registration_url": null,
+    "source_url": "https://www.agenciaminas.mg.gov.br/noticia/der-mg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior",
+    "source_name": "Agência Minas (Governo de MG)"
+  },
+  {
     "org": "Câmara Municipal de Bonito de Minas",
     "role": "3 vagas efetivas: Agente Legislativo, Auxiliar de Serviços Gerais e Motorista D – Edital nº 01/2026",
     "city": "Bonito de Minas",
@@ -595,7 +621,7 @@
     "exam_date": "2027-06-06",
     "registration_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
     "source_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
-    "source_name": "COTEC-FADENOR"
+    "source_name": "COTEC/Fadenor"
   },
   {
     "org": "Câmara Municipal de Juvenília",
@@ -608,6 +634,6 @@
     "exam_date": "2027-06-06",
     "registration_url": "https://cotec.fadenor.com.br/informacoes/42/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/42/",
-    "source_name": "COTEC-FADENOR"
+    "source_name": "COTEC/Fadenor"
   }
 ]
