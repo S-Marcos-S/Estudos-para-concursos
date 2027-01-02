@@ -195,6 +195,19 @@
     "source_name": "COTEC/Fadenor"
   },
   {
+    "org": "Universidade Estadual de Montes Claros (Unimontes) – Filosofia",
+    "role": "8 vagas de Professor de Educação Superior — Departamento de Filosofia (Mestre/Doutor), Montes Claros e Januária — Edital nº 12/2026 (2ª Retificação)",
+    "city": "Montes Claros",
+    "uf": "MG",
+    "scope": "estadual",
+    "registration_start": "2026-11-09",
+    "registration_end": "2027-01-09",
+    "exam_date": "2027-02-14",
+    "registration_url": "https://inscricaoconcurso.unimontes.br",
+    "source_url": "https://concurso.unimontes.br/wp-content/uploads/2026/10/2o-Retificacao-Edital-12.pdf",
+    "source_name": "Unimontes"
+  },
+  {
     "org": "Conselho Federal de Educação Física (CONFEF)",
     "role": "32 vagas imediatas + cadastro de reserva em 18 cargos de níveis médio e superior – Edital nº 01/2026",
     "city": "Brasília",
@@ -257,7 +270,7 @@
     "exam_date": null,
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=695",
     "source_url": "https://novo.ibgpconcursos.com.br/rest/concurso/download/edital/23850/?file=site/anexos/695/Retifica%E7%E3o%2001%20-%20Edital%20n%BA%2001-2026_Cl%E1udio.pdf",
-    "source_name": "IBGP Concursos"
+    "source_name": "IBGP"
   },
   {
     "org": "Prefeitura de Patis",
@@ -345,10 +358,10 @@
     "scope": "prefeitura",
     "registration_start": "2026-12-22",
     "registration_end": "2027-01-20",
-    "exam_date": null,
+    "exam_date": "2027-02-14",
     "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=802",
     "source_url": "https://editais.radardeconcursos.com/prefeitura-de-santa-rita-de-jacutinga-santa-rita-de-jacutinga/11f13125347761be.pdf",
-    "source_name": "IBGP Concursos (edital)"
+    "source_name": "IBGP"
   },
   {
     "org": "Prefeitura de Santana dos Montes",
@@ -488,7 +501,7 @@
     "scope": "prefeitura",
     "registration_start": "2027-01-11",
     "registration_end": "2027-02-11",
-    "exam_date": null,
+    "exam_date": "2027-03-21",
     "registration_url": null,
     "source_url": "https://www.aguaboa.mg.gov.br/concursos-publicos/3/detalhes",
     "source_name": "Prefeitura de Água Boa"
@@ -505,6 +518,32 @@
     "registration_url": null,
     "source_url": "https://www.ufmg.br/montesclaros/concursos/",
     "source_name": "UFMG – Campus Montes Claros"
+  },
+  {
+    "org": "Universidade Federal de Minas Gerais (UFMG)",
+    "role": "108 vagas imediatas de Técnico-Administrativo em Educação — Técnico em Educação (70, médio/médio-técnico) e Analista em Educação (38, superior), Belo Horizonte/RMBH e Montes Claros — Edital nº 2903/2026",
+    "city": "Belo Horizonte",
+    "uf": "MG",
+    "scope": "federal",
+    "registration_start": "2027-02-01",
+    "registration_end": "2027-03-01",
+    "exam_date": null,
+    "registration_url": null,
+    "source_url": "https://site.copeve.ufmg.br/",
+    "source_name": "Copeve/UFMG"
+  },
+  {
+    "org": "Prefeitura de Cláudio – Administração Geral",
+    "role": "89 vagas efetivas e cadastro de reserva (fundamental a superior) – Edital nº 02/2026 (banca IBGP)",
+    "city": "Cláudio",
+    "uf": "MG",
+    "scope": "prefeitura",
+    "registration_start": "2027-02-01",
+    "registration_end": "2027-03-02",
+    "exam_date": "2027-04-04",
+    "registration_url": "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=814",
+    "source_url": "https://www.claudio.mg.gov.br/portal/editais/0/3/2396",
+    "source_name": "Prefeitura de Cláudio"
   },
   {
     "org": "Universidade Estadual de Montes Claros (Unimontes)",
@@ -599,7 +638,7 @@
   },
   {
     "org": "Departamento de Estradas de Rodagem de Minas Gerais (DER-MG)",
-    "role": "155 vagas efetivas (médio e superior): Fiscal Assistente (40), Fiscal de Transportes e Obras Rodoviários (100) e Gestor (15) – Edital nº 01/2026 (IBGP); prova também em Montes Claros",
+    "role": "155 vagas imediatas — Fiscal Assistente (40, médio), Fiscal (100, superior) e Gestor de Transportes e Obras Públicas (15, superior); Grupo 5 inclui Montes Claros, Janaúba, Januária e Brasília de Minas — Edital nº 01/2026 (IBGP)",
     "city": "Belo Horizonte",
     "uf": "MG",
     "scope": "estadual",
@@ -608,7 +647,20 @@
     "exam_date": "2027-05-02",
     "registration_url": null,
     "source_url": "https://www.agenciaminas.mg.gov.br/noticia/der-mg-publica-edital-de-concurso-publico-com-155-vagas-de-niveis-medio-e-superior",
-    "source_name": "Agência Minas (Governo de MG)"
+    "source_name": "Agência Minas"
+  },
+  {
+    "org": "Governo de Minas Gerais — Concurso Público Unificado (SEMAD/FEAM/IEF/IGAM/ARSAE-MG/ARTEMIG)",
+    "role": "307 vagas imediatas, níveis médio/técnico e superior — Técnico Ambiental (86), Analista Ambiental (139), Gestor Ambiental (51) e regulação (31) — Edital nº 01/2026 (IBGP)",
+    "city": "Belo Horizonte",
+    "uf": "MG",
+    "scope": "estadual",
+    "registration_start": "2027-03-01",
+    "registration_end": "2027-03-30",
+    "exam_date": "2027-05-16",
+    "registration_url": null,
+    "source_url": "https://blog.grancursosonline.com.br/concurso-unificado-mg-edital-publicado-2026/amp/",
+    "source_name": "Gran Cursos Online"
   },
   {
     "org": "Câmara Municipal de Bonito de Minas",
@@ -618,7 +670,7 @@
     "scope": "outro",
     "registration_start": "2027-03-04",
     "registration_end": "2027-04-02",
-    "exam_date": "2027-06-06",
+    "exam_date": null,
     "registration_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
     "source_url": "https://www.cotec.fadenor.com.br/informacoes/40/",
     "source_name": "COTEC/Fadenor"
@@ -631,9 +683,22 @@
     "scope": "outro",
     "registration_start": "2027-03-04",
     "registration_end": "2027-04-02",
-    "exam_date": "2027-06-06",
+    "exam_date": null,
     "registration_url": "https://cotec.fadenor.com.br/informacoes/42/",
     "source_url": "https://cotec.fadenor.com.br/informacoes/42/",
     "source_name": "COTEC/Fadenor"
+  },
+  {
+    "org": "Empresa de Pesquisa Agropecuária de Minas Gerais (EPAMIG)",
+    "role": "257 vagas + cadastro de reserva — Assistente B/A (médio/técnico), Analista B/A e Pesquisador (superior), regime CLT — Edital nº 01/2026 (IBGP)",
+    "city": "Belo Horizonte",
+    "uf": "MG",
+    "scope": "estadual",
+    "registration_start": "2027-03-10",
+    "registration_end": "2027-04-08",
+    "exam_date": "2027-05-23",
+    "registration_url": "https://www.ibgpconcursos.com.br/concurso.jsp?cod=827",
+    "source_url": "https://ibetpconcursos.com.br/concurso-epamig-2027-edital-257-vagas/",
+    "source_name": "IBETP Concursos"
   }
 ]
